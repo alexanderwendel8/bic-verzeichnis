@@ -450,7 +450,8 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
 **Kroatien, Rumänien – Besonderheiten der Quellen:**
 
 - **HNB:** nur Excel (`.xlsx`, feste Adresse) und dieselbe Tabelle als HTML. BICs stehen mit Leerzeichen
-  („HAAB HR 22“) und werden ohne abgelegt. Die Liste nennt kein Datum; die HNB aktualisiert sie bei jeder Änderung.
+  („HAAB HR 22“) und werden ohne abgelegt. Die Liste nennt kein Datum; die HNB aktualisiert sie bei jeder Änderung. Der Server antwortet gelegentlich nicht
+  rechtzeitig (bis zu vier Versuche mit Wartezeit).
 - **BNR:** Die Teilnehmerliste gibt es nur als PDF, deren Name sich ändern kann. Die Seite lädt ihren Inhalt
   nachträglich; der Link kommt aus der Antwort auf `POST https://www.bnr.ro//blocks`. Gelesen wird die PDF mit
   `laender/_pdf.py` (zlib, ToUnicode-Tabellen der Schriften). Übernommen werden Kreditinstitute, Staatskasse und BNR;
