@@ -282,10 +282,9 @@ function renderFilters(conf) {
 
 /* ---------- Länderauswahl (Aufklappmenü mit Flagge, Kürzel, Name) ---------- */
 
-// Flagge als Emoji aus dem Ländercode (Regional-Indicator-Zeichen); Windows zeigt dafür nur Buchstaben
-const flagge = (cc) => String.fromCodePoint(...[...cc].map((c) => 0x1f1a5 + c.charCodeAt(0)));
-const OHNE_FLAGGEN = /Windows/.test(navigator.userAgent);
-const landHtml = (cc) => `${OHNE_FLAGGEN ? "" : `<span class="flag" aria-hidden="true">${flagge(cc)}</span>`}` +
+// Flaggen als SVG aus web/flaggen/ (flag-icons, MIT); fehlt eine Datei, bleibt das Land ohne Flagge
+const landHtml = (cc) =>
+  `<img class="flag" src="flaggen/${esc(cc.toLowerCase())}.svg" width="20" height="15" alt="" loading="lazy" onerror="this.remove()">` +
   `<span class="cc">${esc(cc)}</span><span class="cn">${esc(state.laender[cc].name)}</span>`;
 
 function landWahlBauen() {
