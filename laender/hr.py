@@ -7,6 +7,7 @@
 - BICs stehen mit Leerzeichen in der Datei („HAAB HR 22“) und werden ohne Leerzeichen abgelegt.
 - Die HNB aktualisiert die Liste sofort bei jeder Änderung; ein Datum steht nicht in der Datei, sondern nur auf
   der Seite („Ažurirano: 27.3.2025“).
+- Der Server der HNB antwortet gelegentlich nicht rechtzeitig; bis zu vier Versuche mit Wartezeit.
 - Bedingungen der HNB: Kopieren erlaubt, wenn die HNB als Quelle genannt wird; der Inhalt darf nicht verändert
   werden. Die Originaldatei liegt deshalb unverändert bei.
 """
@@ -14,6 +15,7 @@
 from __future__ import annotations
 
 import re
+import time
 
 from kern import SCHLUESSEL, Stand, herunterladen, leer
 from laender._xlsx import xlsx_lesen
@@ -37,6 +39,17 @@ ORIGINAL = "original-hnb.xlsx"
 SPALTEN = ["Bankleitzahl", "BIC", "Bankenname"]
 
 
+def _holen(url: str) -> bytes:
+    for versuch in range(4):
+        try:
+            return herunterladen(url, timeout=120)
+        except Exception as e:
+            if versuch == 3:
+                raise
+            print(f"[{CODE}] Download fehlgeschlagen ({e}) – neuer Versuch")
+            time.sleep(15 * (versuch + 1))
+
+
 def _sitz(name: str) -> tuple[str | None, str | None]:
     """„ADDIKO BANK d.d. Zagreb“ -> (Rechtsform „d.d.“, Sitz „Zagreb“); die HNB nennt beides im Namen."""
     m = re.search(r"\b(d\.d\.|d\.o\.o\.|AG)(?:\s+(.+))?$", name)
@@ -50,7 +63,7 @@ def _text(wert: str) -> str:
 
 
 def laden(args, alte_meta: dict) -> Stand:
-    roh = args.input[0].read_bytes() if args.input else herunterladen(URL)
+    roh = args.input[0].read_bytes() if args.input else _holen(URL)
     _, zeilen = xlsx_lesen(roh)
     try:
         k = next(i for i, z in enumerate(zeilen) if any(_text(c) == "Vodeći broj" for c in z))
