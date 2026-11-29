@@ -394,9 +394,9 @@ function renderAttribution(conf) {
   const links = [`<a href="${esc(q.url)}">Quelle</a>`, `<a href="${esc(q.bedingungen)}">Nutzungsbedingungen</a>`];
   if (q.lizenz) links.push(`<a href="${esc(q.lizenz)}">Lizenz CC BY 4.0</a>`);
   if (conf.original) links.push(`<a href="${esc(conf.original)}" download>Originaldatei</a>`);
-  $("#attribution").innerHTML = `<strong>${esc(conf.name)}:</strong> ${esc(q.hinweis || q.name)} · ${links.join(" · ")}`;
+  $("#attribution").innerHTML = `<strong>${esc(conf.name)}:</strong> ${esc(q.hinweis || q.name)}<br>${links.join(" · ")}`;
   $("#swift").hidden = !conf.zusatz_hinweis;
-  $("#swift").textContent = conf.zusatz_hinweis ? `BICs (${conf.name}): ${conf.zusatz_hinweis}` : "";
+  $("#swift").innerHTML = conf.zusatz_hinweis ? `<strong>SWIFT-Hinweis zu den BICs (${esc(conf.name)}):</strong> ${esc(conf.zusatz_hinweis)}` : "";
 }
 
 /* ---------- Tabs & Start ---------- */
@@ -443,7 +443,7 @@ async function init() {
   landWahlBauen();
   const quellen = new Map(Object.values(state.laender).map((l) => [l.quelle.url, l.quelle]));
   $("#sources").innerHTML = [...quellen.values()].map((q) =>
-    `<a href="${esc(q.url)}">${esc(q.name.split(" – ")[0])}</a>${q.bedingungen !== q.url ? ` (<a href="${esc(q.bedingungen)}">Bedingungen</a>)` : ""}`).join(", ");
+    `<li><a href="${esc(q.url)}">${esc(q.name.split(" – ")[0])}</a>${q.bedingungen !== q.url ? ` · <a href="${esc(q.bedingungen)}">Bedingungen</a>` : ""}</li>`).join("");
 
   const params = new URLSearchParams(location.hash.slice(1));
   if (params.get("q")) $("#q").value = params.get("q");
