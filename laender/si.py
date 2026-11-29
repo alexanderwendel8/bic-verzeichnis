@@ -22,7 +22,7 @@ QUELLE = {
     "name": "Banka Slovenije – Seznam identifikacijskih oznak PPS",
     "kurz": "Banka Slovenije",
     "url": URL,
-    "bedingungen": "https://bsi.si/en/disclaimer-and-copyright",
+    "bedingungen": "https://www.bsi.si/en/disclaimer-and-copyright",
     # Bedingungen: Banka Slovenije als Quelle nennen, Änderungen ausdrücklich angeben
     "hinweis": "Vir: Banka Slovenije – Seznam identifikacijskih oznak ponudnikov plačilnih storitev. Geändert: "
                "umformatiert, Spalten umbenannt, eine doppelte Zeile der Quelle nur einmal übernommen; "
