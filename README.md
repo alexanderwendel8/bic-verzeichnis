@@ -510,6 +510,10 @@ Ort, LEI; in Deutschland auch Filial-BICs und Filialnamen), Filtern nach Bundesl
 Detailansicht mit Link zu GLEIF bzw. Filialliste und einer Übersicht aller Änderungen je Land.
 Über `#land=DE&q=…` in der Adresse lässt sich eine Suche direkt verlinken.
 
+Das Menü ganz oben (IBAN-Prüfung, BIC-Verzeichnis) ist gemeinsam mit der [IBAN-Prüfung](https://github.com/alexanderwendel8/iban-pruefung):
+`web/index.html` bindet deren `web/menue.js` direkt von ihrer Seite ein; Einträge und Aussehen werden nur dort gepflegt.
+Hier wird lediglich die Breite an den Inhalt angeglichen (`nav.menue ul` in `web/style.css`).
+
 Der Workflow `.github/workflows/bic-pages.yml` stellt Seite und Daten zusammen und veröffentlicht sie
 auf GitHub Pages – nach jedem täglichen Update und bei jeder Änderung an Oberfläche, Daten oder Code auf `main`.
 Bauen und Veröffentlichen laufen in getrennten Jobs.
