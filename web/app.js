@@ -280,11 +280,81 @@ function renderFilters(conf) {
   conf.filter.forEach((_, i) => $(`#f-${i}`).addEventListener("change", applyFilter));
 }
 
+/* ---------- Länderauswahl (Aufklappmenü mit Flagge, Kürzel, Name) ---------- */
+
+// Flagge als Emoji aus dem Ländercode (Regional-Indicator-Zeichen); Windows zeigt dafür nur Buchstaben
+const flagge = (cc) => String.fromCodePoint(...[...cc].map((c) => 0x1f1a5 + c.charCodeAt(0)));
+const OHNE_FLAGGEN = /Windows/.test(navigator.userAgent);
+const landHtml = (cc) => `${OHNE_FLAGGEN ? "" : `<span class="flag" aria-hidden="true">${flagge(cc)}</span>`}` +
+  `<span class="cc">${esc(cc)}</span><span class="cn">${esc(state.laender[cc].name)}</span>`;
+
+function landWahlBauen() {
+  const box = $("#countries"), knopf = $("#land-knopf"), liste = $("#land-liste");
+  liste.innerHTML = Object.keys(state.laender).map((cc) =>
+    `<li role="option" id="land-${esc(cc)}" data-country="${esc(cc)}" aria-selected="false">${landHtml(cc)}</li>`).join("");
+  const optionen = () => [...liste.querySelectorAll("[role=option]")];
+  let markiert = -1;
+  const markieren = (i) => {
+    const o = optionen();
+    markiert = Math.max(0, Math.min(o.length - 1, i));
+    o.forEach((el, j) => el.classList.toggle("markiert", j === markiert));
+    liste.setAttribute("aria-activedescendant", o[markiert].id);
+    o[markiert].scrollIntoView({ block: "nearest" });
+  };
+  const oeffnen = () => {
+    liste.hidden = false;
+    knopf.setAttribute("aria-expanded", "true");
+    markieren(optionen().findIndex((o) => o.dataset.country === state.country));
+    liste.focus();
+  };
+  const schliessen = (fokus = true) => {
+    liste.hidden = true;
+    knopf.setAttribute("aria-expanded", "false");
+    if (fokus) knopf.focus();
+  };
+  const waehlen = (cc) => {
+    schliessen();
+    if (cc && cc !== state.country) selectCountry(cc);
+  };
+  knopf.addEventListener("click", () => (liste.hidden ? oeffnen() : schliessen()));
+  knopf.addEventListener("keydown", (e) => {
+    if (["ArrowDown", "ArrowUp"].includes(e.key)) { e.preventDefault(); oeffnen(); }
+  });
+  liste.addEventListener("click", (e) => waehlen(e.target.closest("[role=option]")?.dataset.country));
+  liste.addEventListener("mousemove", (e) => {
+    const o = e.target.closest("[role=option]");
+    if (o) markieren(optionen().indexOf(o));
+  });
+  liste.addEventListener("keydown", (e) => {
+    const o = optionen();
+    if (e.key === "ArrowDown") markieren(markiert + 1);
+    else if (e.key === "ArrowUp") markieren(markiert - 1);
+    else if (e.key === "Home") markieren(0);
+    else if (e.key === "End") markieren(o.length - 1);
+    else if (e.key === "Enter" || e.key === " ") waehlen(o[markiert]?.dataset.country);
+    else if (e.key === "Escape" || e.key === "Tab") { schliessen(e.key === "Escape"); return; }
+    else if (/^[a-z]$/i.test(e.key)) {  // zum ersten Land mit diesem Anfangsbuchstaben (Kürzel oder Name)
+      const k = e.key.toUpperCase();
+      const i = o.findIndex((el, j) => j > markiert && (el.dataset.country[0] === k || el.querySelector(".cn").textContent[0].toUpperCase() === k));
+      const j = i >= 0 ? i : o.findIndex((el) => el.dataset.country[0] === k || el.querySelector(".cn").textContent[0].toUpperCase() === k);
+      if (j >= 0) markieren(j);
+    } else return;
+    e.preventDefault();
+  });
+  document.addEventListener("click", (e) => { if (!liste.hidden && !box.contains(e.target)) schliessen(false); });
+}
+
+function landWahlZeigen(cc) {
+  $("#land-knopf-inhalt").innerHTML = landHtml(cc);
+  $("#land-knopf").setAttribute("aria-label", `Land: ${state.laender[cc].name} – ändern`);
+  document.querySelectorAll("#land-liste [role=option]").forEach((o) => o.setAttribute("aria-selected", String(o.dataset.country === cc)));
+}
+
 async function selectCountry(cc) {
   if (!state.laender[cc]) cc = Object.keys(state.laender)[0];
   state.country = cc;
   const conf = C();
-  document.querySelectorAll("[data-country]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.country === cc)));
+  landWahlZeigen(cc);
   $("#source").textContent = conf.quelle.kurz;
   renderAttribution(conf);
   $("#q").placeholder = conf.suche_platzhalter;
@@ -371,11 +441,7 @@ async function init() {
     $("#rows").innerHTML = `<tr><td colspan="5" class="empty">Länderliste konnte nicht geladen werden (${esc(err.message)}).</td></tr>`;
     return;
   }
-  $("#countries").innerHTML = Object.entries(state.laender).map(([cc, l]) =>
-    `<button type="button" data-country="${esc(cc)}" aria-pressed="false" title="${esc(l.name)}" aria-label="${esc(l.name)}"><span class="cc">${esc(cc)}</span><span class="cn"> ${esc(l.name)}</span></button>`).join("");
-  document.querySelectorAll("[data-country]").forEach((b) => b.addEventListener("click", () => {
-    if (b.dataset.country !== state.country) selectCountry(b.dataset.country);
-  }));
+  landWahlBauen();
   const quellen = new Map(Object.values(state.laender).map((l) => [l.quelle.url, l.quelle]));
   $("#sources").innerHTML = [...quellen.values()].map((q) =>
     `<a href="${esc(q.url)}">${esc(q.name.split(" – ")[0])}</a>${q.bedingungen !== q.url ? ` (<a href="${esc(q.bedingungen)}">Bedingungen</a>)` : ""}`).join(", ");

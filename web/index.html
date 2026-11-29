@@ -14,8 +14,14 @@
   <header class="top">
     <div class="wrap">
       <div class="title-row">
+        <div class="country" id="countries">
+          <button type="button" id="land-knopf" aria-haspopup="listbox" aria-expanded="false" aria-controls="land-liste">
+            <span id="land-knopf-inhalt">Land</span>
+            <svg class="pfeil" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul id="land-liste" role="listbox" aria-label="Land" tabindex="-1" hidden></ul>
+        </div>
         <h1>BIC-Verzeichnis</h1>
-        <div class="country" role="group" aria-label="Land" id="countries"></div>
       </div>
       <p class="sub">Bankleitzahl und BIC aller Zahlungsdienstleister laut <span id="source"></span> · <span id="meta">lädt …</span></p>
       <nav class="tabs" role="tablist">
