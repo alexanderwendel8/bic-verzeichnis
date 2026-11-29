@@ -170,16 +170,16 @@ dl.kv dd { margin: 0; overflow-wrap: anywhere; }
 .foot { margin-top: 40px; color: var(--muted); font-size: .85em; }
 .foot p { margin: 0 0 6px; }
 /* Quellen und rechtliche Hinweise: klar vom Inhalt getrennt, aber immer sichtbar */
-.rechtliches { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 22px 0 18px; }
-.rechtliches h2 { margin: 0 0 14px; font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.rechtliches h3 { margin: 0 0 6px; font-size: .9rem; color: var(--text); }
-.rechtliches-raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px 32px; }
+.rechtliches { font-size: .88em; line-height: 1.5; background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 22px 0 18px; }
+.rechtliches h2 { margin: 0 0 12px; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.rechtliches h3 { margin: 0 0 4px; font-size: .78rem; color: var(--text); }
+.rechtliches-raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px 32px; }
 .rechtliches .block-breit { grid-column: 1 / -1; }
 .rechtliches .attribution { color: var(--text); }
 .rechtliches .swift { font-size: .92em; }
 .quellenliste { list-style: none; margin: 0; padding: 0; columns: 3 260px; column-gap: 32px; }
-.quellenliste li { break-inside: avoid; margin: 0 0 5px; }
-.foot-links { padding-top: 14px; padding-bottom: 28px; color: var(--text); }
+.quellenliste li { break-inside: avoid; margin: 0 0 2px; }
+.foot-links { padding-top: 12px; padding-bottom: 24px; font-size: .92em; color: var(--text); }
 
 @media (max-width: 720px) { .hide-md { display: none; } }
 @media (max-width: 520px) {
