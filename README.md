@@ -97,7 +97,7 @@ Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und S
 
 👉 **[alexanderwendel8.github.io/bic-verzeichnis](https://alexanderwendel8.github.io/bic-verzeichnis/)**
 
-- **Land wählen:** oben das Land umschalten (AT, DE, CH, LI, IT, CZ, SK, HU, SI, BE, ES, FR, PL, LV, LT, EE, NL, HR, RO, CY, BG, MT, GR, PT, IE, MC, SM).
+- **Land wählen:** oben links im Aufklappmenü (Flagge, Kürzel und Name; auch mit der Tastatur bedienbar, ein Buchstabe springt zum Land).
 - **Suchen:** Bankleitzahl, BIC, Banknamen oder Ort eintippen, die Treffer erscheinen sofort.
   Ein Klick auf eine Bank zeigt alle Details, BLZ und BIC lassen sich mit einem Klick kopieren.
   In Deutschland findet die Suche auch Filial-BICs und frühere Banknamen und zeigt, zu welcher
@@ -509,6 +509,10 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
 Ort, LEI; in Deutschland auch Filial-BICs und Filialnamen), Filtern nach Bundesland und Sektor (Österreich),
 Detailansicht mit Link zu GLEIF bzw. Filialliste und einer Übersicht aller Änderungen je Land.
 Über `#land=DE&q=…` in der Adresse lässt sich eine Suche direkt verlinken.
+
+Das Menü ganz oben (IBAN-Prüfung, BIC-Verzeichnis) ist gemeinsam mit der [IBAN-Prüfung](https://github.com/alexanderwendel8/iban-pruefung):
+`web/index.html` bindet deren `web/menue.js` direkt von ihrer Seite ein; Einträge und Aussehen werden nur dort gepflegt.
+Hier wird lediglich die Breite an den Inhalt angeglichen (`nav.menue ul` in `web/style.css`).
 
 Der Workflow `.github/workflows/bic-pages.yml` stellt Seite und Daten zusammen und veröffentlicht sie
 auf GitHub Pages – nach jedem täglichen Update und bei jeder Änderung an Oberfläche, Daten oder Code auf `main`.
