@@ -304,6 +304,7 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 | `update.py` | lädt alle (oder ausgewählte) Länder und protokolliert Änderungen |
 | `build_site.py` | stellt Webseite, `laender.json` und API für GitHub Pages zusammen (API nicht im Repo abgelegt) |
 | `web/` | Weboberfläche (statisch, ohne Build-Schritt; Länder kommen aus `laender.json`) |
+| `web/flaggen/` | Flaggen der Länderauswahl als SVG aus [flag-icons](https://github.com/lipis/flag-icons) (MIT); neues Land: Datei `<land>.svg` ergänzen |
 | `data/<land>/bankleitzahlen.csv` | aktueller Stand, eine Zeile je Bankleitzahl |
 | `data/<land>/filialen.csv` | weitere Orte je Bankleitzahl (Deutschland: Zusatzeinträge, Italien: Filialen mit CAB) |
 | `data/<land>/meta.json` | Angaben zur verwendeten Quelldatei (z. B. Gültigkeit in DE, CZ und HU, Version in BE, frühere Codes in ES, Stand in FR, Veröffentlichung in PL, verwendete Datei in LT und LV, Stand der Listen in EE, PSRI-Liste in NL, Überführungen in CH/LI, Fusionen in IT) |
@@ -610,6 +611,9 @@ gültige Bankleitzahlendatei), `data/cz/original-cnb.csv`, `data/sk/original-nbs
 der Webseite als „Originaldatei“ verlinkt. Auch der Banco de España verlangt eine Wiedergabe ohne Änderung des
 Inhalts; seine täglich neue Originaldatei wird auf der Webseite direkt beim Banco de España verlinkt, ebenso die
 Originaldaten von REGAFI (Frankreich), EWIB (Polen) und die `.xls`-Datei der Latvijas Banka.
+
+**Flaggen** der Länderauswahl: [flag-icons](https://github.com/lipis/flag-icons) 7.6.0, © 2013 Panayiotis Lipiridis,
+MIT-Lizenz (`web/flaggen/LICENSE`).
 
 **Logos** der Notenbanken werden nicht verwendet; deren Nutzung ist bei allen Quellen genehmigungspflichtig.
 

@@ -76,7 +76,7 @@ a { color: var(--accent); }
 #land-liste li.markiert { background: var(--accent-soft); }
 #land-liste li[aria-selected="true"] { font-weight: 600; }
 #land-liste li[aria-selected="true"]::after { content: "✓"; margin-left: auto; padding-left: 12px; color: var(--accent); }
-.country .flag { font-size: 1.15em; line-height: 1; }
+.country .flag { flex: none; width: 20px; height: 15px; border-radius: 2px; box-shadow: 0 0 0 1px rgb(0 0 0 / .12); object-fit: cover; }
 .country .cc { font-family: var(--mono); font-size: .85em; color: var(--accent); min-width: 2ch; }
 .tabs { display: flex; gap: 4px; align-items: center; }
 .download {

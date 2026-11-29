@@ -4,7 +4,7 @@
   python3 build_site.py _site
 
 Ergebnis:
-  <ziel>/index.html, app.js, style.css      Weboberfläche (aus web/)
+  <ziel>/index.html, app.js, style.css      Weboberfläche (aus web/, mit web/flaggen/)
   <ziel>/laender.json                       Länder und ihre Einstellungen für die Weboberfläche
   <ziel>/build.json                         Datum der Erzeugung („geprüft am“)
   <ziel>/data/…, <ziel>/changes/…           Rohdaten und Änderungsprotokolle zum Herunterladen
@@ -67,7 +67,10 @@ def main() -> int:
 
     # Weboberfläche und Rohdaten
     for f in (kern.BASIS / "web").iterdir():
-        shutil.copy2(f, ziel / f.name)
+        if f.is_dir():  # z. B. web/flaggen/
+            shutil.copytree(f, ziel / f.name)
+        else:
+            shutil.copy2(f, ziel / f.name)
     shutil.copytree(kern.BASIS / "data", ziel / "data")
     if (kern.BASIS / "changes").exists():
         shutil.copytree(kern.BASIS / "changes", ziel / "changes")
