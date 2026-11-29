@@ -18,7 +18,7 @@ Optional:
   original_url(meta) -> str                   dasselbe, wenn der Link je Version wechselt
 """
 
-from laender import at, be, bg, ch, cy, cz, de, ee, es, fr, gr, hr, hu, ie, it, li, lt, lv, mc, mt, nl, pl, pt, ro, si, sk, sm
+from laender import ad, at, be, bg, ch, cy, cz, de, ee, es, fr, gr, hr, hu, ie, it, li, lt, lv, mc, mt, nl, pl, pt, ro, si, sk, sm, va
 
 # Reihenfolge = Reihenfolge der Länderknöpfe auf der Webseite
-LAENDER = {m.CODE: m for m in (at, de, ch, li, it, cz, sk, hu, si, be, es, fr, pl, lv, lt, ee, nl, hr, ro, cy, gr, mt, bg, pt, ie, mc, sm)}
+LAENDER = {m.CODE: m for m in (at, de, ch, li, it, cz, sk, hu, si, be, es, fr, pl, lv, lt, ee, nl, hr, ro, cy, gr, mt, bg, pt, ie, mc, sm, ad, va)}
