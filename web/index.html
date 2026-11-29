@@ -66,17 +66,36 @@
     <div id="detail-body"></div>
   </dialog>
 
-  <footer class="wrap foot">
-    <p class="foot-links">
+  <footer class="foot">
+    <section class="rechtliches" aria-labelledby="rechtliches-titel">
+      <div class="wrap">
+        <h2 id="rechtliches-titel">Quellen und rechtliche Hinweise</h2>
+        <div class="rechtliches-raster">
+          <div class="block">
+            <h3>Quelle der angezeigten Daten</h3>
+            <p class="attribution" id="attribution"></p>
+            <p class="swift" id="swift" hidden></p>
+          </div>
+          <div class="block">
+            <h3>Weiterverwendung und Haftung</h3>
+            <p>Alle Angaben stammen aus den genannten Quellen und werden ohne Gewähr weitergegeben. Wer die Daten, die
+              CSV-Dateien oder die API weiterverwendet, muss die Quellenangaben des jeweiligen Landes sichtbar mitführen –
+              Wortlaut und Bedingungen je Quelle in der
+              <a href="https://github.com/alexanderwendel8/bic-verzeichnis#quellen-und-lizenzen">README</a>.</p>
+          </div>
+          <div class="block block-breit">
+            <h3>Alle Quellen</h3>
+            <ul id="sources" class="quellenliste"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap foot-links">
       Ein Projekt von <strong>Alexander Wendel</strong>
       · <a href="https://github.com/alexanderwendel8/bic-verzeichnis#readme">README</a>
       · <a class="dl" href="data/sepa-zv-vz_gesamt.csv" download>CSV herunterladen</a>
       · <a href="https://github.com/alexanderwendel8/bic-verzeichnis#api">API</a>
-    </p>
-    <p class="attribution" id="attribution"></p>
-    <p class="swift" id="swift" hidden></p>
-    <p>Alle Quellen: <span id="sources"></span>. Angaben ohne Gewähr. Wer die Daten oder die API weiterverwendet, muss
-      die Quellenangaben sichtbar mitführen – Details in der <a href="https://github.com/alexanderwendel8/bic-verzeichnis#quellen-und-lizenzen">README</a>.</p>
+    </div>
   </footer>
 
   <script src="app.js"></script>
