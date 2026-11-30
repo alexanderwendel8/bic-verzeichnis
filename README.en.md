@@ -318,6 +318,7 @@ change log, storage, API and website – is the same code for all countries.
 | `laender/_gleif.py` | BICs from the GLEIF BIC/LEI mapping including the SWIFT notice (Italy, Spain, France, Estonia, Netherlands), loaded only once per run, and correction lists |
 | `kern.py` | shared part: comparison, change log, storage, API entries |
 | `README.md`, `README.en.md` | this description in German and English; **always change both together** (see `CLAUDE.md`, checked by `.github/workflows/readme-sync.yml`) |
+| `CHANGELOG.md`, `CHANGELOG.en.md` | changes to the project by date (new countries, sources, website, API); likewise always change both together |
 | `update.py` | loads all (or selected) countries and logs changes |
 | `build_site.py` | assembles the website, `laender.json` and the API for GitHub Pages (API not stored in the repo) |
 | `web/` | web interface (static, no build step; countries come from `laender.json`) |

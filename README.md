@@ -316,6 +316,7 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 | `laender/_gleif.py` | BICs aus der BIC/LEI-Zuordnung von GLEIF samt SWIFT-Hinweis (Italien, Spanien, Frankreich, Estland, Niederlande), je Lauf nur einmal geladen, und Korrekturlisten |
 | `kern.py` | gemeinsamer Teil: Vergleich, Änderungsprotokoll, Ablage, API-Einträge |
 | `README.md`, `README.en.md` | diese Beschreibung auf Deutsch und Englisch; **immer beide gemeinsam ändern** (siehe `CLAUDE.md`, geprüft von `.github/workflows/readme-sync.yml`) |
+| `CHANGELOG.md`, `CHANGELOG.en.md` | Änderungen am Projekt nach Datum (neue Länder, Quellen, Website, API); ebenfalls immer beide gemeinsam ändern |
 | `update.py` | lädt alle (oder ausgewählte) Länder und protokolliert Änderungen |
 | `build_site.py` | stellt Webseite, `laender.json` und API für GitHub Pages zusammen (API nicht im Repo abgelegt) |
 | `web/` | Weboberfläche (statisch, ohne Build-Schritt; Länder kommen aus `laender.json`) |

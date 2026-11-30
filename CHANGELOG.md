@@ -1,0 +1,81 @@
+**Deutsch** · [English](CHANGELOG.en.md)
+
+# Änderungen am Projekt
+
+Neue Länder, Quellen, Website und API, nach Datum (jüngste zuerst), mit Verweis auf den Pull Request. Änderungen an
+den **Daten** (neue, geänderte, entfernte Bankleitzahlen) stehen nicht hier, sondern je Land unter `changes/<land>/`
+und auf der Website im Reiter „Änderungen“.
+
+## 2026-11-30
+
+### Neu
+
+- Norwegen: Bankcodes und BICs von Bits AS (Teilnehmer am Clearing NICS), mit Erlaubnis von Bits AS
+- Andorra und Vatikanstadt: kleine Listen von Hand mit Beleg je Eintrag, BICs über GLEIF (#27)
+- Vorschaubild beim Teilen des Links (Open Graph) und Skript `werkzeuge/vorschau.py` zum Neuerzeugen (#32)
+- README auf Englisch (`README.en.md`) und Regel, beide Fassungen gemeinsam zu pflegen, mit Prüfung im Pull Request (#31)
+- Dieses Changelog auf Deutsch und Englisch
+
+### Geändert
+
+- Kopf: Favicon vor der Überschrift, Länderauswahl nach der Überschrift (#30)
+- Fußbereich: „Alle Quellen“ als Überschrift wie in der IBAN-Prüfung (#28), Flaggen-Hinweis in die Quellenliste
+  verschoben (#29)
+
+## 2026-11-29
+
+### Neu
+
+- Portugal und Irland: abgeleitet aus Listen der EZB und GLEIF (#20)
+- Monaco (aus REGAFI) und San Marino (Liste von Hand nach dem Register der BCSM) (#21)
+- Gemeinsames Menü mit der IBAN-Prüfung, Länderauswahl als Aufklappmenü (#22)
+- Echte Flaggen als SVG in der Länderauswahl (#23)
+
+### Geändert
+
+- Quellen und rechtliche Hinweise klar vom Inhalt getrennt, kleinere Schrift (#24)
+- Slowenien: Link zu den Nutzungsbedingungen auf `www.bsi.si` (#25)
+
+### Behoben
+
+- Kroatien: bis zu vier Abrufversuche, wenn der Server der HNB nicht rechtzeitig antwortet (#26)
+
+## 2026-11-28
+
+### Neu
+
+- Frankreich (REGAFI) und Polen (EWIB der NBP) (#14)
+- Litauen und Lettland (#15)
+- Estland: Bankcodes der Finantsinspektsioon, BICs über GLEIF (#16)
+- Niederlande: abgeleitet aus Listen der EZB und GLEIF (#17)
+- Kroatien und Rumänien (#18)
+- Zypern, Bulgarien, Malta und Griechenland (#19)
+
+## 2026-11-27
+
+### Neu
+
+- Statische JSON-API: Bankdaten je Land und Bankleitzahl (#4)
+- Deutschland: Bankleitzahlendatei der Bundesbank (#5)
+- Länder-Module; Schweiz, Liechtenstein, Tschechien und Slowakei (#7)
+- Ungarn und Slowenien (#9)
+- Italien: Register der Banca d'Italia, BICs über GLEIF (#10)
+- Belgien und Spanien (#13)
+
+### Geändert
+
+- Quellenangaben und Lizenzhinweise nach den Nutzungsbedingungen jeder Quelle (#11, #12)
+- README: Schweizer Beispiel mit echter IID (#8)
+
+### Behoben
+
+- Veröffentlichung auf GitHub Pages: Bauen und Veröffentlichen in getrennten Jobs (#6)
+
+## 2026-11-26
+
+### Neu
+
+- Projekt aus dem Repository „tools“ übernommen: österreichisches SEPA-Zahlungsverkehrs-Verzeichnis der OeNB,
+  täglicher Abgleich mit Änderungsprotokoll, Weboberfläche (#1)
+- Weboberfläche: Autor, README-Link und CSV-Download (#2)
+- README mit leicht verständlicher Einleitung (#3)

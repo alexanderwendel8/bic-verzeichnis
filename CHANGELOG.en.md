@@ -1,0 +1,81 @@
+[Deutsch](CHANGELOG.md) · **English**
+
+# Project changelog
+
+New countries, sources, website and API, by date (most recent first), with a reference to the pull request. Changes
+to the **data** (new, changed, removed bank codes) are not listed here; they are in `changes/<land>/` per country
+and on the website in the „Änderungen“ (changes) tab.
+
+## 2026-11-30
+
+### Added
+
+- Norway: bank codes and BICs from Bits AS (participants in the NICS clearing), with permission from Bits AS
+- Andorra and Vatican City: small hand-maintained lists with evidence per entry, BICs via GLEIF (#27)
+- Preview image when the link is shared (Open Graph) and script `werkzeuge/vorschau.py` to regenerate it (#32)
+- English README (`README.en.md`) and rule to keep both versions in sync, checked in every pull request (#31)
+- This changelog in German and English
+
+### Changed
+
+- Header: favicon before the title, country selector after the title (#30)
+- Footer: „Alle Quellen“ (all sources) as a heading like in the IBAN check (#28), flag credit moved into the list of
+  sources (#29)
+
+## 2026-11-29
+
+### Added
+
+- Portugal and Ireland: derived from ECB lists and GLEIF (#20)
+- Monaco (from REGAFI) and San Marino (hand-maintained list based on the BCSM register) (#21)
+- Shared menu with the IBAN check, country selector as a drop-down menu (#22)
+- Real SVG flags in the country selector (#23)
+
+### Changed
+
+- Sources and legal notices clearly separated from the content, smaller font (#24)
+- Slovenia: link to the terms of use on `www.bsi.si` (#25)
+
+### Fixed
+
+- Croatia: up to four download attempts when the HNB server does not respond in time (#26)
+
+## 2026-11-28
+
+### Added
+
+- France (REGAFI) and Poland (EWIB of the NBP) (#14)
+- Lithuania and Latvia (#15)
+- Estonia: bank codes of the Finantsinspektsioon, BICs via GLEIF (#16)
+- Netherlands: derived from ECB lists and GLEIF (#17)
+- Croatia and Romania (#18)
+- Cyprus, Bulgaria, Malta and Greece (#19)
+
+## 2026-11-27
+
+### Added
+
+- Static JSON API: bank data per country and bank code (#4)
+- Germany: bank code file of the Deutsche Bundesbank (#5)
+- Country modules; Switzerland, Liechtenstein, Czech Republic and Slovakia (#7)
+- Hungary and Slovenia (#9)
+- Italy: register of the Banca d'Italia, BICs via GLEIF (#10)
+- Belgium and Spain (#13)
+
+### Changed
+
+- Attributions and licence notices according to each source's terms of use (#11, #12)
+- README: Swiss example with a real IID (#8)
+
+### Fixed
+
+- Publishing on GitHub Pages: build and deploy in separate jobs (#6)
+
+## 2026-11-26
+
+### Added
+
+- Project taken over from the “tools” repository: Austrian SEPA payment directory of the OeNB, daily comparison with
+  change log, web interface (#1)
+- Web interface: author, README link and CSV download (#2)
+- README with an easy-to-understand introduction (#3)
