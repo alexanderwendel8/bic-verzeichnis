@@ -10,7 +10,7 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Added
 
-- Luxembourg: Luxembourg Register of IBAN-BIC Codes of the ABBL, with permission from the ABBL
+- Luxembourg: Luxembourg Register of IBAN-BIC Codes of the ABBL, with permission from the ABBL (#36)
 - Norway: bank codes and BICs from Bits AS (participants in the NICS clearing), with permission from Bits AS (#33)
 - Andorra and Vatican City: small hand-maintained lists with evidence per entry, BICs via GLEIF (#27)
 - Preview image when the link is shared (Open Graph) and script `werkzeuge/vorschau.py` to regenerate it (#32)
