@@ -10,6 +10,7 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Neu
 
+- Luxemburg: Luxembourg Register of IBAN-BIC Codes der ABBL, mit Erlaubnis der ABBL
 - Norwegen: Bankcodes und BICs von Bits AS (Teilnehmer am Clearing NICS), mit Erlaubnis von Bits AS (#33)
 - Andorra und Vatikanstadt: kleine Listen von Hand mit Beleg je Eintrag, BICs über GLEIF (#27)
 - Vorschaubild beim Teilen des Links (Open Graph) und Skript `werkzeuge/vorschau.py` zum Neuerzeugen (#32)

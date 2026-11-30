@@ -36,6 +36,7 @@ For a bank transfer you need the account number (IBAN) and often also the **BIC*
 - **San Marino:** the five-digit ABI code at positions 6 to 10 (`SM.. X 06067 …` → `06067`, Cassa di Risparmio)
 - **Andorra:** four digits at positions 5 to 8, followed by the branch code (`AD.. 0007 0039 …` → `0007`, MoraBanc)
 - **Vatican City:** three digits at positions 5 to 7 (`VA.. 001 …` → `001`, IOR)
+- **Luxembourg:** three digits at positions 5 to 7 (`LU.. 001 …` → `001`, Spuerkeess)
 - **Norway:** four digits at positions 5 to 8 (`NO93 8601 …` → `8601`, Danske Bank); a bank usually has many codes
 - **Ireland:** four letters at positions 5 to 8 (= start of the BIC, `IE.. AIBK …` → `AIBK`, AIB), followed by the sort code;
   **derived**
@@ -44,7 +45,7 @@ For a bank transfer you need the account number (IBAN) and often also the **BIC*
 
 This project collects the BICs and bank codes of all banks in Austria and its neighbouring countries
 Germany, Switzerland, Liechtenstein, Italy, the Czech Republic, Slovakia, Hungary and Slovenia, as well as further EU countries
-(Belgium, Spain, France, Poland, Lithuania, Latvia, Estonia, the Netherlands, Croatia, Romania, Cyprus, Bulgaria, Malta, Greece, Portugal, Ireland, plus Monaco, San Marino, Andorra, Vatican City and Norway) in one place and keeps them up to date.
+(Belgium, Spain, France, Poland, Lithuania, Latvia, Estonia, the Netherlands, Croatia, Romania, Cyprus, Bulgaria, Malta, Greece, Portugal, Ireland, plus Monaco, San Marino, Andorra, Vatican City, Norway and Luxembourg) in one place and keeps them up to date.
 
 ## What it does
 
@@ -94,6 +95,8 @@ Germany, Switzerland, Liechtenstein, Italy, the Czech Republic, Slovakia, Hungar
     Holy See, BIC via GLEIF
   - Norway: the [IBAN-BIC table](https://bits.no/iban) of Bits AS (participants in the NICS clearing), with
     permission from Bits
+  - Luxembourg: the [Luxembourg Register of IBAN-BIC Codes](https://www.abbl.lu/professionals/payments/luxembourg-register-of-iban-bic-codes/)
+    of the banking association ABBL, with permission from the ABBL
   - Bulgaria, Malta, Greece, Portugal, Ireland: **derived, not official** from the ECB's MFI list (Bulgaria additionally from
     the participant lists of the Българска народна банка) and the BICs from GLEIF – the central banks do not publish a
     retrievable list of bank codes
@@ -190,7 +193,7 @@ Example for Germany: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.githu
 | `/api/v1/{land}/alle.json` | All banks of a country with all data in one file (compact) |
 | `/api/v1/index.json` | Overview: supported countries and number of banks |
 
-- **Country:** `AT`, `DE`, `CH`, `LI`, `IT`, `CZ`, `SK`, `HU`, `SI`, `BE`, `ES`, `FR`, `PL`, `LV`, `LT`, `EE`, `NL`, `HR`, `RO`, `CY`, `BG`, `MT`, `GR`, `PT`, `IE`, `MC`, `SM`, `AD`, `VA` or `NO`; lower case works too.
+- **Country:** `AT`, `DE`, `CH`, `LI`, `IT`, `CZ`, `SK`, `HU`, `SI`, `BE`, `ES`, `FR`, `PL`, `LV`, `LT`, `EE`, `NL`, `HR`, `RO`, `CY`, `BG`, `MT`, `GR`, `PT`, `IE`, `MC`, `SM`, `AD`, `VA`, `NO` or `LU`; lower case works too.
 - **Bank code Austria:** five digits as in the IBAN (`00100`) or without leading zeros (`100`).
 - **Bank code Germany:** always eight digits (`10010010`).
 - **Bank code Switzerland/Liechtenstein:** the IID, five digits (`00100`) or without leading zeros (`100`).
@@ -204,7 +207,7 @@ Example for Germany: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.githu
 - **Bank code Cyprus and Greece:** three digits (`002`, `011`). **Bulgaria and Malta:** four letters (`STSA`, `VALL`).
 - **Bank code Portugal:** four digits (`0033`). **Ireland:** four letters (`AIBK`).
 - **Bank code Monaco and San Marino:** five digits (`17569`, `06067`). **Andorra:** four digits (`0007`).
-  **Norway:** four digits (`8601`).
+  **Norway:** four digits (`8601`). **Luxembourg:** three digits (`001`).
   **Vatican City:** three digits (`001`).
 - **Bank code Italy:** the ABI code, five digits (`03069`) or without leading zeros (`3069`). The CAB codes
   are in `filialen`.
@@ -309,7 +312,7 @@ change log, storage, API and website – is the same code for all countries.
 | Path | Content |
 |---|---|
 | `laender/__init__.py` | List of countries and description of what a country module must provide |
-| `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py`, `no.py` | per country: download, conversion, API fields, website settings |
+| `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py`, `no.py`, `lu.py` | per country: download, conversion, API fields, website settings |
 | `laender/_handliste.py` | shared helpers for hand-maintained lists (Andorra, Vatican City): validation of the rows, check of the BICs against GLEIF |
 | `laender/_six.py` | shared SIX source for Switzerland and Liechtenstein |
 | `laender/_xlsx.py` | reads Excel files (`.xlsx`) without an additional library (Hungary, Belgium, Spain, Croatia, Cyprus, Bulgaria) |
@@ -530,6 +533,17 @@ This is followed by the entry (for `entfernt` the last known state). The key for
   is for information only, is updated when changes are reported from NICS and may lag a few days behind the NICS
   register; technical availability is not guaranteed.
 
+**Luxembourg – peculiarities of the source:**
+
+- The three-digit codes are assigned by the banking association ABBL in coordination with the Luxembourg supervisory
+  authorities. The current version of the register is an Excel file on the ABBL's document server; the link (with a
+  token and the version number in the file name) is read from the publication page each time. The version number and
+  the date of the page are kept as the data state.
+- On request, the ABBL permitted redistribution by e-mail of 30 November 2026: data unmodified, kept up to date (at
+  least weekly, here daily) and with the attribution “Source: ABBL, Luxembourg Register of IBAN-BIC Codes”
+  including a link to the register. The values are therefore taken over unchanged; the original file is included in
+  `data/lu/`.
+
 **Italy – peculiarities of the source:**
 
 - In its download area („Area download“ of the registers) the Banca d'Italia offers daily updated files as
@@ -630,6 +644,7 @@ directory.
 | SM | Banca Centrale della Repubblica di San Marino | Fonte: Banca Centrale della Repubblica di San Marino. Von Hand übernommen, BICs von GLEIF. | No permission for redistribution on the website; the BCSM publishes the register details „ai sensi di legge“. Only the ABI codes of individual institutions are adopted, each with evidence. |
 | AD | Andorran Banking | Font: Andorran Banking – Codificació de les oficines bancàries d'Andorra. Nur Bankcodes von Hand übernommen, BICs von GLEIF. | [Legal warning](https://www.andorranbanking.ad/en/footer-links/legal-warning-2/): reproduction and distribution only „with the prior written consent of ANDORRAN BANKING“. Only the four bank codes are adopted as individual facts, each with evidence, not the document. |
 | VA | Holy See (official websites with IBAN details) | Bankcode 001 nach IBAN-Angaben des Heiligen Stuhls, von Hand übernommen; BIC von GLEIF. | [Terms of use](https://www.vatican.va/content/vatican/en/legal-notes.html): „The reproduction and collection of Contents for reasons other than personal use is expressly prohibited“. Only the bank code is adopted as an individual fact with a link to the evidence, no content of the pages. |
+| LU | ABBL (Luxembourg Bankers' Association) | Source: ABBL, Luxembourg Register of IBAN-BIC Codes. Mit Link zum Register; Inhalt unverändert, nur in CSV/JSON umgewandelt. | Permission from the ABBL by e-mail of 30 November 2026: redistribution allowed “provided that the data remains unmodified, is kept up to date … and includes the following attribution: ‘Source: ABBL, Luxembourg Register of IBAN-BIC Codes’”, with a link to the register. |
 | NO | Bits AS | Kilde: Bits AS – IBAN-BIC Tabell for deltakende banker i NICS. Mit Erlaubnis von Bits AS; nur zur Information, kann einige Tage hinter dem NICS-Register liegen. | No published terms. Permission from Bits AS by e-mail of 30 November 2026: “We have no restrictions for the use that you request” (daily download, publication with attribution, change log, further reuse); no guarantee of technical availability. |
 | ES | Banco de España | Fuente: Banco de España. Geändert: gefiltert, umformatiert, BICs von GLEIF ergänzt. | [Aviso legal](https://www.bde.es/wbe/es/pie/aviso-legal/): reproduction permitted if it is done „fielmente, sin manipular ni alterar los contenidos“ and the Banco de España is cited as the source |
 

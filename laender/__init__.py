@@ -18,9 +18,9 @@ Optional:
   original_url(meta) -> str                   dasselbe, wenn der Link je Version wechselt
 """
 
-from laender import ad, at, be, bg, ch, cy, cz, de, ee, es, fr, gr, hr, hu, ie, it, li, lt, lv, mc, mt, nl, no, pl, pt, ro, si, sk, sm, va
+from laender import ad, at, be, bg, ch, cy, cz, de, ee, es, fr, gr, hr, hu, ie, it, li, lt, lu, lv, mc, mt, nl, no, pl, pt, ro, si, sk, sm, va
 
-_ALLE = (ad, at, be, bg, ch, cy, cz, de, ee, es, fr, gr, hr, hu, ie, it, li, lt, lv, mc, mt, nl, no, pl, pt, ro, si, sk, sm, va)
+_ALLE = (ad, at, be, bg, ch, cy, cz, de, ee, es, fr, gr, hr, hu, ie, it, li, lt, lu, lv, mc, mt, nl, no, pl, pt, ro, si, sk, sm, va)
 
 
 def _sortierung(m) -> tuple:
