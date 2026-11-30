@@ -443,7 +443,8 @@ async function init() {
   landWahlBauen();
   const quellen = new Map(Object.values(state.laender).map((l) => [l.quelle.url, l.quelle]));
   $("#sources").innerHTML = [...quellen.values()].map((q) =>
-    `<li><a href="${esc(q.url)}">${esc(q.name.split(" – ")[0])}</a>${q.bedingungen !== q.url ? ` · <a href="${esc(q.bedingungen)}">Bedingungen</a>` : ""}</li>`).join("");
+    `<li><a href="${esc(q.url)}">${esc(q.name.split(" – ")[0])}</a>${q.bedingungen !== q.url ? ` · <a href="${esc(q.bedingungen)}">Bedingungen</a>` : ""}</li>`).join("") +
+    `<li>Flaggen: <a href="https://github.com/lipis/flag-icons">flag-icons</a> · <a href="https://github.com/lipis/flag-icons/blob/main/LICENSE">MIT-Lizenz</a></li>`;
 
   const params = new URLSearchParams(location.hash.slice(1));
   if (params.get("q")) $("#q").value = params.get("q");
