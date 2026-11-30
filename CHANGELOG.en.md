@@ -10,11 +10,11 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Added
 
-- Norway: bank codes and BICs from Bits AS (participants in the NICS clearing), with permission from Bits AS
+- Norway: bank codes and BICs from Bits AS (participants in the NICS clearing), with permission from Bits AS (#33)
 - Andorra and Vatican City: small hand-maintained lists with evidence per entry, BICs via GLEIF (#27)
 - Preview image when the link is shared (Open Graph) and script `werkzeuge/vorschau.py` to regenerate it (#32)
 - English README (`README.en.md`) and rule to keep both versions in sync, checked in every pull request (#31)
-- This changelog in German and English
+- This changelog in German and English (#33)
 
 ### Changed
 
