@@ -1,0 +1,44 @@
+name: README-Sprachfassungen prüfen
+
+# Regel: README.md (Deutsch) und README.en.md (Englisch) werden immer gemeinsam geändert.
+# Ändert ein Pull Request nur eine der beiden Dateien, schlägt diese Prüfung fehl.
+# Gleich viele Überschriften, Tabellenzeilen und Code-Blöcke in beiden Fassungen werden ebenfalls geprüft.
+
+on:
+  pull_request:
+    paths: ["README.md", "README.en.md"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Beide Fassungen geändert?
+        if: github.event_name == 'pull_request'
+        run: |
+          geaendert=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD")
+          de=$(echo "$geaendert" | grep -cx 'README.md' || true)
+          en=$(echo "$geaendert" | grep -cx 'README.en.md' || true)
+          if [ "$de" != "$en" ]; then
+            echo "::error::README.md und README.en.md müssen gemeinsam geändert werden (geändert: README.md=$de, README.en.md=$en)."
+            exit 1
+          fi
+          echo "Beide Fassungen geändert oder keine."
+      - name: Gleicher Aufbau?
+        run: |
+          zaehlen() { # Überschriften, Tabellenzeilen, Code-Zäune
+            printf '%s %s %s' "$(grep -c '^#' "$1")" "$(grep -c '^|' "$1")" "$(grep -c '^```' "$1")"
+          }
+          de=$(zaehlen README.md); en=$(zaehlen README.en.md)
+          echo "README.md:    Überschriften Tabellenzeilen Code-Zäune = $de"
+          echo "README.en.md: Überschriften Tabellenzeilen Code-Zäune = $en"
+          if [ "$de" != "$en" ]; then
+            echo "::error::README.md und README.en.md haben einen unterschiedlichen Aufbau ($de gegenüber $en)."
+            exit 1
+          fi
