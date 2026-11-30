@@ -18,6 +18,7 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Changed
 
+- Footer: link to the changelog
 - Header: favicon before the title, country selector after the title (#30)
 - Footer: „Alle Quellen“ (all sources) as a heading like in the IBAN check (#28), flag credit moved into the list of
   sources (#29)
