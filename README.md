@@ -34,6 +34,7 @@ Für eine Überweisung braucht man die Kontonummer (IBAN) und oft auch den **BIC
 - **San Marino:** der fünfstellige ABI-Code an den Stellen 6 bis 10 (`SM.. X 06067 …` → `06067`, Cassa di Risparmio)
 - **Andorra:** vierstellig an den Stellen 5 bis 8, danach der Filialcode (`AD.. 0007 0039 …` → `0007`, MoraBanc)
 - **Vatikanstadt:** dreistellig an den Stellen 5 bis 7 (`VA.. 001 …` → `001`, IOR)
+- **Norwegen:** vierstellig an den Stellen 5 bis 8 (`NO93 8601 …` → `8601`, Danske Bank); eine Bank hat meist viele Codes
 - **Irland:** vier Buchstaben an den Stellen 5 bis 8 (= Anfang des BIC, `IE.. AIBK …` → `AIBK`, AIB), danach die Sort Code;
   **abgeleitet**
 - **Italien:** der fünfstellige ABI-Code an den Stellen 6 bis 10, danach der CAB-Code der Filiale an den Stellen 11 bis 15
@@ -41,7 +42,7 @@ Für eine Überweisung braucht man die Kontonummer (IBAN) und oft auch den **BIC
 
 Dieses Projekt sammelt die BICs und Bankleitzahlen aller Banken in Österreich und seinen Nachbarländern
 Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und Slowenien sowie weiterer EU-Länder
-(Belgien, Spanien, Frankreich, Polen, Litauen, Lettland, Estland, Niederlande, Kroatien, Rumänien, Zypern, Bulgarien, Malta, Griechenland, Portugal, Irland sowie Monaco, San Marino, Andorra und Vatikanstadt) an einem Ort und hält sie aktuell.
+(Belgien, Spanien, Frankreich, Polen, Litauen, Lettland, Estland, Niederlande, Kroatien, Rumänien, Zypern, Bulgarien, Malta, Griechenland, Portugal, Irland sowie Monaco, San Marino, Andorra, Vatikanstadt und Norwegen) an einem Ort und hält sie aktuell.
 
 ## Was es macht
 
@@ -89,6 +90,8 @@ Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und S
     GLEIF
   - Vatikanstadt: ein Eintrag von Hand (IOR, Bankcode `001`), belegt durch IBAN-Angaben auf offiziellen Seiten des
     Heiligen Stuhls, BIC über GLEIF
+  - Norwegen: die [IBAN-BIC-Tabelle](https://bits.no/iban) von Bits AS (Teilnehmer am Clearing NICS), mit
+    Erlaubnis von Bits
   - Bulgarien, Malta, Griechenland, Portugal, Irland: **abgeleitet, nicht amtlich** aus der MFI-Liste der EZB (Bulgarien zusätzlich aus
     den Teilnehmerlisten der Българска народна банка) und den BICs von GLEIF – die Notenbanken veröffentlichen keine
     abrufbare Liste der Bankcodes
@@ -185,7 +188,7 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.gith
 | `/api/v1/{land}/alle.json` | Alle Banken eines Landes mit allen Daten in einer Datei (kompakt) |
 | `/api/v1/index.json` | Übersicht: unterstützte Länder und Anzahl der Banken |
 
-- **Land:** `AT`, `DE`, `CH`, `LI`, `IT`, `CZ`, `SK`, `HU`, `SI`, `BE`, `ES`, `FR`, `PL`, `LV`, `LT`, `EE`, `NL`, `HR`, `RO`, `CY`, `BG`, `MT`, `GR`, `PT`, `IE`, `MC`, `SM`, `AD` oder `VA`, Kleinbuchstaben gehen auch.
+- **Land:** `AT`, `DE`, `CH`, `LI`, `IT`, `CZ`, `SK`, `HU`, `SI`, `BE`, `ES`, `FR`, `PL`, `LV`, `LT`, `EE`, `NL`, `HR`, `RO`, `CY`, `BG`, `MT`, `GR`, `PT`, `IE`, `MC`, `SM`, `AD`, `VA` oder `NO`, Kleinbuchstaben gehen auch.
 - **Bankleitzahl Österreich:** wie in der IBAN fünfstellig (`00100`) oder ohne führende Nullen (`100`).
 - **Bankleitzahl Deutschland:** immer achtstellig (`10010010`).
 - **Bankleitzahl Schweiz/Liechtenstein:** die IID, fünfstellig (`00100`) oder ohne führende Nullen (`100`).
@@ -199,6 +202,7 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.gith
 - **Bankleitzahl Zypern und Griechenland:** dreistellig (`002`, `011`). **Bulgarien und Malta:** vier Buchstaben (`STSA`, `VALL`).
 - **Bankleitzahl Portugal:** vierstellig (`0033`). **Irland:** vier Buchstaben (`AIBK`).
 - **Bankleitzahl Monaco und San Marino:** fünfstellig (`17569`, `06067`). **Andorra:** vierstellig (`0007`).
+  **Norwegen:** vierstellig (`8601`).
   **Vatikanstadt:** dreistellig (`001`).
 - **Bankleitzahl Italien:** der ABI-Code, fünfstellig (`03069`) oder ohne führende Nullen (`3069`). Die CAB-Codes
   stehen in `filialen`.
@@ -261,7 +265,7 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.gith
   ohne Sort Codes.
 - **Monaco:** dieselben Felder wie Frankreich. Filialen französischer Banken in Monaco nutzen ihren französischen Code
   und stehen unter `FR`. **San Marino:** `art`, `codice_operatore_economico`, `lei`, `hinweis` (z. B. Liquidation) und
-  `beleg` (Detailseite im Register der BCSM). **Andorra, Vatikanstadt:** `art`, `lei`, `hinweis` und `beleg`.
+  `beleg` (Detailseite im Register der BCSM). **Andorra, Vatikanstadt:** `art`, `lei`, `hinweis` und `beleg`. **Norwegen:** `organisationsnummer`.
 - **Italien:** `register` (Bank, Zahlungsinstitut, E-Geld-Institut), `rechtsform`, `steuernummer`, `registernummer`,
   `eingetragen_seit`, `filialen` (mit `cab`, Adresse, `eroeffnet`). Der `bic` stammt **nicht von der Banca d'Italia,
   sondern von GLEIF** (`bic_quelle`: `GLEIF`); weitere BICs desselben Instituts stehen in `weitere_bics`. Für etwa jedes
@@ -303,7 +307,7 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 | Pfad | Inhalt |
 |---|---|
 | `laender/__init__.py` | Liste der Länder und Beschreibung, was ein Land-Modul bereitstellen muss |
-| `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py` | je Land: Download, Umwandlung, API-Felder, Einstellungen der Webseite |
+| `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py`, `no.py` | je Land: Download, Umwandlung, API-Felder, Einstellungen der Webseite |
 | `laender/_handliste.py` | gemeinsame Hilfen für von Hand gepflegte Listen (Andorra, Vatikanstadt): Prüfung der Zeilen, Abgleich der BICs mit GLEIF |
 | `laender/_six.py` | gemeinsame SIX-Quelle für die Schweiz und Liechtenstein |
 | `laender/_xlsx.py` | liest Excel-Dateien (`.xlsx`) ohne Zusatzbibliothek (Ungarn, Belgien, Spanien, Kroatien, Zypern, Bulgarien) |
@@ -312,6 +316,7 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 | `laender/_gleif.py` | BICs aus der BIC/LEI-Zuordnung von GLEIF samt SWIFT-Hinweis (Italien, Spanien, Frankreich, Estland, Niederlande), je Lauf nur einmal geladen, und Korrekturlisten |
 | `kern.py` | gemeinsamer Teil: Vergleich, Änderungsprotokoll, Ablage, API-Einträge |
 | `README.md`, `README.en.md` | diese Beschreibung auf Deutsch und Englisch; **immer beide gemeinsam ändern** (siehe `CLAUDE.md`, geprüft von `.github/workflows/readme-sync.yml`) |
+| `CHANGELOG.md`, `CHANGELOG.en.md` | Änderungen am Projekt nach Datum (neue Länder, Quellen, Website, API); ebenfalls immer beide gemeinsam ändern |
 | `update.py` | lädt alle (oder ausgewählte) Länder und protokolliert Änderungen |
 | `build_site.py` | stellt Webseite, `laender.json` und API für GitHub Pages zusammen (API nicht im Repo abgelegt) |
 | `web/` | Weboberfläche (statisch, ohne Build-Schritt; Länder kommen aus `laender.json`) |
@@ -512,6 +517,17 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
 - Bei Andorra und Vatikanstadt prüft der tägliche Lauf, ob die BICs laut GLEIF noch zum angegebenen LEI gehören,
   und meldet Abweichungen im Log (`laender/_handliste.py`); geändert wird die Liste nur von Hand.
 
+**Norwegen – Besonderheiten der Quelle:**
+
+- Die Codes führt Bits AS, die Infrastrukturgesellschaft der norwegischen Banken, für die Teilnehmer am Clearing NICS.
+  Bits bietet die Tabelle als JSON-Schnittstelle (`https://api.bits.no/public-ws/api/v1/banks`, mit Stand
+  `lastUpdated` und Organisationsnummer) und als Excel-Datei (`https://bits.no/document/iban/`). Gelesen wird die
+  Schnittstelle (bis zu vier Versuche); ist sie nicht erreichbar, die Excel-Datei, dann mit den Organisationsnummern
+  aus dem letzten Stand.
+- Bits hat die Nutzung auf Anfrage per E-Mail vom 30.11.2026 ohne Einschränkungen erlaubt. Laut Bits dient die Liste
+  nur der Information, wird bei Änderungen aus NICS nachgeführt und kann einige Tage hinter dem NICS-Register liegen;
+  die technische Verfügbarkeit ist nicht garantiert.
+
 **Italien – Besonderheiten der Quelle:**
 
 - Die Banca d'Italia bietet in ihrem Download-Bereich („Area download“ der Register) täglich aktualisierte Dateien als
@@ -612,6 +628,7 @@ Verzeichnis.
 | SM | Banca Centrale della Repubblica di San Marino | Fonte: Banca Centrale della Repubblica di San Marino. Von Hand übernommen, BICs von GLEIF. | Keine Erlaubnis zur Weiterverbreitung auf der Website; die Registerangaben veröffentlicht die BCSM „ai sensi di legge“. Übernommen werden nur die ABI-Codes einzelner Institute, je mit Beleg. |
 | AD | Andorran Banking | Font: Andorran Banking – Codificació de les oficines bancàries d'Andorra. Nur Bankcodes von Hand übernommen, BICs von GLEIF. | [Legal warning](https://www.andorranbanking.ad/en/footer-links/legal-warning-2/): Vervielfältigung und Verbreitung nur „with the prior written consent of ANDORRAN BANKING“. Übernommen werden nur die vier Bankcodes als einzelne Angaben, je mit Beleg, nicht das Dokument. |
 | VA | Heiliger Stuhl (offizielle Seiten mit IBAN-Angaben) | Bankcode 001 nach IBAN-Angaben des Heiligen Stuhls, von Hand übernommen; BIC von GLEIF. | [Terms of use](https://www.vatican.va/content/vatican/en/legal-notes.html): „The reproduction and collection of Contents for reasons other than personal use is expressly prohibited“. Übernommen wird nur der Bankcode als einzelne Angabe mit Link zum Beleg, kein Inhalt der Seiten. |
+| NO | Bits AS | Kilde: Bits AS – IBAN-BIC Tabell for deltakende banker i NICS. Mit Erlaubnis von Bits AS; nur zur Information, kann einige Tage hinter dem NICS-Register liegen. | Keine veröffentlichten Bedingungen. Erlaubnis von Bits AS per E-Mail vom 30.11.2026: „We have no restrictions for the use that you request“ (täglicher Abruf, Veröffentlichung mit Quellenangabe, Änderungsprotokoll, Weitergabe); keine Garantie für die technische Verfügbarkeit. |
 | ES | Banco de España | Fuente: Banco de España. Geändert: gefiltert, umformatiert, BICs von GLEIF ergänzt. | [Aviso legal](https://www.bde.es/wbe/es/pie/aviso-legal/): Wiedergabe erlaubt, wenn sie „fielmente, sin manipular ni alterar los contenidos“ erfolgt und der Banco de España als Quelle genannt wird |
 
 **SWIFT-Hinweis für die BICs aus der GLEIF-Zuordnung** (IT, ES, FR, MC, EE, NL, BG, MT, GR, PT, IE, SM, AD, VA) (Pflicht für jede Kopie, auch in Teilen; `[Monat Jahr]` = Stand der
