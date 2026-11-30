@@ -108,7 +108,7 @@ Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und S
 
 👉 **[alexanderwendel8.github.io/bic-verzeichnis](https://alexanderwendel8.github.io/bic-verzeichnis/)**
 
-- **Land wählen:** oben links im Aufklappmenü (Flagge, Kürzel und Name; auch mit der Tastatur bedienbar, ein Buchstabe springt zum Land).
+- **Land wählen:** oben im Aufklappmenü neben der Überschrift (Flagge, Kürzel und Name; Österreich zuerst, die übrigen Länder alphabetisch; auch mit der Tastatur bedienbar, ein Buchstabe springt zum Land).
 - **Suchen:** Bankleitzahl, BIC, Banknamen oder Ort eintippen, die Treffer erscheinen sofort.
   Ein Klick auf eine Bank zeigt alle Details, BLZ und BIC lassen sich mit einem Klick kopieren.
   In Deutschland findet die Suche auch Filial-BICs und frühere Banknamen und zeigt, zu welcher

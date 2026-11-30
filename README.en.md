@@ -110,7 +110,7 @@ Germany, Switzerland, Liechtenstein, Italy, the Czech Republic, Slovakia, Hungar
 
 👉 **[alexanderwendel8.github.io/bic-verzeichnis](https://alexanderwendel8.github.io/bic-verzeichnis/)**
 
-- **Choose a country:** in the drop-down menu at the top left (flag, code and name; also usable with the keyboard, typing a letter jumps to the country).
+- **Choose a country:** in the drop-down menu at the top next to the title (flag, code and name; Austria first, the other countries in alphabetical order of their German names; also usable with the keyboard, typing a letter jumps to the country).
 - **Search:** type a bank code, BIC, bank name or town; the results appear immediately.
   Clicking a bank shows all details; the bank code and BIC can be copied with one click.
   In Germany the search also finds branch BICs and former bank names and shows which

@@ -4,7 +4,8 @@
   interbancaire (CIB), vergeben im französischen System. REGAFI führt die monegassischen Banken und die
   Filialen von Banken aus Drittstaaten mit Sitz in Monaco (Land „MONACO“).
 - Die Einträge werden aus dem französischen Stand übernommen (data/fr/bankleitzahlen.csv), der im selben Lauf
-  vorher aus REGAFI erzeugt wird; Frankreich muss deshalb in laender/__init__.py vor Monaco stehen. BICs kommen
+  vorher aus REGAFI erzeugt wird; Frankreich muss deshalb vor Monaco verarbeitet werden (alphabetisch
+  gegeben, in laender/__init__.py geprüft). BICs kommen
   dort aus der GLEIF-Zuordnung (BICs aus Frankreich, Monaco und den Überseegebieten).
 - Filialen französischer Banken in Monaco (z. B. BNP Paribas, Société Générale) nutzen in monegassischen IBANs
   ihren französischen CIB; sie stehen unter Frankreich und hier nicht.
