@@ -20,5 +20,16 @@ Optional:
 
 from laender import ad, at, be, bg, ch, cy, cz, de, ee, es, fr, gr, hr, hu, ie, it, li, lt, lv, mc, mt, nl, no, pl, pt, ro, si, sk, sm, va
 
-# Reihenfolge = Reihenfolge der Länderknöpfe auf der Webseite
-LAENDER = {m.CODE: m for m in (at, de, ch, li, it, cz, sk, hu, si, be, es, fr, pl, lv, lt, ee, nl, hr, ro, cy, gr, mt, bg, pt, ie, mc, sm, ad, va, no)}
+_ALLE = (ad, at, be, bg, ch, cy, cz, de, ee, es, fr, gr, hr, hu, ie, it, li, lt, lv, mc, mt, nl, no, pl, pt, ro, si, sk, sm, va)
+
+
+def _sortierung(m) -> tuple:
+    """Österreich zuerst, die übrigen alphabetisch nach deutschem Namen (Umlaute wie Grundbuchstaben)."""
+    name = m.NAME.translate(str.maketrans("ÄÖÜäöü", "AOUaou"))
+    return (m.CODE != "AT", name.casefold())
+
+
+# Reihenfolge = Reihenfolge der Länderauswahl auf der Webseite und der Abarbeitung in update.py
+LAENDER = {m.CODE: m for m in sorted(_ALLE, key=_sortierung)}
+# Monaco übernimmt seine Einträge aus dem französischen Stand desselben Laufs
+assert list(LAENDER).index("FR") < list(LAENDER).index("MC"), "Frankreich muss vor Monaco verarbeitet werden"
