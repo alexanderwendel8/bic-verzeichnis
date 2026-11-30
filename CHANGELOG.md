@@ -18,6 +18,7 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Geändert
 
+- Fußzeile: Link zum Changelog (#34)
 - Kopf: Favicon vor der Überschrift, Länderauswahl nach der Überschrift (#30)
 - Fußbereich: „Alle Quellen“ als Überschrift wie in der IBAN-Prüfung (#28), Flaggen-Hinweis in die Quellenliste
   verschoben (#29)
