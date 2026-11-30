@@ -317,6 +317,7 @@ change log, storage, API and website – is the same code for all countries.
 | `update.py` | loads all (or selected) countries and logs changes |
 | `build_site.py` | assembles the website, `laender.json` and the API for GitHub Pages (API not stored in the repo) |
 | `web/` | web interface (static, no build step; countries come from `laender.json`) |
+| `web/vorschau.png` | preview image shown when the link is shared (Open Graph, 1200 × 630); regenerate with `python3 werkzeuge/vorschau.py`, e.g. after adding a country (count and flags), then also update the number of countries in `og:description` and `og:image:alt` in `web/index.html` |
 | `web/flaggen/` | flags of the country selector as SVG from [flag-icons](https://github.com/lipis/flag-icons) (MIT); new country: add file `<land>.svg` |
 | `data/<land>/bankleitzahlen.csv` | current state, one row per bank code |
 | `data/<land>/filialen.csv` | further locations per bank code (Germany: additional entries, Italy: branches with CAB) |

@@ -315,6 +315,7 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 | `update.py` | lädt alle (oder ausgewählte) Länder und protokolliert Änderungen |
 | `build_site.py` | stellt Webseite, `laender.json` und API für GitHub Pages zusammen (API nicht im Repo abgelegt) |
 | `web/` | Weboberfläche (statisch, ohne Build-Schritt; Länder kommen aus `laender.json`) |
+| `web/vorschau.png` | Vorschaubild beim Teilen des Links (Open Graph, 1200 × 630); neu erzeugen mit `python3 werkzeuge/vorschau.py`, z. B. nach einem neuen Land (Anzahl und Flaggen), dann auch die Länderzahl in `og:description` und `og:image:alt` in `web/index.html` anpassen |
 | `web/flaggen/` | Flaggen der Länderauswahl als SVG aus [flag-icons](https://github.com/lipis/flag-icons) (MIT); neues Land: Datei `<land>.svg` ergänzen |
 | `data/<land>/bankleitzahlen.csv` | aktueller Stand, eine Zeile je Bankleitzahl |
 | `data/<land>/filialen.csv` | weitere Orte je Bankleitzahl (Deutschland: Zusatzeinträge, Italien: Filialen mit CAB) |
