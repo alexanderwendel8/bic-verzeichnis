@@ -6,6 +6,17 @@ New countries, sources, website and API, by date (most recent first), with a ref
 to the **data** (new, changed, removed bank codes) are not listed here; they are in `changes/<land>/` per country
 and on the website in the „Änderungen“ (changes) tab.
 
+## 2026-12-02
+
+### Added
+
+- Montenegro: bank codes and BICs of the Centralna banka Crne Gore
+- Moldova: IBAN identifiers of the Banca Națională a Moldovei, banks with BIC
+
+### Changed
+
+- PDF reader (`laender/_pdf.py`): also PDFs from Cairo (relative text positions, streams without line break)
+
 ## 2026-11-30
 
 ### Added

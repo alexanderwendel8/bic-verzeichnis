@@ -16,6 +16,7 @@ _ESC = {ord("n"): 10, ord("r"): 13, ord("t"): 9, ord("b"): 8, ord("f"): 12, ord(
 _OPS = re.compile(
     rb"/([A-Za-z0-9_.+-]+)\s+[-\d.]+\s+Tf"                       # Schrift
     rb"|([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+Tm"  # Textmatrix (x, y)
+    rb"|([-\d.]+)\s+([-\d.]+)\s+T[dD]\b"                      # neue Zeile relativ (z. B. PDFs aus Cairo)
     rb"|(\[(?:[^\]\\]|\\.)*\])\s*TJ"                             # Text mit Abständen
     rb"|(\((?:[^)\\]|\\.)*\))\s*Tj"                              # Text (Literal)
     rb"|(<[0-9A-Fa-f\s]*>)\s*Tj",                                # Text (Hex)
@@ -27,7 +28,7 @@ def _objekte(d: bytes) -> dict[int, bytes]:
 
 
 def _strom(body: bytes) -> bytes:
-    m = re.search(rb"stream\r?\n(.*?)\r?\nendstream", body, re.S)
+    m = re.search(rb"stream\r?\n(.*?)(?:\r?\n)?endstream", body, re.S)  # Cairo: ohne Zeilenumbruch davor
     if not m:
         return b""
     daten = m.group(1)
@@ -95,16 +96,19 @@ def zeilen(d: bytes) -> list[str]:
         fonts = {k.decode(): int(v) for k, v in re.findall(rb"/([A-Za-z0-9_.+-]+)\s+(\d+)\s+0\s+R", res)}
         m = re.search(rb"/Contents\s*(\[[^\]]*\]|\d+\s+0\s+R)", b)
         inhalt = b"".join(_strom(o.get(int(c), b"")) for c in re.findall(rb"(\d+)\s+0\s+R", m.group(1))) if m else b""
-        tab, zwei, x, y = {}, False, 0.0, 0.0
+        tab, zwei, x, y, sx, sy = {}, False, 0.0, 0.0, 1.0, 1.0
         for m in _OPS.finditer(inhalt):
             if m.group(1):
                 tab, zwei = schriften.get(fonts.get(m.group(1).decode(), -1), ({}, False))
                 continue
             if m.group(2):
-                x, y = float(m.group(6)), float(m.group(7))
+                sx, sy, x, y = float(m.group(2)), float(m.group(5)), float(m.group(6)), float(m.group(7))
+                continue
+            if m.group(8):  # Td/TD: Zeilenanfang relativ zur Textmatrix verschieben
+                x, y = x + float(m.group(8)) * sx, y + float(m.group(9)) * sy
                 continue
             text = ""
-            for h, lit in re.findall(rb"<([0-9A-Fa-f\s]*)>|\(((?:[^)\\]|\\.)*)\)", m.group(8) or m.group(9) or m.group(10)):
+            for h, lit in re.findall(rb"<([0-9A-Fa-f\s]*)>|\(((?:[^)\\]|\\.)*)\)", m.group(10) or m.group(11) or m.group(12)):
                 if h or not lit:
                     roh = bytes.fromhex(re.sub(rb"\s", b"", h).decode() or "")
                     schritt = 2 if zwei else 1
