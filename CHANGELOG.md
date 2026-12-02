@@ -10,12 +10,12 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Neu
 
-- Montenegro: Bankcodes und BICs der Centralna banka Crne Gore
-- Moldau: IBAN-Kennungen der Banca Națională a Moldovei, Banken mit BIC
+- Montenegro: Bankcodes und BICs der Centralna banka Crne Gore (#37)
+- Moldau: IBAN-Kennungen der Banca Națională a Moldovei, Banken mit BIC (#37)
 
 ### Geändert
 
-- PDF-Leser (`laender/_pdf.py`): auch PDFs aus Cairo (relative Textpositionen, Streams ohne Zeilenumbruch)
+- PDF-Leser (`laender/_pdf.py`): auch PDFs aus Cairo (relative Textpositionen, Streams ohne Zeilenumbruch) (#37)
 
 ## 2026-11-30
 

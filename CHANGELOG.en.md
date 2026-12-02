@@ -10,12 +10,12 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Added
 
-- Montenegro: bank codes and BICs of the Centralna banka Crne Gore
-- Moldova: IBAN identifiers of the Banca Națională a Moldovei, banks with BIC
+- Montenegro: bank codes and BICs of the Centralna banka Crne Gore (#37)
+- Moldova: IBAN identifiers of the Banca Națională a Moldovei, banks with BIC (#37)
 
 ### Changed
 
-- PDF reader (`laender/_pdf.py`): also PDFs from Cairo (relative text positions, streams without line break)
+- PDF reader (`laender/_pdf.py`): also PDFs from Cairo (relative text positions, streams without line break) (#37)
 
 ## 2026-11-30
 
