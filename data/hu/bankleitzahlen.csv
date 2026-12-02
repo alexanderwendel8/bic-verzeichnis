@@ -1374,7 +1374,7 @@
 11711058;OTPVHUHB;OTP Budapesti r., XI. Bartók B. út;1115 Budapest, Bartók Béla út 92-94.;117;ja;ja
 11711065;OTPVHUHB;OTP Budapesti r., Rétköz u.;1118 Budapest, Rétköz utca 5.;117;ja;ja
 11711089;OTPVHUHB;OTP Budapesti r., XI. Karinthy F út;1111 Budapest, Karinthy Frigyes út 16.;117;ja;ja
-11711096;OTPVHUHB;OTP Budai Régió Savoya-Auchan fiók;1117 Budapest, Hunyadi János út 19.;117;ja;ja
+11711096;OTPVHUHB;OTP Budapesti Régió BudaPart;1117 Budapest, Budafoki út 40.;117;ja;ja
 11711106;OTPVHUHB;OTP Budapesti r. Allee Bevásárlóközpont;1117 Budapest, Október huszonharmadika utca 8-10.;117;ja;ja
 11711113;OTPVHUHB;OTP Budapesti r. Etele Pláza;1119 Budapest, Hadak útja 1.;117;ja;ja
 11711711;OTPVHUHB;OTP Budapesti r., XI. Speciális Fiók;1052 Budapest, Deák Ferenc utca 7-9.;117;ja;ja
@@ -1394,7 +1394,7 @@
 11713218;OTPVHUHB;OTP Budapesti r., Central Park;1135 Budapest, Lehel utca 70-76.;117;ja;ja
 11713225;OTPVHUHB;OTP Partner Centrum;1138 Budapest, Váci út 135-139.;117;ja;ja
 11713232;OTPVHUHB;OTP BPR Privát Banki Főosztály;1138 Budapest, Babér utca 9.;117;ja;ja
-11713249;OTPVHUHB;OTP BPR 1131 Budapest, Babér utca 1-5.;1131 Budapest, Babér utca 1-5.;117;ja;ja
+11713249;OTPVHUHB;OTP BPR, BP, VÁCI ÚT 135-139. C ÉP 7.EM;1138 Budapest, Váci út 135-139 C. Ép.;117;ja;ja
 11713500;OTPVHUHB;OTP BPR Ingatlanhit.feld. és döntésh.K.;1138 Budapest, Váci út 135-139.;117;ja;ja
 11713603;OTPVHUHB;OTP Budapesti r.,BPR MFB Feld.Közp.;1131 Budapest, Babér utca 7.;117;ja;ja
 11713706;OTPVHUHB;Bpesti Régió-Vállalati Számlavez.Közp.;1138 Budapest, Váci út 135-139.;117;ja;ja
@@ -1533,7 +1533,7 @@
 11734152;OTPVHUHB;OTP Észak-keleti r., Kazincbarcika;3700 Kazincbarcika, Egres utca 50.;117;ja;ja
 11734169;OTPVHUHB;OTP Észak-keleti r., Sárospatak;3950 Sárospatak, Eötvös út 2.;117;ja;ja
 11734176;OTPVHUHB;OTP Észak-keleti r., Encs;3860 Encs, Bem József út 1.;117;ja;ja
-11734183;OTPVHUHB;OTP Észak-keleti r., Putnok;3630 Putnok, Kossuth út 45.;117;ja;ja
+11734183;OTPVHUHB;OTP Kelet-Magyaro.-i r., Putnok;3700 Kazincbarcika, Egressy B  utca 50.;117;ja;ja
 11734190;OTPVHUHB;OTP ÉKMR, Szikszó;3530 Miskolc, Uitz B. utca 6.;117;ja;ja
 11734200;OTPVHUHB;OTP Észak-keleti r., Sajószentpéter;3770 Sajószentpéter, Bethlen Gábor utca 1/A;117;ja;ja
 11734217;OTPVHUHB;OTP Észak-keleti r., Mezőcsát;3580 Tiszaújváros, Szent István út 30.;117;ja;ja
@@ -1752,7 +1752,7 @@
 11745114;OTPVHUHB;OTP Dél-alföldi r., Jászapáti;5100 Jászberény, Lehel vezér tér 28.;117;ja;ja
 11745121;OTPVHUHB;OTP Dél-alföldi r., Jászárokszállás;5123 Jászárokszállás, Rákóczi Ferenc utca 4-6.;117;ja;ja
 11745138;OTPVHUHB;OTP Dél-alföldi r., Jászladány;5055 Jászladány, Kossuth Lajos utca 77.;117;ja;ja
-11745145;OTPVHUHB;OTP Dél-alföldi r., Kunhegyes;5340 Kunhegyes, Szabadság tér 4.;117;ja;ja
+11745145;OTPVHUHB;OTP Kelet-Magyaro-i r., Kunhegyes;5200 Törökszentmiklós, Kossuth utca 141.;117;ja;ja
 11745152;OTPVHUHB;OTP Dél-alföldi r., Karcag;5300 Karcag, Kossuth tér 15.;117;ja;ja
 11745169;OTPVHUHB;OTP Dél-alföldi r., Tiszaföldvár;5430 Tiszaföldvár, Kossuth Lajos út 191.;117;ja;ja
 11745176;OTPVHUHB;OTP Dél-alföldi r., Tiszaföldvár;5430 Tiszaföldvár, Kossuth Lajos út 191.;117;ja;ja
@@ -2703,7 +2703,7 @@
 16201482;HBWEHUHB;MAGNET Bank Újtikosi fiók;4096 Újtikos, Fő utca 4.;162;ja;ja
 16201499;HBWEHUHB;MAGNET Bank Hajdúnánási fiók;4080 Hajdúnánás, Kossuth utca 14-16.;162;ja;ja
 16201509;HBWEHUHB;MAGNET Bank Tiszaújvárosi fiók;3580 Tiszaújváros, Szent István út 25/B;162;ja;ja
-16201516;HBWEHUHB;MAGNET Bank Debreceni fiók;4026 Debrecen, Péterfia utca 4.;162;ja;ja
+16201516;HBWEHUHB;MAGNET Bank Debreceni fiók;4025 Debrecen, Hatvan utca 1.;162;ja;ja
 16201523;HBWEHUHB;MAGNET Bank Tököli fiók;2316 Tököl, Duna utca 5.;162;ja;ja
 16201530;HBWEHUHB;MAGNET Bank Hajdúböszörményi fiók;4220 Hajdúböszörmény, Bocskai István tér 13.;162;ja;ja
 16201547;HBWEHUHB;MAGNET Bank Budapesti fiók;1133 Budapest, Kárpát utca 1/A;162;ja;ja
