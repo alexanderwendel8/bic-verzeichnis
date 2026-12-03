@@ -10,7 +10,7 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Added
 
-- Ukraine: bank codes from the open data of the Національний банк України; BICs via GLEIF and from the banks' websites
+- Ukraine: bank codes from the open data of the Національний банк України; BICs via GLEIF and from the banks' websites (#38)
 
 ## 2026-12-02
 
