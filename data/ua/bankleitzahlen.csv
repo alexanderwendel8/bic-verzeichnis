@@ -1,0 +1,118 @@
+﻿Bankleitzahl;BIC;Weitere BICs;Bankenname;Name (englisch);Art;Code der Bank;EDRPOU;LEI;BIC-Quelle;Website
+300001;NBUAUAUXXXX;;Національний банк України;;Nationalbank;;00032106;254900V6U1GCBZZAUS26;GLEIF;
+300119;ALJSUAUKXXX;;"АТ ""БАНК АЛЬЯНС""";"JSC ""BANK ALLIANCE""";Bank;;14360506;253400MWL1GZ0BN1HX63;GLEIF;https://alb.ua
+300335;AVALUAUKXXX;;"АТ ""Райффайзен Банк""";Raiffeisen Bank JSC;Bank;;14305909;529900VMNWSPL2QX6926;GLEIF;https://raiffeisen.ua
+300346;SENSUAUKXXX;;"АТ ""Сенс Банк""";"JSC ""Sense Bank""";Bank;;23494714;549300UJJWR7V7RCM192;GLEIF;https://sensebank.ua
+300465;COSBUAUKXXX;;"АТ ""Ощадбанк""";"JSC ""Oschadbank""";Bank;;00032129;254900A6T6YMJ08HT755;GLEIF;https://www.oschadbank.ua
+300506;;;"АТ ""ПЕРШИЙ ІНВЕСТИЦІЙНИЙ БАНК""";"JSC ""FIRST INVESTMENT BANK""";Bank;;26410155;;;https://www.pinbank.ua
+300528;OTPVUAUKXXX;;"АТ ""ОТП БАНК""";OTP BANK JSC;Bank;;21685166;5299003XXPWL6O33R633;GLEIF;https://www.otpbank.com.ua
+300539;INGBUAUKXXX;;"АТ ""ІНГ Банк Україна""";"JSC ""ING Bank Ukraine""";Bank;;21684818;3912007J6OL3AMCAZJ72;GLEIF;https://www.ingwb.com/ua/merezha/emea/ukrayina/
+300584;CITIUAUKXXX;;"АТ ""СІТІБАНК""";"JSC ""CITIBANK""";Bank;;21685485;549300E0ROTI7ACBZH02;GLEIF;https://www.citibank.com/icg/sa/emea/ukraine/
+300614;AGRIUAUKXXX;;"АТ ""КРЕДІ АГРІКОЛЬ БАНК""";"JSC ""CREDIT AGRICOLE BANK""";Bank;;14361575;254900R8KQ5EDNRHKY17;GLEIF;https://credit-agricole.ua
+300647;CLHSUAUXXXX;;"АТ ""БАНК КД""";"JSC ""BANK KD""";Bank;;21665382;894500G8XK6UDWKGOL22;GLEIF;https://clhs.com.ua
+300658;ICBIUAUKXXX;;"АТ ""ПІРЕУС БАНК МКБ""";"JSC ""PIRAEUS BANK ICB""";Bank;;20034231;254900S20CVZ33LOX002;GLEIF;https://piraeusbank.ua
+300926;;;"ПрАТ ""УФГ""";;Sonstige;;14285934;;;
+302076;;;"Філія - Вінницьке обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09302607;;;https://www.oschadbank.ua
+303398;;;"Філія - Волинське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09303328;;;https://www.oschadbank.ua
+304665;;;"Філія - Луганське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09304612;;;https://www.oschadbank.ua
+305299;PBANUA2XXXX;;"АТ КБ ""ПриватБанк""";"JSC CB ""PrivatBank""";Bank;;14360570;8945005WHA3OZKWIGJ69;GLEIF;https://privatbank.ua
+305482;;;"Філія - Дніпропетровське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09305480;;;https://www.oschadbank.ua
+305653;;;"Дніпропетровська обласна дирекція АТ ""Райффайзен Банк""";;Regionaldirektion;300335;19358201;;;https://raiffeisen.ua
+305675;;;Філія АТ «Укрексімбанк» у Східному регіоні;;Regionaldirektion;322313;19358796;;;https://www.eximb.com
+305749;;;"АТ ""БАНК КРЕДИТ ДНІПРО""";"JSC ""BANK CREDIT DNIPRO""";Bank;;14352406;;;https://creditdnepr.com.ua
+306500;RADAUA2NXXX;;"АТ ""АБ ""РАДАБАНК""";"JOINT STOCK BANK ""RADABANK""";Bank;;21322127;98450001BGS0408F0668;GLEIF;https://www.radabank.com.ua
+307123;ACJCUA2NXXX;;"АТ ""ВСТ БАНК""";"JSC ""VST BANK""";Bank;;26237202;254900AZX7088XLPKU82;GLEIF;https://vstbank.ua
+307770;;;"АТ ""А - БАНК""";"JSC ""A - BANK""";Bank;;14360080;;;https://a-bank.com.ua
+311647;;;"Філія - Житомирське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09311380;;;https://www.oschadbank.ua
+312356;;;"Філія - Закарпатське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09312190;;;https://www.oschadbank.ua
+313582;;;"АТ ""МетаБанк""";"""MetaBank""";Bank;;20496061;;;https://www.mbank.com.ua
+313849;;;"АКБ ""ІНДУСТРІАЛБАНК""";"JSCB ""INDUSTRIALBANK""";Bank;;13857564;;;https://industrialbank.ua
+313957;;;"Філія - Запорізьке обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;02760363;;;https://www.oschadbank.ua
+315784;;;"Філія - Хмельницьке обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09315357;;;https://www.oschadbank.ua
+320371;;;"АТ ""БАНК ""УКРАЇНСЬКИЙ КАПІТАЛ""";"JSC ""BANK ""UKRAINIAN CAPITAL""";Bank;;22868414;;;https://ukrcapital.com.ua
+320478;UGASUAUKXXX;;"АБ ""УКРГАЗБАНК""";"JSB ""UKRGASBANK""";Bank;;23697280;254900M9927XDGPXJ562;GLEIF;https://www.ukrgasbank.com
+320940;;;"АТ ""АЛЬТБАНК""";"JSC ""ALTBANK""";Bank;;19358784;;;https://altbank.ua
+320984;MIFCUAUKXXX;;"АТ ""ПРОКРЕДИТ БАНК""";"JSC ""PROCREDIT BANK""";Bank;;21677333;89450087S9HL9ZD0GF91;GLEIF;https://www.procreditbank.com.ua
+321723;UCTBUAUKXXX;;"АТ ""НоваБанк""";"JSC ""NovaBank""";Bank;;14359845;984500F3F115F6696F22;GLEIF;http://btabank.ua
+322001;UNJSUAUKXXX;;"АТ ""УНІВЕРСАЛ БАНК""";"JSC ""UNIVERSAL BANK""";Bank;;21133352;549300730CCEAA3YTM11;GLEIF;https://www.universalbank.com.ua
+322313;EXBSUAUXXXX;;"АТ ""Укрексімбанк""";"JSC ""Ukreximbank""";Bank;;00032112;254900R5STMV7BZYC307;GLEIF;https://www.eximb.com
+322539;UNJTUAUKXXX;;"АТ ""ЮНЕКС БАНК""";"JSC ""UNEX BANK""";Bank;;20023569;894500QWH909KJJRLF32;GLEIF;https://unexbank.ua
+322540;;;"АТ ""КОМІНБАНК""";"JSC ""COMINBANK""";Bank;;21580639;;;https://cib.com.ua
+322669;;;"Філія - Головне управління по м. Києву та Київській області АТ ""Ощадбанк""";;Regionaldirektion;300465;09322277;;;https://www.oschadbank.ua
+322904;;;"Київська регіональна дирекція АТ ""Райффайзен Банк""";;Regionaldirektion;300335;23494105;;;https://raiffeisen.ua
+323475;;;"Філія - Кіровоградське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09323408;;;https://www.oschadbank.ua
+325268;LVIVUA2XXXX;;"АТ АКБ ""Львів""";"JSCB ""Lviv""";Bank;;09801546;894500DIJKB9GSPLKK15;GLEIF;http://www.banklviv.ua
+325365;WUCBUA2XXXX;;"АТ ""КРЕДОБАНК""";"JSC ""KREDOBANK""";Bank;;09807862;894500RWTPSG1SZBLF76;GLEIF;https://kredobank.com.ua
+325570;;;"Львівська обласна дирекція АТ ""Райффайзен Банк""";;Regionaldirektion;300335;20846070;;;https://raiffeisen.ua
+325718;;;Філія АТ «Укрексімбанк» у Західному регіоні;;Regionaldirektion;322313;09805171;;;https://www.eximb.com
+325796;;;"Філія - Львівське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09325703;;;https://www.oschadbank.ua
+325990;;;"АТ ""ОКСІ БАНК""";OKCI BANK, JSC;Bank;;09306278;;;https://oxibank.ua
+326461;;;"Філія - Миколаївське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09326464;;;https://www.oschadbank.ua
+328168;MTBAUA2DXXX;;"ПАТ ""МТБ БАНК""";"PJSC ""MTB BANK""";Bank;;21650966;8945005M0CRHKUGPYQ53;GLEIF;https://www.mtb.ua
+328209;;;"Акціонерний банк ""Південний""";Pivdennyi Bank;Bank;;20953647;;;https://bank.com.ua
+328351;;;"Одеська обласна дирекція АТ ""Райффайзен Банк""";;Regionaldirektion;300335;23876031;;;https://raiffeisen.ua
+328618;;;Філія АТ «Укрексімбанк» у Південному регіоні;;Regionaldirektion;322313;09805053;;;https://www.eximb.com
+328845;;;"Філія - Одеське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09328601;;;https://www.oschadbank.ua
+331467;;;"Філія - Полтавське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09331508;;;https://www.oschadbank.ua
+331489;;;"АТ ""Полтава-банк""";"JSC ""Poltava-bank""";Bank;;09807595;;;https://poltavabank.com
+333368;;;"Філія - Рівненське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09333401;;;https://www.oschadbank.ua
+334840;;;"ПрАТ ""БАНК ФАМІЛЬНИЙ""";PJSC BANK FAMILNY;Bank;;20042839;;;https://fbank.com.ua
+334851;FUIBUA2XXXX;;"АТ ""ПУМБ""";"JSC ""FUIB""";Bank;;14282829;254900LOKSXM7IC0SA30;GLEIF;https://www.pumb.ua
+335106;;;"Філія - Донецьке обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09334702;;;https://www.oschadbank.ua
+336310;;;"АТ ""Ідея Банк""";"JSC ""Idea Bank""";Bank;;19390819;;;https://ideabank.ua/uk
+336503;;;"Філія - Івано-Франківське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09336500;;;https://www.oschadbank.ua
+337568;;;"Філія - Сумське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09337356;;;https://www.oschadbank.ua
+338545;;;"Філія - Тернопільське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09338500;;;https://www.oschadbank.ua
+339050;;;"АТ ""КРИСТАЛБАНК""";"JSC ""CRYSTALBANK""";Bank;;39544699;;;https://crystalbank.com.ua
+339500;MUNIUA22XXX;;"АТ ""ТАСКОМБАНК""";TASCOMBANK JSC;Bank;;09806443;894500DLRYUDVEN2B731;GLEIF;https://tascombank.ua
+350589;;;"Харківська обласна дирекція АТ ""Райффайзен Банк""";;Regionaldirektion;300335;23321095;;;https://raiffeisen.ua
+351005;KHABUA2KXXX;;"АТ ""УКРСИББАНК""";"JSС ""UKRSIBBANK""";Bank;;09807750;2138007RMZJ9ZLEO9N66;GLEIF;https://ukrsibbank.com
+351254;;;"АТ ""СКАЙ БАНК""";"JSC ""SKY BANK""";Bank;;09620081;;;https://www.sky.bank/uk
+351607;;;"АТ ""БАНК ""ГРАНТ""";"JSC ""BANK ""GRANT""";Bank;;14070197;;;https://www.grant.ua
+351618;;;Філія АТ «Укрексімбанк» у Північному регіоні;;Regionaldirektion;322313;19362160;;;https://www.eximb.com
+351823;;;"Філія - Харківське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09351600;;;https://www.oschadbank.ua
+352457;;;"Філія - Херсонське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;02766367;;;https://www.oschadbank.ua
+353100;PLICUA22XXX;;Полікомбанк;Policombank;Bank;;19356610;984500B903C2CN2EFF22;GLEIF;https://www.policombank.com
+353489;;;"АТ ""АСВІО БАНК""";"JSC ""ASVIO BANK""";Bank;;09809192;;;https://www.asviobank.ua/ua
+353553;;;"Філія - Чернігівське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09353504;;;https://www.oschadbank.ua
+354507;;;"Філія - Черкаське обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;02767059;;;https://www.oschadbank.ua
+356334;;;"Філія - Чернівецьке обласне управління АТ ""Ощадбанк""";;Regionaldirektion;300465;09356307;;;https://www.oschadbank.ua
+370140;;;АТ “ЮТЕ БАНК”;JSС “IUTE BANK”;Bank;;46136459;;;
+377090;;;"АТ ""ЄПБ""";"JSC ""EIB""";Bank;;36061927;;;https://europrombank.ua
+380106;;;"АТ ""БАНК ТРАСТ-КАПІТАЛ""";"JSC ""BANK TRUST-CAPITAL""";Bank;;26519933;;;https://tc-bank.com
+380269;;;"СТОЛИЧНА ФІЛІЯ АТ КБ ""ПРИВАТБАНК""";;Regionaldirektion;305299;14360570;;;https://privatbank.ua
+380281;;;"АТ ""БІЗБАНК""";"JSC ""BISBANK""";Bank;;33695095;;;https://www.bisbank.com.ua
+380333;;;Філія АТ «Укрексімбанк» у Центральному регіоні;;Regionaldirektion;322313;26296587;;;https://www.eximb.com
+380366;FBHLUAUKXXX;;"АТ ""НЕКСЕНТ БАНК""";"JSC ""NEXENT BANK""";Bank;;34576883;254900DQ8RIP8YI3BG73;GLEIF;https://www.nexentbank.com.ua/
+380441;;;"АТ ""КРЕДИТВЕСТ БАНК""";"JSC ""CREDITWEST BANK""";Bank;;34575675;;;https://www.creditwest.ua/uk
+380526;GLIBUA22XXX;;"АТ ""КБ ""ГЛОБУС""";"JSC ""CB ""GLOBUS""";Bank;;35591059;549300MCUSUATEP12F94;GLEIF;https://globusbank.com.ua
+380548;;;"АТ ""АГРОПРОСПЕРІС БАНК""";"JSC ""AP BANK""";Bank;;35590956;;;https://ap-bank.com
+380582;IINBUAUKXXX;;"АТ ""МІБ""";JSC MIB;Bank;;35810511;549300RIZEQX18I6OZ67;GLEIF;https://ii-bank.com.ua
+380634;;;"ПуАТ ""КБ ""АКОРДБАНК""";"""CB ""ACCORDBANK"" PuJSC";Bank;;35960913;;;https://accordbank.com.ua
+380645;BKVKUAUKXXX;;"АТ ""БАНК 3/4""";"JSC ""BANK 3/4""";Bank;;36002395;54930050GOSPXKOWLL34;GLEIF;https://bank34.ua
+380731;DEUTUAUKXXX;;"АТ ""Дойче Банк ДБУ""";JSC Deutsche Bank DBU;Bank;;36520434;5299006FEUM0TNPY9T06;GLEIF;https://country.db.com/ukraine
+380797;ESSEUAUKXXX;;"АТ ""СЕБ КОРПОРАТИВНИЙ БАНК""";"JSC ""SEB CORPORATE BANK"" або S | E | B";Bank;;37515069;549300KEYHJ10QGWYW66;GLEIF;https://sebgroup.com/about-us/our-locations/international-offices/seb-in-ukraine
+380838;PRAVUAUKXXX;;"АТ ""ІНТЕЗА САНПАОЛО БАНК""";INTESA SANPAOLO BANK JSC;Bank;;14360920;549300OP3ZTC2ZENVK65;GLEIF;https://www.pravex.com.ua
+380883;UKRDUAUKXXX;;"АТ ""УБРР""";"JSC ""UBRD""";Bank;;26520688;8945009X7Q9D2331IQ81;GLEIF;https://www.ubrr.com.ua
+380946;AVGDUAUKXXX;;"АТ ""БАНК АВАНГАРД""";"JSC ""BANK AVANGARD""";Bank;;38690683;549300ZEFHS6C560GZ38;GLEIF;https://avgd.ua
+802015;;;ГУ ДКСУ У ВІННИЦЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37979858;;;
+803014;;;ГУ ДКСУ У ВОЛИНСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;38009371;;;
+812016;;;ГУ ДКСУ У ЗАКАРПАТСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37975895;;;
+813015;;;ГУ ДКСУ У ЗАПОРІЗЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37941997;;;
+815013;;;ГУ ДКСУ У ХМЕЛЬНИЦЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37971775;;;
+820019;;;ГУ ДКСУ У М.КИЄВІ;;Staatskasse;820172;37993783;;;
+820172;;;Державна казначейська служба України, м.Київ;;Staatskasse;;37567646;;;
+823016;;;ГУ ДКСУ У КІРОВОГРАДСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37918230;;;
+826013;;;ГУ ДКСУ У МИКОЛАЇВСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37992030;;;
+828011;;;ГУ ДКСУ В ОДЕСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37607526;;;
+831019;;;ГУ ДКСУ У ПОЛТАВСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37959255;;;
+833017;;;ГУ ДКСУ У РІВНЕНСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;38012494;;;
+836014;;;ГУ ДКСУ В ІВАНО-ФРАНКІВСЬКІЇ ОБЛАСТІ;;Staatskasse;820172;37951998;;;
+837013;;;ГУ ДКСУ У СУМСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37970404;;;
+838012;;;ГУ ДКСУ У ТЕРНОПІЛЬСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37977599;;;
+851011;;;ГУ ДКСУ У ХАРКІВСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37874947;;;
+852010;;;ГУ ДКСУ У ХЕРСОНСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37959517;;;
+853592;;;ГУ ДКСУ У ЧЕРНІГІВСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37972475;;;
+854018;;;ГУ ДКСУ У ЧЕРКАСЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37930566;;;
+856135;;;ГУ ДКСУ У ЧЕРНІВЕЦЬКІЙ ОБЛАСТІ;;Staatskasse;820172;37836095;;;
+899998;;;Казначейство України;;Staatskasse;820172;37567646;;;

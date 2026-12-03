@@ -6,6 +6,12 @@ Neue Länder, Quellen, Website und API, nach Datum (jüngste zuerst), mit Verwei
 den **Daten** (neue, geänderte, entfernte Bankleitzahlen) stehen nicht hier, sondern je Land unter `changes/<land>/`
 und auf der Website im Reiter „Änderungen“.
 
+## 2026-12-03
+
+### Neu
+
+- Ukraine: Bankcodes aus den offenen Daten der Національний банк України; BICs über GLEIF und von den Websites der Banken
+
 ## 2026-12-02
 
 ### Neu

@@ -6,6 +6,12 @@ New countries, sources, website and API, by date (most recent first), with a ref
 to the **data** (new, changed, removed bank codes) are not listed here; they are in `changes/<land>/` per country
 and on the website in the „Änderungen“ (changes) tab.
 
+## 2026-12-03
+
+### Added
+
+- Ukraine: bank codes from the open data of the Національний банк України; BICs via GLEIF and from the banks' websites
+
 ## 2026-12-02
 
 ### Added

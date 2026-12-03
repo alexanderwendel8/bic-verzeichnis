@@ -37,6 +37,7 @@ Für eine Überweisung braucht man die Kontonummer (IBAN) und oft auch den **BIC
 - **Luxemburg:** dreistellig an den Stellen 5 bis 7 (`LU.. 001 …` → `001`, Spuerkeess)
 - **Montenegro:** dreistellig an den Stellen 5 bis 7 (`ME.. 535 …` → `535`, Prva banka)
 - **Moldau:** zwei Zeichen an den Stellen 5 bis 6 (`MD.. AG …` → `AG`, MAIB)
+- **Ukraine:** sechsstellig an den Stellen 5 bis 10 (`UA.. 305299 …` → `305299`, PrivatBank)
 - **Norwegen:** vierstellig an den Stellen 5 bis 8 (`NO93 8601 …` → `8601`, Danske Bank); eine Bank hat meist viele Codes
 - **Irland:** vier Buchstaben an den Stellen 5 bis 8 (= Anfang des BIC, `IE.. AIBK …` → `AIBK`, AIB), danach die Sort Code;
   **abgeleitet**
@@ -45,7 +46,7 @@ Für eine Überweisung braucht man die Kontonummer (IBAN) und oft auch den **BIC
 
 Dieses Projekt sammelt die BICs und Bankleitzahlen aller Banken in Österreich und seinen Nachbarländern
 Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und Slowenien sowie weiterer EU-Länder
-(Belgien, Spanien, Frankreich, Polen, Litauen, Lettland, Estland, Niederlande, Kroatien, Rumänien, Zypern, Bulgarien, Malta, Griechenland, Portugal, Irland sowie Monaco, San Marino, Andorra, Vatikanstadt, Norwegen, Luxemburg, Montenegro und Moldau) an einem Ort und hält sie aktuell.
+(Belgien, Spanien, Frankreich, Polen, Litauen, Lettland, Estland, Niederlande, Kroatien, Rumänien, Zypern, Bulgarien, Malta, Griechenland, Portugal, Irland sowie Monaco, San Marino, Andorra, Vatikanstadt, Norwegen, Luxemburg, Montenegro, Moldau und der Ukraine) an einem Ort und hält sie aktuell.
 
 ## Was es macht
 
@@ -101,6 +102,8 @@ Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und S
     der Centralna banka Crne Gore
   - Moldau: die [Liste der IBAN-Kennungen](https://www.bnm.md/ro/content/iban) der Banca Națională a Moldovei (nur Banken), BICs aus
     deren Liste der lizenzierten Banken
+  - Ukraine: das [Verzeichnis der Teilnehmer am Zahlungssystem SEP](https://bank.gov.ua/ua/open-data/api-dev) der Національний
+    банк України (offene Daten); BICs über GLEIF und von den Websites der Banken
   - Bulgarien, Malta, Griechenland, Portugal, Irland: **abgeleitet, nicht amtlich** aus der MFI-Liste der EZB (Bulgarien zusätzlich aus
     den Teilnehmerlisten der Българска народна банка) und den BICs von GLEIF – die Notenbanken veröffentlichen keine
     abrufbare Liste der Bankcodes
@@ -197,7 +200,7 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.gith
 | `/api/v1/{land}/alle.json` | Alle Banken eines Landes mit allen Daten in einer Datei (kompakt) |
 | `/api/v1/index.json` | Übersicht: unterstützte Länder und Anzahl der Banken |
 
-- **Land:** `AT`, `DE`, `CH`, `LI`, `IT`, `CZ`, `SK`, `HU`, `SI`, `BE`, `ES`, `FR`, `PL`, `LV`, `LT`, `EE`, `NL`, `HR`, `RO`, `CY`, `BG`, `MT`, `GR`, `PT`, `IE`, `MC`, `SM`, `AD`, `VA`, `NO`, `LU`, `ME` oder `MD`, Kleinbuchstaben gehen auch.
+- **Land:** `AT`, `DE`, `CH`, `LI`, `IT`, `CZ`, `SK`, `HU`, `SI`, `BE`, `ES`, `FR`, `PL`, `LV`, `LT`, `EE`, `NL`, `HR`, `RO`, `CY`, `BG`, `MT`, `GR`, `PT`, `IE`, `MC`, `SM`, `AD`, `VA`, `NO`, `LU`, `ME`, `MD` oder `UA`, Kleinbuchstaben gehen auch.
 - **Bankleitzahl Österreich:** wie in der IBAN fünfstellig (`00100`) oder ohne führende Nullen (`100`).
 - **Bankleitzahl Deutschland:** immer achtstellig (`10010010`).
 - **Bankleitzahl Schweiz/Liechtenstein:** die IID, fünfstellig (`00100`) oder ohne führende Nullen (`100`).
@@ -213,6 +216,7 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.gith
 - **Bankleitzahl Monaco und San Marino:** fünfstellig (`17569`, `06067`). **Andorra:** vierstellig (`0007`).
   **Norwegen:** vierstellig (`8601`). **Luxemburg:** dreistellig (`001`).
   **Montenegro:** dreistellig (`535`). **Moldau:** zwei Buchstaben (`AG`, auch `ag`).
+  **Ukraine:** sechsstellig (`305299`).
   **Vatikanstadt:** dreistellig (`001`).
 - **Bankleitzahl Italien:** der ABI-Code, fünfstellig (`03069`) oder ohne führende Nullen (`3069`). Die CAB-Codes
   stehen in `filialen`.
@@ -317,7 +321,7 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 | Pfad | Inhalt |
 |---|---|
 | `laender/__init__.py` | Liste der Länder und Beschreibung, was ein Land-Modul bereitstellen muss |
-| `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py`, `no.py`, `lu.py`, `me.py`, `md.py` | je Land: Download, Umwandlung, API-Felder, Einstellungen der Webseite |
+| `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py`, `no.py`, `lu.py`, `me.py`, `md.py`, `ua.py` | je Land: Download, Umwandlung, API-Felder, Einstellungen der Webseite |
 | `laender/_handliste.py` | gemeinsame Hilfen für von Hand gepflegte Listen (Andorra, Vatikanstadt): Prüfung der Zeilen, Abgleich der BICs mit GLEIF |
 | `laender/_six.py` | gemeinsame SIX-Quelle für die Schweiz und Liechtenstein |
 | `laender/_xlsx.py` | liest Excel-Dateien (`.xlsx`) ohne Zusatzbibliothek (Ungarn, Belgien, Spanien, Kroatien, Zypern, Bulgarien) |
@@ -538,6 +542,18 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
   nur der Information, wird bei Änderungen aus NICS nachgeführt und kann einige Tage hinter dem NICS-Register liegen;
   die technische Verfügbarkeit ist nicht garantiert.
 
+**Ukraine – Besonderheiten der Quelle:**
+
+- Die Nationalbank veröffentlicht die Codes als offene Daten (JSON, ohne Datum, laufend aktualisiert). Übernommen
+  werden die aktiven Teilnehmer am Zahlungssystem SEP: Banken, ihre Regionaldirektionen mit eigenem Code, die
+  Nationalbank, die Staatskasse und ihre Regionalverwaltungen; nicht Banken in Liquidation.
+- Die NBU führt keine BICs („Реквізити BIC і LEI не вміщуються в довідник учасників СЕП“). Sie kommen aus der
+  BIC/LEI-Zuordnung von GLEIF (Zuordnung über die EDRPOU-Nummer, ersatzweise den Bankcode) und für Banken ohne
+  GLEIF-Eintrag aus `laender/ua_bic_korrekturen.csv`, mit der SWIFT-Seite der Bank als Beleg je Eintrag (BIC-Quelle
+  „manuell“). BICs nur für den Hauptsitz; Regionaldirektionen verweisen über „Code der Bank“ auf ihre Bank.
+- Bedingungen der NBU: offene Daten nach Art. 10-1 des Gesetzes über den Zugang zu öffentlichen Informationen, frei
+  nutzbar, auch kommerziell, mit Pflichtangabe der Quelle samt Link auf die Open-Data-Seite.
+
 **Montenegro, Moldau – Besonderheiten der Quellen:**
 
 - **Montenegro:** Die Centralna banka Crne Gore veröffentlicht auf ihrer Seite zum RTGS-System die Tabelle „Pregled
@@ -631,7 +647,7 @@ der Fußzeile, direkt neben dem CSV-Download.
 
 **Bei Verwendung der API oder der CSV-Dateien sind die Quellenangaben sichtbar darzustellen** – mit dem Wortlaut aus
 der Tabelle für jedes Land, dessen Daten verwendet werden, und einem Link zu den Nutzungsbedingungen, z. B. in der
-Fußzeile, im Impressum oder direkt bei den angezeigten Daten. Für BICs aus Italien, Spanien, Frankreich, Estland, den Niederlanden, Bulgarien, Malta, Griechenland, Portugal, Irland, Monaco, San Marino, Andorra und Vatikanstadt (in NL, BG, MT und IE auch für die Bankcodes) ist zusätzlich der SWIFT-Hinweis
+Fußzeile, im Impressum oder direkt bei den angezeigten Daten. Für BICs aus Italien, Spanien, Frankreich, Estland, den Niederlanden, Bulgarien, Malta, Griechenland, Portugal, Irland, Monaco, San Marino, Andorra, Vatikanstadt und der Ukraine (in NL, BG, MT und IE auch für die Bankcodes) ist zusätzlich der SWIFT-Hinweis
 (unten) Pflicht. Die Quellen übernehmen keine Haftung für Richtigkeit und Vollständigkeit; dasselbe gilt für dieses
 Verzeichnis.
 
@@ -641,7 +657,7 @@ Verzeichnis.
 | DE | Deutsche Bundesbank | Quelle: Deutsche Bundesbank | [Nutzungsbedingungen, Abschnitt 4](https://www.bundesbank.de/de/startseite/benutzerhinweise/nutzungsbedingungen-fuer-den-allgemeinen-gebrauch-der-website-763554): speichern, weitergeben und vervielfältigen frei, „Die Informationen dürfen nicht verändert oder verfälscht werden.“ |
 | CH, LI | SIX Interbank Clearing | Quelle: SIX Interbank Clearing, Bank Master. BICs sind Eigentum von S.W.I.F.T. SCRL. | [Record Description](https://www.six-group.com/dam/download/banking-services/interbank-clearing/bc-bank-master/bankmaster-v3.0-record-description-en.pdf): „Information in the Download Bank Master may be used freely.“ |
 | IT | Banca d'Italia (Open Data, CC BY 4.0) | Fonte: Banca d'Italia – Albi ed elenchi di vigilanza, Lizenz CC BY 4.0. Geändert: gefiltert, umformatiert, BICs von GLEIF ergänzt. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), Datensätze auf [dati.gov.it](https://www.dati.gov.it) |
-| IT, ES, FR, MC, EE, NL, BG, MT, GR, PT, IE, SM, AD, VA (BICs) | SWIFT / GLEIF, BIC/LEI-Zuordnung | SWIFT-Hinweis, siehe unten | [License Agreement](https://www.gleif.org/lei-data/lei-mapping/download-bic-to-lei-relationship-files/2017-12-21_annex-2_bic-to-lei-mapping-table-license-agreement_final.pdf) |
+| IT, ES, FR, MC, EE, NL, BG, MT, GR, PT, IE, SM, AD, VA, UA (BICs) | SWIFT / GLEIF, BIC/LEI-Zuordnung | SWIFT-Hinweis, siehe unten | [License Agreement](https://www.gleif.org/lei-data/lei-mapping/download-bic-to-lei-relationship-files/2017-12-21_annex-2_bic-to-lei-mapping-table-license-agreement_final.pdf) |
 | CZ | Česká národní banka | Source: the CNB (Zdroj: ČNB). | [Terms and conditions](https://www.cnb.cz/en/privacy-statement-and-disclaimer/disclaimer-copyright/) |
 | SK | Národná banka Slovenska | Zdroj: Národná banka Slovenska. | [Disclaimer](https://nbs.sk/disclaimer-sk/) |
 | HU | Magyar Nemzeti Bank | Forrás: Magyar Nemzeti Bank. | [Disclaimer](https://www.mnb.hu/en/the-central-bank/practical-issues/disclaimer) |
@@ -663,13 +679,14 @@ Verzeichnis.
 | AD | Andorran Banking | Font: Andorran Banking – Codificació de les oficines bancàries d'Andorra. Nur Bankcodes von Hand übernommen, BICs von GLEIF. | [Legal warning](https://www.andorranbanking.ad/en/footer-links/legal-warning-2/): Vervielfältigung und Verbreitung nur „with the prior written consent of ANDORRAN BANKING“. Übernommen werden nur die vier Bankcodes als einzelne Angaben, je mit Beleg, nicht das Dokument. |
 | VA | Heiliger Stuhl (offizielle Seiten mit IBAN-Angaben) | Bankcode 001 nach IBAN-Angaben des Heiligen Stuhls, von Hand übernommen; BIC von GLEIF. | [Terms of use](https://www.vatican.va/content/vatican/en/legal-notes.html): „The reproduction and collection of Contents for reasons other than personal use is expressly prohibited“. Übernommen wird nur der Bankcode als einzelne Angabe mit Link zum Beleg, kein Inhalt der Seiten. |
 | ME | Centralna banka Crne Gore | Izvor: Centralna banka Crne Gore – Pregled bankarskih kodova za identifikaciju banaka u RTGS sistemu. Inhalt unverändert; Stand: Datum der Prüfung. | Keine Lizenz auf der Website; [Zakon o slobodnom pristupu informacijama](https://www.cbcg.me/slike_i_fajlovi/fajlovi/javnost_rada/informacije/pristup_informacijama/zakon_o_slobodnom_pristupu_informacijama_2025.pdf), Art. 5: „Svako domaće i strano fizičko i pravno lice ima pravo na ponovnu upotrebu informacija“ |
+| UA | Національний банк України (offene Daten) | Джерело: Національний банк України, відкриті дані (https://bank.gov.ua/ua/open-data). Geändert: ohne Banken in Liquidation; BICs von GLEIF bzw. den Websites der Banken. | [Відкриті дані](https://bank.gov.ua/ua/open-data): „Будь-яка особа може вільно копіювати, публікувати, поширювати, використовувати, зокрема в комерційних цілях … з обов’язковим посиланням на джерело їх отримання“ |
 | MD | Banca Națională a Moldovei | Sursa: Banca Națională a Moldovei, www.bnm.md. Lizenz CC BY 4.0. Geändert: nur Banken mit BIC, BIC aus der Bankenliste zugeordnet. | [Termeni și condiții](https://www.bnm.md/ro/content/termeni-si-conditii-privind-utilizarea-datelor-si-statisticilor-publicate-pe-site-ul-web-al): „date deschise și reutilizabile … sub condițiile licenței internaționale Creative Commons Attribution 4.0 (CC BY 4.0)“ |
 | LU | ABBL (Luxembourg Bankers' Association) | Source: ABBL, Luxembourg Register of IBAN-BIC Codes. Mit Link zum Register; Inhalt unverändert, nur in CSV/JSON umgewandelt. | Erlaubnis der ABBL per E-Mail vom 30.11.2026: Weitergabe erlaubt, „provided that the data remains unmodified, is kept up to date … and includes the following attribution: ‚Source: ABBL, Luxembourg Register of IBAN-BIC Codes‘“, mit Link zum Register. |
 | NO | Bits AS | Kilde: Bits AS – IBAN-BIC Tabell for deltakende banker i NICS. Mit Erlaubnis von Bits AS; nur zur Information, kann einige Tage hinter dem NICS-Register liegen. | Keine veröffentlichten Bedingungen. Erlaubnis von Bits AS per E-Mail vom 30.11.2026: „We have no restrictions for the use that you request“ (täglicher Abruf, Veröffentlichung mit Quellenangabe, Änderungsprotokoll, Weitergabe); keine Garantie für die technische Verfügbarkeit. |
 | ES | Banco de España | Fuente: Banco de España. Geändert: gefiltert, umformatiert, BICs von GLEIF ergänzt. | [Aviso legal](https://www.bde.es/wbe/es/pie/aviso-legal/): Wiedergabe erlaubt, wenn sie „fielmente, sin manipular ni alterar los contenidos“ erfolgt und der Banco de España als Quelle genannt wird |
 
-**SWIFT-Hinweis für die BICs aus der GLEIF-Zuordnung** (IT, ES, FR, MC, EE, NL, BG, MT, GR, PT, IE, SM, AD, VA) (Pflicht für jede Kopie, auch in Teilen; `[Monat Jahr]` = Stand der
-verwendeten Zuordnungstabelle, auf der Webseite und in `data/it/`, `data/es/`, `data/fr/`, `data/ee/`, `data/nl/`, `data/bg/`, `data/mt/`, `data/gr/`, `data/pt/`, `data/ie/`, `data/mc/`, `data/sm/`, `data/ad/` und `data/va/HINWEIS-BIC.txt` jeweils eingesetzt):
+**SWIFT-Hinweis für die BICs aus der GLEIF-Zuordnung** (IT, ES, FR, MC, EE, NL, BG, MT, GR, PT, IE, SM, AD, VA, UA) (Pflicht für jede Kopie, auch in Teilen; `[Monat Jahr]` = Stand der
+verwendeten Zuordnungstabelle, auf der Webseite und in `data/it/`, `data/es/`, `data/fr/`, `data/ee/`, `data/nl/`, `data/bg/`, `data/mt/`, `data/gr/`, `data/pt/`, `data/ie/`, `data/mc/`, `data/sm/`, `data/ad/`, `data/va/` und `data/ua/HINWEIS-BIC.txt` jeweils eingesetzt):
 
 > SWIFT © and database rights [Monat Jahr]. All rights reserved. This Mapping Table has been developed by SWIFT. Any use
 > of the Mapping Table, in whole or in part, is subject to the BIC/LEI Mapping Table License Agreement as published with
