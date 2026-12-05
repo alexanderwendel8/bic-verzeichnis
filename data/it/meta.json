@@ -1144,6 +1144,13 @@
    "Name": "BANCA GALILEO S.P.A."
   },
   {
+   "Bankleitzahl": "3269",
+   "Nachfolge-Bankleitzahl": "5676",
+   "Datum": "2026-11-16",
+   "Art": "Incorporazione",
+   "Name": "BANCA DELLA NUOVA TERRA S.P.A."
+  },
+  {
    "Bankleitzahl": "3270",
    "Nachfolge-Bankleitzahl": "3328",
    "Datum": "1984-01-02",
