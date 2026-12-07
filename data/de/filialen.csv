@@ -391,7 +391,6 @@
 16061938;Raiffeisenbank Ostprignitz-Ruppin;Raiffeisenbank Ostpr-Ruppin;16866;Kyritz;;61259;45082
 16061938;Raiffeisenbank Ostprignitz-Ruppin (Gf P2);Raiffeisenbank Ostpr-Ruppin;16803;Neuruppin;;71259;53684
 16061938;Raiffeisenbank Ostprignitz-Ruppin;Raiffeisenbank Ostpr-Ruppin;16845;Neustadt (Dosse);;61259;49753
-16061938;Raiffeisenbank Ostprignitz-Ruppin;Raiffeisenbank Ostpr-Ruppin;16868;Wusterhausen;;61259;49752
 16062008;VR-Bank Fläming-Elsterland (Gf P2);VR-Bank Fläming-Elsterland;14943;Luckenwalde;;71321;53685
 16062073;Brandenburger Bank (Gf P2);Brandenburger Bank;14770;Brandenburg an der Havel;;71293;53686
 16062073;Brandenburger Bank;Brandenburger Bank;14778;Golzow;;61293;45733
@@ -739,7 +738,6 @@
 21392218;Volksbank Eutin Raiffeisenbank;Volksbank Eutin;23714;Malente;;92135;22060
 21392218;Volksbank Eutin Raiffeisenbank;Volksbank Eutin;23683;Scharbeutz;;92135;22648
 21392218;Volksbank Eutin Raiffeisenbank;Volksbank Eutin;23662;Timmendorfer Strand;;92135;22534
-21392218;Volksbank Eutin Raiffeisenbank;Volksbank Eutin;23827;Wensin;;92135;16824
 21450000;Sparkasse Mittelholstein;Spk Mittelholst Büdelsdorf;24782;Büdelsdorf;;52121;58071
 21450000;Sparkasse Mittelholstein;Spk Mittelholstein Felde;24242;Felde;;52121;44155
 21450000;Sparkasse Mittelholstein;Spk Mittelholst Hanerau-Hdm;25557;Hanerau-Hademarschen;;52121;2225
@@ -756,7 +754,6 @@
 21464671;Raiffeisenbank Todenbüttel;Raiffeisenbank Todenbüttel;25557;Hanerau-Hademarschen;;62424;16853
 21464671;Raiffeisenbank (Gf P2);Raiffbk Todenbüttel;24819;Todenbüttel;;72424;53724
 21520100;Union-Bank Flensburg (Gf P2);Union-Bank Flensburg;24937;Flensburg;;89027;57709
-21520100;Union-Bank;Union-Bank Harrislee;24955;Harrislee;;99027;13529
 21565316;Raiffeisenbank (Gf P2);Raiffbk Handewitt;24983;Handewitt;;72204;53725
 21570011;Deutsche Bank;Deutsche Bank;25963;Sylt;DEUTDEHH216;27617;32439
 21570024;Deutsche Bank;Deutsche Bank;25963;Sylt;DEUTDEDB216;21617;49851
@@ -1130,7 +1127,6 @@
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;38465;Brome;;92115;57244
 25791635;Volksbank Südheide - Isenhagener Land - Altmark (Gf P2);VB Südh.-Isenh.L.-Altm;29221;Celle;;82115;53770
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;38530;Didderse;;92115;56206
-25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;38468;Ehra-Lessien;;92115;57245
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29358;Eicklingen;;92115;50886
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29348;Eschede;;92115;50888
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29328;Faßberg;;92115;21490
@@ -1144,14 +1140,10 @@
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;38542;Leiferde;;92115;56207
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;38536;Meinersen;;92115;56210
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;38539;Müden (Aller);;92115;56211
-25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29336;Nienhagen;;92115;50884
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;38524;Sassenburg;;92115;57248
-25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29367;Steinhorst;;92115;57249
-25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29369;Ummern;;92115;56208
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29345;Unterlüß;;92115;22565
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29399;Wahrenholz;;92115;57250
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29339;Wathlingen;;92115;50887
-25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29392;Wesendorf;;92115;57251
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29342;Wienhausen;;92115;50883
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29323;Wietze;;92115;22412
 25791635;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29308;Winsen (Aller);;92115;50882
@@ -1322,7 +1314,7 @@
 26590025;Vereinigte Volksbank Bramgau Osnabrück Wittlage;Vereinigte Volksbank;49219;Glandorf;;92018;26042
 26590025;Vereinigte Volksbank Bramgau Osnabrück Wittlage (Gf P2);Vereinigte Volksbank;49090;Osnabrück;;82018;53792
 26590025;Vereinigte Volksbank Bramgau Osnabrück Wittlage;Vereinigte Volksbank;49134;Wallenhorst;;92018;28621
-26620010;Oldenburgische Landesbank AG;OLB AG Emsbüren;48486;Emsbüren;;25434;10264
+26620010;Oldenburgische Landesbank AG;OLB AG Emsbüren;48488;Emsbüren;;25434;10264
 26620010;Oldenburgische Landesbank AG;OLB AG Freren;49829;Freren;;25434;10767
 26620010;Oldenburgische Landesbank AG;OLB AG Haselünne;49735;Haselünne;;25434;10261
 26620010;Oldenburgische Landesbank AG;OLB AG Spelle;48478;Spelle;;25434;32774
@@ -1387,6 +1379,8 @@
 26891484;Volksbank im Harz;Volksbank im Harz;37412;Herzberg am Harz;;92099;42788
 26891484;Volksbank im Harz (Gf P2);Volksbank im Harz;37504;Osterode am Harz;;82099;53799
 26991066;Volksbank BRAWO (Gf P2);Volksbank BRAWO;38440;Wolfsburg;;82072;53800
+27032500;Bankhaus C. L. Seeliger (Gf P3);Seeliger Bank;38300;Wolfenbüttel;;26335;58720
+27032500;Bankhaus C. L. Seeliger (Gf P2);Seeliger Bank;38300;Wolfenbüttel;;89099;58740
 27040080;Commerzbank;Commerzbank Gifhorn;38502;Gifhorn;;24270;5021
 27040080;Commerzbank;Commerzbank Helmstedt;38333;Helmstedt;;24270;6162
 27040080;Commerzbank;Commerzbank Peine;31202;Peine;;24270;7008
@@ -1412,12 +1406,9 @@
 27090900;PSD Bank Braunschweig;PSD Bank Braunschweig;06108;Halle (Saale);;92161;53216
 27090900;PSD Bank Braunschweig;PSD Bank Braunschweig;39104;Magdeburg;;92161;53215
 27092555;Volksbank;Volksbank;38271;Baddeckenstedt;;92143;28131
-27092555;Volksbank;Volksbank;38126;Braunschweig;;92143;48413
 27092555;Volksbank;Volksbank;39359;Calvörde;;92143;56870
 27092555;Volksbank;Volksbank;38162;Cremlingen;;92143;29109
 27092555;Volksbank;Volksbank;39365;Eilsleben;;92143;56864
-27092555;Volksbank;Volksbank;39345;Flechtingen;;92143;56867
-27092555;Volksbank;Volksbank;39332;Haldensleben;;92143;56866
 27092555;Volksbank;Volksbank;38268;Lengede;;92143;25829
 27092555;Volksbank;Volksbank;39646;Oebisfelde;;92143;56865
 27092555;Volksbank;Volksbank;39387;Oschersleben (Bode);;92143;56874
@@ -1427,7 +1418,6 @@
 27092555;Volksbank;Volksbank;38373;Süpplingen;;92143;56871
 27092555;Volksbank;Volksbank;38159;Vechelde;;92143;56876
 27092555;Volksbank;Volksbank;38458;Velpke;;92143;56873
-27092555;Volksbank;Volksbank;38174;Wendeburg;;92143;56875
 27092555;Volksbank (Gf P2);Volksbank;38289;Wolfenbüttel;;82143;53802
 27290087;Volksbank Weserbergland;VB Weserbergland Holzminden;37639;Bevern;;92033;54920
 27290087;Volksbank Weserbergland;VB Weserbergland Holzminden;37619;Hehlen;;92033;26115
@@ -1460,7 +1450,7 @@
 28021504;Oldenburgische Landesbank AG;OLB AG Werlte;49754;Werlte;;25440;10341
 28021623;Oldenburgische Landesbank AG;OLB AG Neuenkirchen;49434;Neuenkirchen-Vörden;;25441;10313
 28021705;Oldenburgische Landesbank AG;OLB AG Ganderkesee;27767;Ganderkesee;;25443;10283
-28021705;Oldenburgische Landesbank AG;OLB AG Hude;27795;Hude;;25443;10293
+28021705;Oldenburgische Landesbank AG;OLB AG Hude;27795;Hude (Oldenburg);;25443;10293
 28021705;Oldenburgische Landesbank AG;OLB AG Lemwerder;27809;Lemwerder;;25443;10357
 28021705;Oldenburgische Landesbank AG;OLB AG Delmenh Stuhr;28816;Stuhr;;25443;10366
 28021906;Oldenburgische Landesbank AG;OLB AG Berne;27804;Berne;;25444;11276
@@ -1489,7 +1479,7 @@
 28062165;Raiffeisenbank Rastede (Gf P2);Raiffeisenbank Rastede;26170;Rastede;;72108;53813
 28062249;Vereinigte Volksbank;Vereinigte Volksbank;27749;Delmenhorst;;62112;52095
 28062249;Vereinigte Volksbank;Vereinigte Volksbank;27768;Ganderkesee;;62112;52096
-28062249;Vereinigte Volksbank (Gf P2);Vereinigte Volksbank;27795;Hude;;72112;53814
+28062249;Vereinigte Volksbank (Gf P2);Vereinigte Volksbank;27795;Hude (Oldenburg);;72112;53814
 28062249;Vereinigte Volksbank;Vereinigte Volksbank;26135;Oldenburg (Oldb);;62112;30010
 28062560;Volksbank Lohne-Dinklage-Steinfeld-Mühlen (Gf P2);VB Lohne-Dinkl-Steinf-Mühl;49379;Lohne (Oldenburg);;72133;53815
 28062740;Volksbank Bookholzberg-Lemwerder (Gf P2);VB Bookholzberg-Lemwerder;27770;Ganderkesee;;72149;53816
@@ -1647,7 +1637,7 @@
 28521518;Oldenburgische Landesbank AG;OLB AG Dörpen;26892;Dörpen;;25460;49395
 28521518;Oldenburgische Landesbank AG;OLB AG Lathen;49758;Lathen;;25460;10355
 28550000;Sparkasse LeerWittmund;Sparkasse LeerWittmund;26399;Wittmund;;52812;53608
-28562297;Raiffeisen-Volksbank (Gf P2);RVB Aurich;26589;Aurich;;72117;53853
+28562297;Raiffeisen-Volksbank (Gf P2);RVB Aurich;26603;Aurich;;72117;53853
 28562297;Raiffeisen-Volksbank;RVB;26487;Blomberg;;62117;52084
 28562297;Raiffeisen-Volksbank;RVB;26847;Detern;;62117;29118
 28562297;Raiffeisen-Volksbank;RVB;26446;Friedeburg;;62117;52085
@@ -1794,7 +1784,6 @@
 30150200;Kreissparkasse Düsseldorf;Kr Spk Düsseldorf Mettmann;40822;Mettmann;;53301;8083
 30150200;Kreissparkasse Düsseldorf;Kr Spk Düsseldorf Wülfrath;42489;Wülfrath;;53301;6527
 30160213;Volksbank Düsseldorf Neuss (Gf P2);VB Düsseldorf Neuss;40012;Düsseldorf;;73027;53872
-30160213;Volksbank Düsseldorf Neuss Zw Ratingen;VB Düsseldorf Neuss;40878;Ratingen;;63027;43502
 30530000;Bankhaus Werhahn (Gf P2);Bankhaus Werhahn;41460;Neuss;;26925;57653
 30560548;VR Bank Zw Neurath;VR Bank Dormagen;41517;Grevenbroich;;63052;14425
 30560548;VR Bank (Gf P2);VR Bank Monheim am Rhein;40789;Monheim am Rhein;;73052;53873
@@ -1811,7 +1800,6 @@
 31060517;Volksbank im Rheinland;Volksbank im Rheinland;41363;Jüchen;;63050;14149
 31060517;Volksbank im Rheinland (Gf P2);Volksbank im Rheinland;41241;Mönchengladbach;;73050;53875
 31062154;Volksbank Brüggen-Nettetal (Gf P2);Volksbank Brüggen-Nettetal;41376;Brüggen;;73249;53876
-31062154;Volksbank Brüggen-Nettetal Zw;Volksbank Brüggen-Nettetal;41334;Nettetal;;63249;14048
 31062553;Volksbank Schwalmtal (Gf P2);Volksbank Schwalmtal;41372;Niederkrüchten;;73100;53877
 31070001;Deutsche Bank;Deutsche Bank;41802;Erkelenz;DEUTDEDD319;27303;35216
 31070001;Deutsche Bank;Deutsche Bank;41337;Korschenbroich;DEUTDEDD317;27303;5734
@@ -1856,10 +1844,7 @@
 32040024;Commerzbank;Commerzbank Kamp-Lintfort;47457;Kamp-Lintfort;;24320;56057
 32040024;Commerzbank;Commerzbank Kempen Niederrh;47879;Kempen;;24320;6150
 32040024;Commerzbank Fil Osterath;Commerzbank Meerbusch-Oster;40644;Meerbusch;;24320;21778
-32060362;Volksbank Krefeld;Volksbank Krefeld;47906;Kempen;;63038;13993
 32060362;Volksbank Krefeld (Gf P2);Volksbank Krefeld;47832;Krefeld;;73038;53881
-32060362;Volksbank Krefeld;Volksbank Krefeld;40668;Meerbusch;;63038;14229
-32060362;Volksbank Krefeld;Volksbank Krefeld;47910;Tönisvorst;;63038;14293
 32061384;Volksbank an der Niers;Volksbank an der Niers;47608;Geldern;;63077;55258
 32061384;Volksbank an der Niers;Volksbank an der Niers;47574;Goch;;63077;55257
 32061384;Volksbank an der Niers;Volksbank an der Niers;47661;Issum;;63077;14177
@@ -2093,13 +2078,13 @@
 37069381;VR-Bank Rur-Wurm (Gf P2);VR-Bank Rur-Wurm;52511;Geilenkirchen;;73164;53913
 37069401;Raiffeisenbank Junkersdorf (Gf P2);Raiffeisenbank Junkersdorf;50841;Köln;;73165;53914
 37069405;Raiffeisenbank Kaarst (Gf P2);Raiffeisenbank Kaarst;41564;Kaarst;;73166;53915
-37069412;Volksbank Heinsberg;Volksbank Heinsberg;52538;Gangelt;;63168;14368
-37069412;Volksbank Heinsberg;Volksbank Heinsberg;52511;Geilenkirchen;;63168;57215
-37069412;Volksbank Heinsberg (Gf P2);Volksbank Heinsberg;52518;Heinsberg;;73168;53916
-37069412;Volksbank Heinsberg;Volksbank Heinsberg;52538;Selfkant;;63168;57216
-37069412;Volksbank Heinsberg;Volksbank Heinsberg;52525;Waldfeucht;;63168;14367
-37069412;Volksbank Heinsberg;Volksbank Heinsberg;41849;Wassenberg;;63168;14198
-37069412;Volksbank Heinsberg;Volksbank Heinsberg;52531;Übach-Palenberg;;63168;57217
+37069412;Volksbank im Westen;Volksbank im Westen;52538;Gangelt;;63168;14368
+37069412;Volksbank im Westen;Volksbank im Westen;52511;Geilenkirchen;;63168;57215
+37069412;Volksbank im Westen (Gf P2);Volksbank im Westen;52518;Heinsberg;;73168;53916
+37069412;Volksbank im Westen;Volksbank im Westen;52538;Selfkant;;63168;57216
+37069412;Volksbank im Westen;Volksbank im Westen;52525;Waldfeucht;;63168;14367
+37069412;Volksbank im Westen;Volksbank im Westen;41849;Wassenberg;;63168;14198
+37069412;Volksbank im Westen;Volksbank im Westen;52531;Übach-Palenberg;;63168;57217
 37069427;Volksbank Dünnwald-Holweide (Gf P2);Volksbank Dünnwald-Holweide;51069;Köln;;73174;53917
 37069429;Volksbank Köln-Nord (Gf P2);Volksbank Köln-Nord;50739;Köln;;73175;53918
 37069520;VR-Bank Bonn Rhein-Sieg;VR-Bank Bonn Rhein-Sieg;53797;Lohmar;;63189;13831
@@ -2278,15 +2263,7 @@
 39080005;Commerzbank vormals Dresdner Bank;Commerzbank Heinsberg;52518;Heinsberg;;28390;38336
 39080005;Commerzbank vormals Dresdner Bank Fil Kohlscheid;Commerzbank Herzogenrath;52119;Herzogenrath;;28390;5573
 39080005;Commerzbank vormals Dresdner Bank;Commerzbank Stolberg;52222;Stolberg (Rhld.);;28390;6748
-39162980;VR-Bank;VR-Bank Würselen;52080;Aachen;;63103;23612
-39162980;VR-Bank;VR-Bank Würselen;52477;Alsdorf;;63103;41185
-39162980;VR-Bank;VR-Bank Würselen;52491;Baesweiler;;63103;14006
-39162980;VR-Bank;VR-Bank Würselen;52249;Eschweiler;;63103;53626
-39162980;VR-Bank;VR-Bank Würselen;52120;Herzogenrath;;63103;14218
-39162980;VR-Bank;VR-Bank Würselen;52379;Langerwehe;;63103;53625
-39162980;VR-Bank;VR-Bank;52222;Stolberg (Rhld.);;63103;53624
 39162980;VR-Bank (Gf P2);VR-Bank Würselen;52135;Würselen;;73103;53939
-39162980;VR-Bank;VR-Bank Würselen;52531;Übach-Palenberg;;63103;51431
 39362254;Raiffeisen-Bank Eschweiler (Gf P2);Raiffeisen-Bank Eschweiler;52231;Eschweiler;;73094;53940
 39550110;Sparkasse Düren;Sparkasse Düren;52446;Aldenhoven;;53101;4858
 39550110;Sparkasse Düren;Sparkasse Düren;52401;Jülich;;53101;6271
@@ -2375,7 +2352,6 @@
 40080040;Commerzbank vormals Dresdner Bank;Commerzbank Rheine Westf;48403;Rheine;;28400;41530
 40080040;Commerzbank vormals Dresdner Bank;Commerzbank Warendorf;48204;Warendorf;;28400;6801
 40090900;VR Bank Westfalen-Lippe (Gf P2);VR Bank Westfalen-Lippe;48155;Münster;;84006;57343
-40153768;Verbundsparkasse Emsdetten Ochtrup;Sparkasse Emsdetten Ochtrup;48602;Ochtrup;;54067;51949
 40154530;Sparkasse Westmünsterland;Sparkasse Westmünsterland;59387;Ascheberg;;54014;12247
 40154530;Sparkasse Westmünsterland;Sparkasse Westmünsterland;48723;Billerbeck;;54014;51275
 40154530;Sparkasse Westmünsterland;Sparkasse Westmünsterland;46399;Bocholt;;54014;51985
@@ -2418,25 +2394,6 @@
 40165366;Volksbank Altlünen Ndl d Volksbank Selm-Bork;Volksbank Selm-Bork;44534;Lünen;;64229;18509
 40165366;Volksbank Selm-Bork (Gf P2);Volksbank Selm-Bork;59373;Selm;;74229;53970
 40340030;Commerzbank;Commerzbank Ibbenbüren;49461;Ibbenbüren;;24401;31592
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48341;Altenberge;;54002;51303
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48268;Greven;;54002;12362
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48496;Hopsten;;54002;12390
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48612;Horstmar;;54002;51304
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48477;Hörstel;;54002;12385
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;49549;Ladbergen;;54002;12350
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48362;Laer;;54002;51305
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;49536;Lienen;;54002;12380
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;49504;Lotte;;54002;12393
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48626;Metelen;;54002;51306
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;49497;Mettingen;;54002;12337
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48481;Neuenkirchen;;54002;51307
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48356;Nordwalde;;54002;51308
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;49509;Recke;;54002;12333
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48369;Saerbeck;;54002;12225
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48543;Steinfurt;;54002;51309
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;49545;Tecklenburg;;54002;12222
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;49492;Westerkappeln;;54002;12184
-40351060;Kreissparkasse Steinfurt;Kr Spk Steinfurt;48489;Wettringen;;54002;51310
 40361627;Volksbank Westerkappeln-Saerbeck;VB Westerkappeln-Saerbeck;49504;Lotte;;64119;18957
 40361627;Volksbank Westerkappeln-Saerbeck;VB Westerkappeln-Saerbeck;48369;Saerbeck;;64119;57651
 40361627;Volksbank Westerkappeln-Saerbeck (Gf P2);VB Westerkappeln-Saerbeck;49492;Westerkappeln;;74119;53971
@@ -2895,7 +2852,7 @@
 47863373;Volksbank Versmold (Gf P2);Volksbank Versmold;33762;Versmold;;74202;54046
 47880031;Commerzbank vormals Dresdner Bank;Commerzbank Rheda-Wiedenb;33341;Rheda-Wiedenbrück;;28478;6795
 47880031;Commerzbank vormals Dresdner Bank;Commerzbank Rietberg;33379;Rietberg;;28478;6791
-48020151;Hauck Aufhäuser Lampe Privatbank;Hauck Aufhäuser Lampe;40476;Düsseldorf;LAMPDEDDXXX;;57761
+48020151;ABN AMRO Bank, Frankfurt Branch;ABN AMRO Bank;60329;Frankfurt am Main;LAMPDEDDXXX;;57761
 48040035;Commerzbank;Commerzbank Marsberg;34421;Marsberg;;24480;56077
 48040035;Commerzbank;Commerzbank Steinhagen West;33791;Steinhagen;;24480;6999
 48060036;Bielefelder Volksbank (Gf P2);Bielefelder Volksbank;33529;Bielefeld;;74017;54047
@@ -3019,7 +2976,7 @@
 50040000;Commerzbank;Commerzbank Hofheim Taunus;65703;Hofheim am Taunus;;24500;6154
 50040000;Commerzbank;Commerzbank Idstein Taunus;65503;Idstein;;24500;38338
 50040000;Commerzbank;Commerzbank Kelkheim Taunus;65779;Kelkheim (Taunus);;24500;6123
-50040000;Commerzbank;Commerzbank Königstein Ts;61451;Königstein im Taunus;;24500;37657
+50040000;Commerzbank;Commerzbank Königstein Ts;61451;Königstein;;24500;37657
 50040000;Commerzbank;Commerzbank Maintal;63477;Maintal;;24500;38046
 50040000;Commerzbank;Commerzbank Neu-Isenburg;63232;Neu-Isenburg;;24500;6118
 50040000;Commerzbank;Commerzbank Oberursel Ts;61405;Oberursel (Taunus);;24500;6987
@@ -3059,7 +3016,7 @@
 50070010;Deutsche Bank;Deutsche Bank;61169;Friedberg (Hessen);DEUTDEFF503;27100;18413
 50070010;Deutsche Bank;Deutsche Bank;65719;Hofheim am Taunus;DEUTDEFF540;27100;49046
 50070010;Deutsche Bank;Deutsche Bank;61466;Kronberg im Taunus;DEUTDEFF542;27100;5731
-50070010;Deutsche Bank;Deutsche Bank;61451;Königstein im Taunus;DEUTDEFF541;27100;5739
+50070010;Deutsche Bank;Deutsche Bank;61451;Königstein;DEUTDEFF541;27100;5739
 50070010;Deutsche Bank;Deutsche Bank;61411;Oberursel (Taunus);DEUTDEFF504;27100;6834
 50070010;Deutsche Bank;Deutsche Bank;65843;Sulzbach (Taunus);;27100;56213
 50070024;Deutsche Bank;Deutsche Bank;61348;Bad Homburg;DEUTDEDB500;21100;50115
@@ -3067,7 +3024,7 @@
 50070024;Deutsche Bank;Deutsche Bank;61169;Friedberg (Hessen);DEUTDEDB503;21100;50118
 50070024;Deutsche Bank;Deutsche Bank;65719;Hofheim am Taunus;;21100;50119
 50070024;Deutsche Bank;Deutsche Bank;61466;Kronberg im Taunus;DEUTDEDB536;21100;50121
-50070024;Deutsche Bank;Deutsche Bank;61451;Königstein im Taunus;DEUTDEDB535;21100;50120
+50070024;Deutsche Bank;Deutsche Bank;61451;Königstein;DEUTDEDB535;21100;50120
 50070024;Deutsche Bank;Deutsche Bank;61411;Oberursel (Taunus);DEUTDEDB504;21100;50122
 50070024;Deutsche Bank;Deutsche Bank;65843;Sulzbach (Taunus);;21100;56214
 50073019;Deutsche Bank;Deutsche Bank;65479;Raunheim;DEUTDEFF543;27109;6953
@@ -3154,7 +3111,7 @@
 50190000;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;63454;Hanau;;95001;51358
 50190000;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;61184;Karben;;95001;51354
 50190000;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;61476;Kronberg im Taunus;;95001;23713
-50190000;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;61453;Königstein im Taunus;;95001;23697
+50190000;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;61453;Königstein;;95001;23697
 50190000;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;65835;Liederbach am Taunus;;95001;17599
 50190000;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;61267;Neu-Anspach;;95001;51364
 50190000;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;61194;Niddatal;;95001;51360
@@ -3169,7 +3126,7 @@
 50190000;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;35781;Weilburg;;95001;52052
 50190300;Volksbank Höchst a.M., ZwNdl. der Frankfurter VB (Gf P2);Volksbank Höchst;65908;Frankfurt am Main;;85085;54075
 50190400;Volksbank Griesheim (Gf P2);Volksbank Griesheim Ffm;65933;Frankfurt am Main;;85090;54076
-50220900;Hauck Aufhäuser Lampe Privatbank;Hauck Aufhäuser Lampe Mün.;80076;München;;26180;8538
+50220900;ABN AMRO Bank, Frankfurt Branch;ABN AMRO Bank Ffm;80076;München;;26180;8538
 50320191;UniCredit Bank - HypoVereinsbank;UniCredit Bank-HypoVereinbk;61282;Bad Homburg;HYVEDEMM430;22027;42809
 50320191;UniCredit Bank - HypoVereinsbank;UniCredit Bank-HypoVereinbk;63401;Hanau;HYVEDEMM430;22027;34435
 50520190;UniCredit Bank - HypoVereinsbank;UniCredit Bank-HypoVereinbk;63085;Rodgau;HYVEDEMM467;22067;36545
@@ -3238,33 +3195,7 @@
 50652124;Sparkasse Langen-Seligenstadt;Spk Langen-Seligenstadt;63263;Neu-Isenburg;;55024;10189
 50652124;Sparkasse Langen-Seligenstadt;Spk Langen-Seligenstadt;63179;Obertshausen;;55024;10167
 50652124;Sparkasse Langen-Seligenstadt;Spk Langen-Seligenstadt;63110;Rodgau;;55024;10175
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63674;Altenstadt;;65156;55790
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63628;Bad Soden-Salmünster;;65156;53028
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63599;Biebergemünd;;65156;52167
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63486;Bruchköbel;;65156;16385
-50661639;VR Bank Main-Kinzig-Büdingen (Gf P2);VR Bk Main-Kinzig-Büdingen;63654;Büdingen;;75156;54080
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63526;Erlensee;;65156;15995
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63639;Flörsbachtal;;65156;52170
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63579;Freigericht;;65156;52168
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63688;Gedern;;65156;55796
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63571;Gelnhausen;;65156;52171
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63695;Glauburg;;65156;55791
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63584;Gründau;;65156;53029
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63546;Hammersbach;;65156;16254
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63697;Hirzenhain;;65156;55797
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63637;Jossgrund;;65156;53027
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63505;Langenselbold;;65156;55500
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63694;Limeshain;;65156;43155
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63589;Linsengericht;;65156;52169
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63477;Maintal;;65156;16578
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63543;Neuberg;;65156;16395
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63667;Nidda;;65156;55792
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;61130;Nidderau;;65156;16626
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63683;Ortenberg;;65156;55789
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63691;Ranstadt;;65156;55794
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63549;Ronneburg;;65156;16590
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63679;Schotten;;65156;55793
-50661639;VR Bank Main-Kinzig-Büdingen;VR Bk Main-Kinzig-Büdingen;63607;Wächtersbach;;65156;53026
+50661639;VR RegionalBank (Gf P2);VR RegionalBank;36037;Fulda;;75156;54080
 50662299;Raiffeisenbank Zw;Raiffeisenbank Bruchköbel;61138;Niederdorfelden;;65219;16294
 50662299;Raiffeisenbank Zw;Raiffeisenbank Bruchköbel;61137;Schöneck;;65219;16598
 50663699;Raiffeisenbank;Raiffbk Rodenbach Hanau;63538;Großkrotzenburg;;65580;16192
@@ -3428,7 +3359,7 @@
 51050015;Nassauische Sparkasse;Nass Spk Kelkheim Taunus;65779;Kelkheim (Taunus);;55115;9903
 51050015;Nassauische Sparkasse;Nass Spk Kiedrich Rheingau;65399;Kiedrich;;55115;9911
 51050015;Nassauische Sparkasse;Nass Spk Kriftel Taunus;65830;Kriftel;;55115;9906
-51050015;Nassauische Sparkasse;Nass Spk Königstein Taunus;61462;Königstein im Taunus;;55115;9909
+51050015;Nassauische Sparkasse;Nass Spk Königstein Taunus;61462;Königstein;;55115;9909
 51050015;Nassauische Sparkasse;Nass Spk Lahnstein;56112;Lahnstein;;55115;13089
 51050015;Nassauische Sparkasse;Nass Spk Limburg Lahn;65556;Limburg;;55115;9860
 51050015;Nassauische Sparkasse;Nass Spk Lorch Rheingau;65391;Lorch;;55115;9856
@@ -3471,14 +3402,7 @@
 51090000;Wiesbadener Volksbank;Wiesbadener Volksbank;65329;Hohenstein;;95006;42897
 51090000;Wiesbadener Volksbank;Wiesbadener Volksbank;65232;Taunusstein;;95006;32863
 51090000;Wiesbadener Volksbank (Gf P2);Wiesbadener Volksbank;65050;Wiesbaden;;85006;54104
-51091500;Rheingauer Volksbank;Rheingauer Volksbank;65307;Bad Schwalbach;;95151;51569
-51091500;Rheingauer Volksbank;Rheingauer Volksbank;65343;Eltville am Rhein;;95151;22891
 51091500;Rheingauer Volksbank (Gf P2);Rheingauer Volksbank;65359;Geisenheim;;85151;54106
-51091500;Rheingauer Volksbank;Rheingauer Volksbank;65399;Kiedrich;;95151;51570
-51091500;Rheingauer Volksbank;Rheingauer Volksbank;65391;Lorch;;95151;43636
-51091500;Rheingauer Volksbank;Rheingauer Volksbank;65375;Oestrich-Winkel;;95151;23979
-51091500;Rheingauer Volksbank;Rheingauer Volksbank;65385;Rüdesheim am Rhein;;95151;23789
-51091500;Rheingauer Volksbank;Rheingauer Volksbank;65396;Walluf;;95151;51572
 51140029;Commerzbank;Commerzbank Diez Lahn;65582;Diez;;24513;5091
 51150018;Kreissparkasse Limburg;Kr Spk Limburg;65520;Bad Camberg;;55118;7757
 51150018;Kreissparkasse Limburg;Kr Spk Limburg;65611;Brechen;;55118;8035
@@ -3513,7 +3437,7 @@
 51250000;Taunus-Sparkasse;Taunus-Sparkasse Kelkheim;65779;Kelkheim (Taunus);;55100;8302
 51250000;Taunus-Sparkasse;Taunus-Sparkasse Kriftel;65830;Kriftel;;55100;8359
 51250000;Taunus-Sparkasse;Taunus-Sparkasse Kronberg;61476;Kronberg im Taunus;;55100;8356
-51250000;Taunus-Sparkasse;Taunus-Sparkasse Königstein;61462;Königstein im Taunus;;55100;8368
+51250000;Taunus-Sparkasse;Taunus-Sparkasse Königstein;61462;Königstein;;55100;8368
 51250000;Taunus-Sparkasse;Taunus-Sparkasse Liederbach;65835;Liederbach am Taunus;;55100;40916
 51250000;Taunus-Sparkasse;Taunus-Sparkasse N-Anspach;61267;Neu-Anspach;;55100;35634
 51250000;Taunus-Sparkasse;Taunus-Sparkasse Oberursel;61440;Oberursel (Taunus);;55100;9434
@@ -4282,28 +4206,11 @@
 57090900;PSD Bank Koblenz (Gf P2);PSD Bank Koblenz;56068;Koblenz;;85108;57349
 57090900;PSD Bank Koblenz;PSD Bank Koblenz;55116;Mainz;;95108;50544
 57091000;Volksbank Montabaur-Höhr-Grenzhausen (Gf P2);VB Montabaur - Höhr-GrH;56404;Montabaur;;85111;54211
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65520;Bad Camberg;;95204;56777
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56130;Bad Ems;;95204;23445
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56338;Braubach;;95204;23355
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65611;Brechen;;95204;56783
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56340;Dachsenhausen;;95204;23149
-57092800;Volksbank Rhein-Lahn-Limburg (Gf P2);VB Rhein-Lahn-Limburg;65571;Diez;;85204;54213
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65604;Elz;;95204;56779
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65589;Hadamar;;95204;56784
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65623;Hahnstätten;;95204;50996
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65321;Heidenrod;;95204;50998
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65558;Holzheim;;95204;51001
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65597;Hünfelden;;95204;56778
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56341;Kamp-Bornhofen;;95204;23628
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56368;Katzenelnbogen;;95204;51002
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56112;Lahnstein;;95204;23279
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65549;Limburg;;95204;56776
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56357;Miehlen;;95204;17938
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56377;Nassau;;95204;42891
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56355;Nastätten;;95204;51003
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56346;St. Goarshausen;;95204;53382
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;65620;Waldbrunn (Westerwald);;95204;56782
-57092800;Volksbank Rhein-Lahn-Limburg;VB Rhein-Lahn-Limburg;56348;Weisel;;95204;53381
+57092800;Volksbank Rheingau-Lahn-Limburg;VB Rheingau-Lahn-Limburg;65571;Diez;;95204;56776
+57092800;Volksbank Rheingau-Lahn-Limburg (Gf P2);VB Rheingau-Lahn-Limburg;65549;Limburg;;85204;54213
+57092800;Volksbank Rheingau-Lahn-Limburg;VB Rheingau-Lahn-Limburg;56346;St. Goarshausen;;95204;53382
+57092800;Volksbank Rheingau-Lahn-Limburg;VB Rheingau-Lahn-Limburg;65620;Waldbrunn (Westerwald);;95204;56782
+57092800;Volksbank Rheingau-Lahn-Limburg;VB Rheingau-Lahn-Limburg;56348;Weisel;;95204;53381
 57263015;Raiffeisenbank Unterwesterwald (Gf P2);Raiffeisenbank Arzbach;56337;Arzbach;;75276;54214
 57361476;Volksbank Elkenroth Zw d VB Gebhardshain;Volksbank Gebhardshain;57578;Elkenroth;;65125;28255
 57361476;Volksbank Gebhardshain (Gf P2);Volksbank Gebhardshain;57580;Gebhardshain;;75125;54215
@@ -4754,7 +4661,7 @@
 60069224;Genossenschaftsbank Weil im Schönbuch (Gf P2);Genossenschaftsbank Weil;71093;Weil im Schönbuch;;76300;54259
 60069239;Bopfinger Bank Sechta-Ries (Gf P2);Bopfinger Bank Sechta-Ries;73441;Bopfingen;;76306;54260
 60069239;Bopfinger Bank Sechta-Ries;Bopfinger Bank Sechta-Ries;73485;Unterschneidheim;;66306;21140
-60069242;Raiffeisenbank Gruibingen (Gf P2);Raiffbk Gruibingen;73344;Gruibingen;;76308;54261
+60069242;Raiffeisenbank Stauferland (Gf P2);Raiffeisenbank Stauferland;73113;Ottenbach;;76308;54261
 60069245;Raiffeisenbank Bühlertal (Gf P2);Raiffbk Bühlertal;74424;Bühlertann;;76310;54262
 60069245;Raiffeisenbank Bühlertal Bühlerzell;Raiffbk Bühlertal;74426;Bühlerzell;;66310;19937
 60069251;Raiffeisenbank Donau-Iller;Raiffbk Donau-Iller;88481;Balzheim;;66314;55076
@@ -5251,11 +5158,12 @@
 61290120;Volksbank Mittlerer Neckar;Volksbank Mittlerer Neckar;72669;Unterensingen;;96030;22558
 61290120;Volksbank Mittlerer Neckar;Volksbank Mittlerer Neckar;73235;Weilheim an der Teck;;96030;51200
 61290120;Volksbank Mittlerer Neckar;Volksbank Mittlerer Neckar;73240;Wendlingen am Neckar;;96030;22385
-61361722;Raiffeisenbank Rosenstein;Raiffeisenbank Rosenstein;73566;Bartholomä;;66113;20629
-61361722;Raiffeisenbank Rosenstein;Raiffeisenbank Rosenstein;73560;Böbingen an der Rems;;66113;20954
-61361722;Raiffeisenbank Rosenstein (Gf P2);Raiffeisenbank Rosenstein;73534;Heubach;;76113;54352
-61361722;Raiffeisenbank Rosenstein;Raiffeisenbank Rosenstein;73572;Heuchlingen;;66113;20805
-61361722;Raiffeisenbank Rosenstein;Raiffeisenbank Rosenstein;73563;Mögglingen;;66113;20907
+61361722;VR-Bank Rosenstein Abtsgmünd;VR-Bank RA, Heubach;73453;Abtsgmünd;;66113;58680
+61361722;VR-Bank Rosenstein Abtsgmünd;VR-Bank RA, Heubach;73566;Bartholomä;;66113;20629
+61361722;VR-Bank Rosenstein Abtsgmünd;VR-Bank RA, Heubach;73560;Böbingen an der Rems;;66113;20954
+61361722;VR-Bank Rosenstein Abtsgmünd (Gf P2);VR-Bank RA, Heubach;73534;Heubach;;76113;54352
+61361722;VR-Bank Rosenstein Abtsgmünd;VR-Bank RA, Heubach;73572;Heuchlingen;;66113;20805
+61361722;VR-Bank Rosenstein Abtsgmünd;VR-Bank RA, Heubach;73563;Mögglingen;;66113;20907
 61361975;Raiffeisenbank Mutlangen;Raiffeisenbank Mutlangen;73568;Durlangen;;66140;51183
 61361975;Raiffeisenbank Mutlangen;Raiffeisenbank Mutlangen;73569;Eschach;;66140;51182
 61361975;Raiffeisenbank Mutlangen;Raiffeisenbank Mutlangen;74415;Gschwend;;66140;51184
@@ -6899,7 +6807,7 @@
 70169460;Raiffeisenbank Westkreis Fürstenfeldbruck (Gf P2);Raiffbk Westkreis;82272;Moorenweis;;77615;54532
 70169460;Raiffeisenbank Westkreis Fürstenfeldbruck Zw;Raiffbk Westkreis;82297;Steindorf;;67615;27174
 70169460;Raiffeisenbank Westkreis Fürstenfeldbruck Zw;Raiffbk Westkreis;82299;Türkenfeld;;67615;27075
-70169464;Genossenschaftsbank München (Gf P2);Genossenschaftsbank;81218;München;;77620;54533
+70169464;Genossenschaftsbank München (Gf P2);Genossenschaftsbank;81245;München;;77620;54533
 70169465;Raiffeisenbank München-Nord;Raiffbk München-Nord;85386;Eching;;67621;51968
 70169465;Raiffeisenbank München-Nord;Raiffbk München-Nord;85777;Fahrenzhausen;;67621;51969
 70169465;Raiffeisenbank München-Nord;Raiffbk München-Nord;85778;Haimhausen;;67621;51970
@@ -6921,11 +6829,7 @@
 70169509;Raiffeisenbank Pfaffenwinkel;Raiffbk Pfaffenwinkel;86987;Schwabsoien;;67654;27305
 70169509;Raiffeisenbank Pfaffenwinkel;Raiffbk Pfaffenwinkel;82405;Wessobrunn;;67654;26615
 70169521;Raiffeisenbank Raisting (Gf P2);Raiffeisenbank Raisting;82399;Raisting;;77663;54540
-70169524;Bankhaus RSA;Bankhaus RSA;83544;Albaching;;67665;26436
-70169524;Bankhaus RSA;Bankhaus RSA;80804;München;;67665;57777
 70169524;Bankhaus RSA (Gf P2);Bankhaus RSA;83562;Rechtmehring;;77665;54541
-70169524;Bankhaus RSA;Bankhaus RSA;83564;Soyen;;67665;27166
-70169524;Bankhaus RSA;Bankhaus RSA;83512;Wasserburg a. Inn;;67665;52457
 70169530;Raiffeisenbank Neumarkt-St. Veit - Reischach;Raiffbk Neumarkt-Reischach;84546;Egglkofen;;67674;56439
 70169530;Raiffeisenbank Neumarkt-St. Veit - Reischach;Raiffbk Neumarkt-Reischach;84494;Lohkirchen;;67674;56438
 70169530;Raiffeisenbank Neumarkt-St. Veit - Reischach;Raiffbk Neumarkt-Reischach;84335;Mitterskirchen;;67674;48233
@@ -7450,13 +7354,13 @@
 72069789;Raiffeisenbank Pfaffenhausen (Gf P2);Raiffbk Pfaffenhausen;87772;Pfaffenhausen;;77889;54605
 72070001;Deutsche Bank;Deutsche Bank;86815;Bad Wörishofen;DEUTDEMM723;27221;33760
 72070001;Deutsche Bank;Deutsche Bank;89402;Dillingen a.d.Donau;DEUTDEMM724;27221;46462
-72070001;Deutsche Bank;Deutsche Bank;86601;Donauwörth;;27221;46463
+72070001;Deutsche Bank;Deutsche Bank;86609;Donauwörth;;27221;46463
 72070001;Deutsche Bank;Deutsche Bank;86358;Gersthofen;DEUTDEMM725;27221;18418
 72070001;Deutsche Bank;Deutsche Bank;89312;Günzburg;DEUTDEMM726;27221;42621
 72070001;Deutsche Bank;Deutsche Bank;86343;Königsbrunn;DEUTDEMM727;27221;5740
 72070024;Deutsche Bank;Deutsche Bank;86815;Bad Wörishofen;DEUTDEDB723;21221;50317
 72070024;Deutsche Bank;Deutsche Bank;89402;Dillingen a.d.Donau;DEUTDEDB724;21221;50318
-72070024;Deutsche Bank;Deutsche Bank;86601;Donauwörth;;21221;50319
+72070024;Deutsche Bank;Deutsche Bank;86609;Donauwörth;;21221;50319
 72070024;Deutsche Bank;Deutsche Bank;86358;Gersthofen;DEUTDEDB725;21221;50320
 72070024;Deutsche Bank;Deutsche Bank;89312;Günzburg;DEUTDEDB726;21221;50321
 72070024;Deutsche Bank;Deutsche Bank;86343;Königsbrunn;DEUTDEDB727;21221;50322
@@ -7505,7 +7409,6 @@
 72160818;Volksbank Raiffeisenbank Bayern Mitte;VR Bank Bayern Mitte;85084;Reichertshofen;;67038;57268
 72160818;Volksbank Raiffeisenbank Bayern Mitte;VR Bank Bayern Mitte;93352;Rohr i. NB;;67038;57269
 72160818;Volksbank Raiffeisenbank Bayern Mitte;VR Bank Bayern Mitte;85296;Rohrbach;;67038;57270
-72160818;Volksbank Raiffeisenbank Bayern Mitte;VR Bank Bayern Mitte;84056;Rottenburg a.d.Laaber;;67038;57271
 72160818;Volksbank Raiffeisenbank Bayern Mitte;VR Bank Bayern Mitte;85132;Schernfeld;;67038;51245
 72160818;Volksbank Raiffeisenbank Bayern Mitte;VR Bank Bayern Mitte;85298;Scheyern;;67038;27189
 72160818;Volksbank Raiffeisenbank Bayern Mitte;VR Bank Bayern Mitte;85301;Schweitenkirchen;;67038;27149
@@ -7563,7 +7466,7 @@
 72262401;Raiffeisen-Volksbank Dillingen (Gf P2);Raiff-VB Dillingen;89407;Dillingen a.d.Donau;;78028;54625
 72290100;Raiffeisen-Volksbank Donauwörth;Raiff-VB Donauwörth;86663;Asbach-Bäumenheim;;97125;21586
 72290100;Raiffeisen-Volksbank Donauwörth;Raiff VB Donauwörth;86675;Buchdorf;;97125;25133
-72290100;Raiffeisen-Volksbank Donauwörth (Gf P2);Raiff-VB Donauwörth;86604;Donauwörth;;87125;54626
+72290100;Raiffeisen-Volksbank Donauwörth (Gf P2);Raiff-VB Donauwörth;86609;Donauwörth;;87125;54626
 72290100;Raiffeisen-Volksbank Donauwörth;Raiff-VB Donauwörth;89435;Finningen;;97125;52610
 72290100;Raiffeisen-Volksbank Donauwörth;Raiff-VB Donauwörth;86655;Harburg (Schwaben);;97125;52614
 72290100;Raiffeisen-Volksbank Donauwörth;Raiff-VB Donauwörth;89420;Höchstädt a.d.Donau;;97125;22106
@@ -7847,7 +7750,7 @@
 74062786;Raiffeisenbank i Lkr Passau-Nord (Gf P2);Raiffbk i Lkr Passau-Nord;94113;Tiefenbach;;78036;54658
 74062786;Raiffeisenbank i Lkr Passau-Nord;Raiffbk i Lkr Passau-Nord;94104;Tittling;;68036;27132
 74064593;Raiffeisenbank Wegscheid;Raiffeisenbank Wegscheid;94139;Breitenberg;;68004;26510
-74064593;Raiffeisenbank (Gf P2);Raiffeisenbank Wegscheid;94108;Wegscheid;;78004;54659
+74064593;Raiffeisenbank (Gf P2);Raiffeisenbank Wegscheid;94110;Wegscheid;;78004;54659
 74065782;Raiffeisenbank Salzweg-Thyrnau (Gf P2);Raiffbk Salzweg-Thyrnau;94119;Salzweg;;77999;54660
 74066749;Raiffeisenbank Südl. Bayerischer Wald (Gf P2);Raiffbk Südl Bayer Wald;94051;Hauzenberg;;78033;54661
 74066749;Raiffeisenbank Südl. Bayerischer Wald;Raiffbk Südl Bayer Wald;94130;Obernzell;;68033;26968
@@ -8016,9 +7919,6 @@
 74251020;Sparkasse im Landkreis Cham;Spk im Landkreis Cham;93192;Wald;;57274;43493
 74251020;Sparkasse im Landkreis Cham;Spk im Landkreis Cham;93194;Walderbach;;57274;8762
 74251020;Sparkasse im Landkreis Cham;Spk im Landkreis Cham;93449;Waldmünchen;;57274;8207
-74260110;Raiffeisenbank Straubing;Raiffeisenbank Straubing;94336;Hunderdorf;;67230;27581
-74260110;Raiffeisenbank Straubing;Raiffeisenbank Straubing;94356;Kirchroth;;67230;27616
-74260110;Raiffeisenbank Straubing;Raiffeisenbank Straubing;94369;Rain;;67230;52285
 74260110;Raiffeisenbank Straubing (Gf P2);Raiffeisenbank Straubing;94315;Straubing;;77230;54675
 74261024;Raiffeisenbank Chamer Land (Gf P2);Raiffeisenbank Chamer Land;93404;Cham;;77042;54676
 74261024;Raiffeisenbank Chamer Land;Raiffeisenbank Chamer Land;93437;Furth im Wald;;67042;53589
@@ -8132,18 +8032,11 @@
 74369704;Raiffeisenbank Mengkofen-Loiching;Raiffbk Mengkofen-Loiching;84180;Loiching;;67801;51302
 74369704;Raiffeisenbank Mengkofen-Loiching (Gf P2);Raiffbk Mengkofen-Loiching;84150;Mengkofen;;77801;54689
 74369704;Raiffeisenbank Mengkofen-Loiching;Raiffbk Mengkofen-Loiching;84183;Niederviehbach;;67801;51301
-74390000;VR-Bank Landshut;VR-Bank Landshut;84166;Adlkofen;;97015;51844
 74390000;VR-Bank Landshut (Gf P2);VR-Bank Landshut;84037;Landshut;;87015;54691
-74390000;VR-Bank Landshut;VR-Bank Landshut;84149;Velden;;97015;26388
 74391400;VR-Bank Rottal-Inn (Gf P2);VR-Bank Rottal-Inn;84301;Eggenfelden;;87084;54693
-74392300;VR-Bank Isar-Vils;VR-Bk Isar-Vils Aham;84168;Aham;;97116;25782
-74392300;VR-Bank Isar-Vils;VR-Bk Isar-Vils Baierbach;84171;Baierbach;;97116;25827
-74392300;VR-Bank Isar-Vils;VR-Bk Isar-Vils Bodenkirch.;84155;Bodenkirchen;;97116;42152
-74392300;VR-Bank Isar-Vils;VR-Bk Isar-Vils Geisenhaus.;84144;Geisenhausen;;97116;57076
-74392300;VR-Bank Isar-Vils;VR-Bk Isar-Vils Gerzen;84175;Gerzen;;97116;21344
-74392300;VR-Bank Isar-Vils;VR-Bk Isar-Vils Kröning;84178;Kröning;;97116;26197
-74392300;VR-Bank Isar-Vils;VR-Bk Isar-Vils Landshut;84032;Landshut;;97116;57077
-74392300;VR-Bank Isar-Vils (Gf P2);VR-Bk Isar-Vils Vilsbiburg;84131;Vilsbiburg;;87116;54694
+74392300;VR-Bank Landshut-Isar-Vils;VR-Bk Landshut-Isar-Vils;84166;Adlkofen;;87116;58681
+74392300;VR-Bank Landshut-Isar-Vils (Gf P2);VR-Bk Landshut-Isar-Vils;84032;Landshut;;87116;54694
+74392300;VR-Bank Landshut-Isar-Vils;VR-Bk Landshut-Isar-Vils;84149;Velden;;87116;58700
 75020073;UniCredit Bank - HypoVereinsbank;UniCredit Bank-HypoVereinbk;93155;Hemau;HYVEDEMM447;22071;396
 75020073;UniCredit Bank - HypoVereinsbank;UniCredit Bank-HypoVereinbk;93309;Kelheim;HYVEDEMM447;22071;29
 75020073;UniCredit Bank - HypoVereinsbank;UniCredit Bank-HypoVereinbk;93333;Neustadt a.d.Donau;HYVEDEMM447;22071;28
@@ -8339,32 +8232,32 @@
 75290000;VR Bank Amberg-Sulzbach;VR Bank Amberg-Sulzbach;92289;Ursensollen;;97017;56421
 75290000;VR Bank Amberg-Sulzbach;VR Bank Amberg-Sulzbach;92249;Vilseck;;97017;22581
 75340090;Commerzbank;Commerzbank Grafenwöhr;92655;Grafenwöhr;;24754;52373
-75350000;Sparkasse Oberpfalz Nord;Spk Oberpfalz Nord;95478;Kemnath;;57241;53172
-75350000;Sparkasse Oberpfalz Nord;Spk Oberpfalz Nord;95666;Mitterteich;;57241;53178
-75350000;Sparkasse Oberpfalz Nord;Spk Oberpfalz Nord;95700;Neusorg;;57241;53171
-75350000;Sparkasse Oberpfalz Nord;Spk Oberpfalz Nord;95469;Speichersdorf;;57241;53175
-75350000;Sparkasse Oberpfalz Nord;Spk Oberpfalz Nord;95643;Tirschenreuth;;57241;55507
-75350000;Sparkasse Oberpfalz Nord;Spk Oberpfalz Nord;95679;Waldershof;;57241;53181
-75350000;Sparkasse Oberpfalz Nord;Spk Oberpfalz Nord;95652;Waldsassen;;57241;53182
-75350000;Sparkasse Oberpfalz Nord;Spk Oberpfalz Nord;95676;Wiesau;;57241;53183
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92665;Altenstadt a.d.Waldnaab;;57261;11320
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;91275;Auerbach i.d.OPf.;;57261;11321
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92681;Erbendorf;;57261;10025
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92676;Eschenbach i.d.OPf.;;57261;10022
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92693;Eslarn;;57261;9512
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92685;Floß;;57261;10036
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92655;Grafenwöhr;;57261;10028
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;91281;Kirchenthumbach;;57261;10052
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92706;Luhe-Wildenau;;57261;10094
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92708;Mantel;;57261;10087
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92709;Moosbach;;57261;9641
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;91284;Neuhaus a.d.Pegnitz;;57261;10059
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92714;Pleystein;;57261;9750
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92690;Pressath;;57261;10138
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92648;Vohenstrauß;;57261;9822
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92726;Waidhaus;;57261;9763
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92729;Weiherhammer;;57261;10123
-75351960;Vereinigte Sparkassen Eschenbach i d Opf;Ver Spk Eschenbach;92670;Windischeschenbach;;57261;10150
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92665;Altenstadt a.d.Waldnaab;;57241;58653
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;91275;Auerbach i.d.OPf.;;57241;58665
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92681;Erbendorf;;57241;58645
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92676;Eschenbach i.d.OPf.;;57241;58644
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92693;Eslarn;;57241;58641
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92685;Floß;;57241;58646
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92655;Grafenwöhr;;57241;58662
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;95478;Kemnath;;57241;53172
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;91281;Kirchenthumbach;;57241;58663
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92706;Luhe-Wildenau;;57241;58650
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92708;Mantel;;57241;58649
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;95666;Mitterteich;;57241;53178
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92709;Moosbach;;57241;58642
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;91284;Neuhaus a.d.Pegnitz;;57241;58647
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;95700;Neusorg;;57241;53171
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92714;Pleystein;;57241;58643
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92690;Pressath;;57241;58651
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;95469;Speichersdorf;;57241;53175
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;95643;Tirschenreuth;;57241;55507
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92648;Vohenstrauß;;57241;58661
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92726;Waidhaus;;57241;58660
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;95679;Waldershof;;57241;53181
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;95652;Waldsassen;;57241;53182
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92729;Weiherhammer;;57241;58664
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;95676;Wiesau;;57241;53183
+75350000;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92670;Windischeschenbach;;57241;58652
 75360011;Raiffeisenbank Weiden;Raiffeisenbank Weiden;92676;Eschenbach i.d.OPf.;;67012;51532
 75360011;Raiffeisenbank Weiden;Raiffeisenbank Weiden;92694;Etzenricht;;67012;27426
 75360011;Raiffeisenbank Weiden;Raiffeisenbank Weiden;95506;Kastl;;67012;51531
@@ -8487,11 +8380,6 @@
 76052080;Sparkasse Neumarkt i d OPf-Parsberg;Spk Neumarkt i d OPf-Parsbg;92355;Velburg;;57201;8331
 76060618;Volksbank Raiffeisenbank (Gf P2);VR Bank Nürnberg;90019;Nürnberg;;77035;54726
 76061025;Raiffeisen Spar+Kreditbank Lauf a d Pegnitz (Gf P2);Raiffbk Spar+Kreditbk Lauf;91207;Lauf a.d.Pegnitz;;77043;54727
-76061025;Raiffeisen Spar+Kreditbank Zw Neunkirchen;Raiffbk Spar+Kreditbk Lauf;91233;Neunkirchen a. Sand;;67043;34188
-76061025;Raiffeisen Spar+Kreditbank Zw Ottensoos;Raiffbk Spar+Kreditbk Lauf;91242;Ottensoos;;67043;27766
-76061025;Raiffeisen Spar+Kreditbank Zw Röthenbach;Raiffbk Spar+Kreditbk Lauf;90552;Röthenbach a.d.Pegnitz;;67043;25630
-76061025;Raiffeisen Spar+Kreditbank Zw Rückersdorf;Raiffbk Spar+Kreditbk Lauf;90607;Rückersdorf;;67043;25637
-76061025;Raiffeisen Spar+Kreditbank Zw Schnaittach;Raiffbk Spar+Kreditbk Lauf;91220;Schnaittach;;67043;29589
 76061482;Raiffeisenbank im Nürnberger Land;Raiffbk im Nürnberger Land;91236;Alfeld;;67061;28996
 76061482;Raiffeisenbank im Nürnberger Land;Raiffbk im Nürnberger Land;90518;Altdorf b. Nürnberg;;67061;57674
 76061482;Raiffeisenbank im Nürnberger Land (Gf P2);Raiffbk im Nürnberger Land;90532;Feucht;;77061;54728
@@ -8568,7 +8456,7 @@
 76070012;Deutsche Bank;Deutsche Bank;91004;Erlangen;DEUTDEMM763;27226;4959
 76070012;Deutsche Bank;Deutsche Bank;91294;Forchheim;DEUTDEMM768;27226;34611
 76070012;Deutsche Bank;Deutsche Bank;90703;Fürth;DEUTDEMM764;27226;5667
-76070012;Deutsche Bank;Deutsche Bank;95302;Kulmbach;DEUTDEMM774;27226;32286
+76070012;Deutsche Bank;Deutsche Bank;95326;Kulmbach;DEUTDEMM774;27226;32286
 76070012;Deutsche Bank;Deutsche Bank;91193;Lauf a.d.Pegnitz;DEUTDEMM772;27226;43519
 76070012;Deutsche Bank;Deutsche Bank;92301;Neumarkt i.d.OPf.;DEUTDEMM767;27226;42913
 76070012;Deutsche Bank;Deutsche Bank;96456;Neustadt b. Coburg;;27226;5696
@@ -8583,7 +8471,7 @@
 76070024;Deutsche Bank;Deutsche Bank;91004;Erlangen;DEUTDEDB763;21226;50341
 76070024;Deutsche Bank;Deutsche Bank;91294;Forchheim;DEUTDEDB768;21226;50342
 76070024;Deutsche Bank;Deutsche Bank;90703;Fürth;DEUTDEDB764;21226;50343
-76070024;Deutsche Bank;Deutsche Bank;95302;Kulmbach;DEUTDEDB774;21226;50344
+76070024;Deutsche Bank;Deutsche Bank;95326;Kulmbach;DEUTDEDB774;21226;50344
 76070024;Deutsche Bank;Deutsche Bank;91193;Lauf a.d.Pegnitz;DEUTDEDB772;21226;50345
 76070024;Deutsche Bank;Deutsche Bank;92301;Neumarkt i.d.OPf.;DEUTDEDB767;21226;50346
 76070024;Deutsche Bank;Deutsche Bank;96456;Neustadt b. Coburg;;21226;50347
@@ -9069,9 +8957,9 @@
 78161575;Raiffeisenbank im Stiftland Gs Wiesau;Raiffbk im Stiftland Walds;95676;Wiesau;;68120;52595
 78320076;UniCredit Bank - HypoVereinsbank;UniCredit Bank-HypoVereinbk;96456;Neustadt b. Coburg;HYVEDEMM480;22020;464
 78340091;Commerzbank;Commerzbank Sonneberg Thür;96504;Sonneberg;;24764;46009
+78350000;Sparkasse Coburg-Lichtenfels;Spk Coburg-Lichtenfels;96264;Altenkunstadt;;57292;52781
 78350000;Sparkasse Coburg-Lichtenfels;Spk Coburg-Lichtenfels;96476;Bad Rodach;;57292;10144
 78350000;Sparkasse Coburg-Lichtenfels;Spk Coburg-Lichtenfels;96231;Bad Staffelstein;;57292;52780
-78350000;Sparkasse Coburg-Lichtenfels;Spk Coburg-Lichtenfels;96224;Burgkunstadt;;57292;52781
 78350000;Sparkasse Coburg-Lichtenfels;Spk Coburg-Lichtenfels;96250;Ebensfeld;;57292;52777
 78350000;Sparkasse Coburg-Lichtenfels;Spk Coburg-Lichtenfels;96237;Ebersdorf b. Coburg;;57292;10024
 78350000;Sparkasse Coburg-Lichtenfels;Spk Coburg-Lichtenfels;96486;Lautertal;;57292;35348
@@ -9323,7 +9211,6 @@
 79363151;Raiffeisen-Volksbank Haßberge;Raiff-VB Haßberge;97483;Eltmann;;68043;29170
 79363151;Raiffeisen-Volksbank Haßberge (Gf P2);Raiff-VB Haßberge;97437;Haßfurt;;78043;54821
 79363151;Raiffeisen-Volksbank Haßberge;Raiff-VB Haßberge;97461;Hofheim i.UFr.;;68043;26746
-79363151;Raiffeisen-Volksbank Haßberge;Raiff-VB Haßberge;97478;Knetzgau;;68043;27625
 79364069;Raiffeisenbank Frankenwinheim und Umgebung (Gf P2);Raiffbk Frankenwinheim uU;97447;Frankenwinheim;;78082;54822
 79380051;Commerzbank vormals Dresdner Bank;Commerzbank Bad Kissingen;97663;Bad Kissingen;;28793;24636
 79520070;UniCredit Bank - HypoVereinsbank;UniCredit Bank-HypoVereinbk;63777;Obernburg a. Main;HYVEDEMM407;22006;490
@@ -9866,7 +9753,6 @@
 85590100;Volksbank Löbau-Zittau;VB Löbau-Zittau;02779;Großschönau;;98076;48758
 85590100;Volksbank Löbau-Zittau;VB Löbau-Zittau;02747;Herrnhut;;98076;48967
 85590100;Volksbank Löbau-Zittau;VB Löbau-Zittau;02708;Löbau;;98076;48635
-85590100;Volksbank Löbau-Zittau;VB Löbau-Zittau;02785;Olbersdorf;;98076;48762
 85590100;Volksbank Löbau-Zittau;VB Löbau-Zittau;02736;Oppach;;98076;48636
 85590100;Volksbank Löbau-Zittau;VB Löbau-Zittau;02763;Zittau;;98076;50832
 85591000;Volksbank Raiffeisenbank Niederschlesien (Gf P2);VB Raiffbk Niederschlesien;02810;Görlitz;;88077;54879
@@ -9987,7 +9873,7 @@
 87040000;Commerzbank;Commerzbank Weischlitz;08538;Weischlitz;;24870;50673
 87040000;Commerzbank;Commerzbank Werdau;08412;Werdau;;24870;52943
 87040000;Commerzbank;Commerzbank Zschopau;09402;Zschopau;;24870;56161
-87040000;Commerzbank;Commerzbank Zwickau;08001;Zwickau;;24870;46022
+87040000;Commerzbank;Commerzbank Zwickau;08056;Zwickau;;24870;46022
 87050000;Sparkasse Chemnitz;Sparkasse Chemnitz;09355;Gersdorf;;58798;47295
 87050000;Sparkasse Chemnitz;Sparkasse Chemnitz;08371;Glauchau;CHEKDE81GLA;58798;49310
 87050000;Sparkasse Chemnitz;Sparkasse Chemnitz;09332;Hohenstein-Ernstthal;CHEKDE81HOT;58798;49311
@@ -10027,46 +9913,24 @@
 87052000;Sparkasse Mittelsachsen;Spk Mittelsachsen;09629;Reinsberg;;58799;47189
 87052000;Sparkasse Mittelsachsen;Spk Mittelsachsen;09619;Sayda;;58799;47336
 87052000;Sparkasse Mittelsachsen;Spk Mittelsachsen;09600;Weißenborn/Erzgeb.;;58799;47191
-87054000;Erzgebirgssparkassee;Erzgebirgssparkasse;09392;Auerbach;;58791;47354
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08359;Breitenbrunn;;58791;56497
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09235;Burkhardtsdorf;;58791;47375
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09474;Crottendorf;;58791;52715
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09430;Drebach;;58791;56314
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09427;Ehrenfriedersdorf;;58791;52716
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08309;Eibenstock;;58791;56498
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09423;Gelenau;;58791;52722
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09468;Geyer;;58791;52723
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09405;Gornau;;58791;56305
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09432;Großolbersdorf;;58791;56315
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08344;Grünhain-Beierfeld;;58791;56499
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09579;Grünhainichen;;58791;47091
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09394;Hohndorf;;58791;47360
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09387;Jahnsdorf/Erzgeb.;;58791;47362
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08349;Johanngeorgenstadt;;58791;56501
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09484;Kurort Oberwiesenthal;;58791;52726
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09548;Kurort Seiffen;;58791;56310
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09471;Königswalde;;58791;52725
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09514;Lengefeld;;58791;56312
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09385;Lugau;;58791;47364
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08294;Lößnitz;;58791;56502
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09496;Marienberg;;58791;56311
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09456;Mildenau;;58791;52727
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09221;Neukirchen/Erzgeb.;;58791;47392
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09376;Oelsnitz/Erzgeb.;;58791;47369
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09526;Olbernhau;;58791;56317
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09509;Pockau;;58791;56320
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08352;Raschau-Markersbach;;58791;56504
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09487;Schlettau;;58791;52732
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08289;Schneeberg;;58791;56506
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08340;Schwarzenberg/Erzgeb.;;58791;56507
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08304;Schönheide;;58791;56505
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09465;Sehmatal-Neudorf;;58791;52729
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09362;Stollberg/Erzgeb.;;58791;52713
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09380;Thalheim;;58791;47370
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09419;Thum;;58791;52719
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09429;Wolkenstein;;58791;56316
 87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;09405;Zschopau;;58791;56313
-87054000;Erzgebirgssparkasse;Erzgebirgssparkasse;08321;Zschorlau;;58791;56509
 87058000;Sparkasse Vogtland;Sparkasse Vogtland;08626;Adorf/Vogtl.;;58796;47066
 87058000;Sparkasse Vogtland;Sparkasse Vogtland;08209;Auerbach/Vogtl.;;58796;45426
 87058000;Sparkasse Vogtland;Sparkasse Vogtland;08648;Bad Brambach;;58796;47067
@@ -10098,12 +9962,7 @@
 87069075;Volksbank Mittleres Erzgebirge (Gf P2);VB Mittl Erzgebirge;09526;Olbernhau;;78652;54887
 87069075;Volksbank Mittleres Erzgebirge;VB Mittl Erzgebirge;09619;Sayda;;68652;48163
 87069075;Volksbank Mittleres Erzgebirge;VB Mittl Erzgebirge;09405;Zschopau;;68652;48054
-87069077;Vereinigte Raiffeisenbank Burgstädt;Ver Raiffbk Burgstädt;09648;Altmittweida;;68546;48105
 87069077;Vereinigte Raiffeisenbank Burgstädt (Gf P2);Ver Raiffbk Burgstädt;09217;Burgstädt;;78546;54888
-87069077;Vereinigte Raiffeisenbank Burgstädt;Ver Raiffbk Burgstädt;09228;Chemnitz;;68546;48111
-87069077;Vereinigte Raiffeisenbank Burgstädt;Ver Raiffbk Burgstädt;09244;Lichtenau;;68546;48108
-87069077;Vereinigte Raiffeisenbank Burgstädt;Ver Raiffbk Burgstädt;09212;Limbach-Oberfrohna;;68546;48743
-87069077;Vereinigte Raiffeisenbank Burgstädt;Ver Raiffbk Burgstädt;09648;Mittweida;;68546;48110
 87070000;Deutsche Bank;Deutsche Bank;09441;Annaberg-Buchholz;DEUTDE8C871;27710;46246
 87070000;Deutsche Bank;Deutsche Bank;08280;Aue-Bad Schlema;DEUTDE8C872;27710;48352
 87070000;Deutsche Bank;Deutsche Bank;08209;Auerbach/Vogtl.;DEUTDE8C873;27710;48353
@@ -10145,7 +10004,7 @@
 87070000;Deutsche Bank;Deutsche Bank;09361;Stollberg/Erzgeb.;DEUTDE8C907;27710;46272
 87070000;Deutsche Bank;Deutsche Bank;08412;Werdau;DEUTDE8C908;27710;48363
 87070000;Deutsche Bank;Deutsche Bank;02753;Zittau;DEUTDE8C909;27710;46273
-87070000;Deutsche Bank;Deutsche Bank;08001;Zwickau;DEUTDE8C910;27710;46274
+87070000;Deutsche Bank;Deutsche Bank;08056;Zwickau;DEUTDE8C910;27710;46274
 87070024;Deutsche Bank;Deutsche Bank;09441;Annaberg-Buchholz;DEUTDEDB871;21710;50429
 87070024;Deutsche Bank;Deutsche Bank;08280;Aue-Bad Schlema;DEUTDEDB872;21710;50430
 87070024;Deutsche Bank;Deutsche Bank;08209;Auerbach/Vogtl.;DEUTDEDB873;21710;50431
@@ -10187,7 +10046,7 @@
 87070024;Deutsche Bank;Deutsche Bank;09361;Stollberg/Erzgeb.;DEUTDEDB907;21710;50468
 87070024;Deutsche Bank;Deutsche Bank;08412;Werdau;DEUTDEDB908;21710;50469
 87070024;Deutsche Bank;Deutsche Bank;02753;Zittau;DEUTDEDB909;21710;50470
-87070024;Deutsche Bank;Deutsche Bank;08001;Zwickau;DEUTDEDB910;21710;50471
+87070024;Deutsche Bank;Deutsche Bank;08056;Zwickau;DEUTDEDB910;21710;50471
 87080000;Commerzbank vormals Dresdner Bank;Commerzbank Aue Sachs;08271;Aue-Bad Schlema;;28870;46341
 87080000;Commerzbank vormals Dresdner Bank;Commerzbk Auerbach Vogtl;08202;Auerbach/Vogtl.;;28870;46346
 87080000;Commerzbank vormals Dresdner Bank;Commerzbank Flöha;09557;Flöha;;28870;46340
@@ -10195,7 +10054,7 @@
 87080000;Commerzbank vormals Dresdner Bank;Commerzbank Plauen;08507;Plauen;;28870;44854
 87080000;Commerzbank vormals Dresdner Bank;Commerzbank Rochlitz;09306;Rochlitz;;28870;46336
 87080000;Commerzbank vormals Dresdner Bank;Commerzbank Zschopau;09402;Zschopau;;28870;46334
-87080000;Commerzbank vormals Dresdner Bank;Commerzbank Zwickau;08002;Zwickau;;28870;46338
+87080000;Commerzbank vormals Dresdner Bank;Commerzbank Zwickau;08056;Zwickau;;28870;46338
 87095824;Volksbank Vogtland-Saale-Orla (Gf P2);VB Vogtland-Saale-Orla;08525;Plauen;;88060;54889
 87095934;Volksbank Zwickau;Volksbank Zwickau;08132;Mülsen;;98049;48112
 87095934;Volksbank Zwickau;Volksbank Zwickau;08412;Werdau;;98049;45022
@@ -10216,23 +10075,4 @@
 87096124;Volksbank Mittweida;Volksbank Mittweida;09322;Penig;;98003;46930
 87096124;Volksbank Mittweida;Volksbank Mittweida;09306;Rochlitz;;98003;48062
 87096124;Volksbank Mittweida;Volksbank Mittweida;04736;Waldheim;;98003;48063
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;08280;Aue-Bad Schlema;;98040;56340
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09217;Burgstädt;;98040;44949
 87096214;Volksbank Chemnitz (Gf P2);Volksbank Chemnitz;09003;Chemnitz;;88040;54895
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;08451;Crimmitschau;;98040;52117
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09474;Crottendorf;;98040;56351
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;08309;Eibenstock;;98040;56348
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09557;Flöha;;98040;48116
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09423;Gelenau;;98040;56352
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;08107;Kirchberg;;98040;52120
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09212;Limbach-Oberfrohna;;98040;48165
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09385;Lugau;;98040;49351
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;08294;Lößnitz;;98040;56347
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09221;Neukirchen/Erzgeb.;;98040;48104
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09376;Oelsnitz/Erzgeb.;;98040;48118
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;08289;Schneeberg;;98040;56342
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;08340;Schwarzenberg/Erzgeb.;;98040;56346
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09366;Stollberg/Erzgeb.;;98040;48579
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;09380;Thalheim;;98040;44950
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;08008;Zwickau;;98040;52124
-87096214;Volksbank Chemnitz;Volksbank Chemnitz;08297;Zwönitz;;98040;56345

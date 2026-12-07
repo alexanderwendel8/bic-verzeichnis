@@ -1,0 +1,85 @@
+﻿Änderung;Geänderte Felder;Bankleitzahl;BIC;Bezeichnung;Kurzbezeichnung;PLZ;Ort;PAN;Prüfzifferberechnungsmethode;Datensatznummer;Bankleitzahllöschung;Nachfolge-Bankleitzahl
+neu;;10110601;QUBKDEB2XXX;Quirin Privatbank;Quirin Privatbank in Berlin;10711;Berlin;;09;58682;0;00000000
+geändert;PLZ: 10115 -> 10179;10018000;FNOMDEB2XXX;Finom Payments Zweigniederlassung Deutschland;Finom Payments;10179;Berlin;;09;57823;0;00000000
+geändert;Filialen: 5 -> 4;16061938;GENODEF1NPP;Raiffeisenbank Ostprignitz-Ruppin;Raiffeisenbank Ostpr-Ruppin;16803;Neuruppin;61259;32;45723;0;00000000
+geändert;Prüfzifferberechnungsmethode: C3 -> 09;20030400;MCRDDEHHXXX;Marcard, Stein & Co Bankiers;Marcardbank Hamburg;20095;Hamburg;26230;09;13492;0;00000000
+geändert;BIC: BARCDEHAXXX -> SWBSDEHAXXX;20130600;SWBSDEHAXXX;BAWAG Niederlassung Deutschland;BAWAG Niederlassung DE;22761;Hamburg;29665;09;46484;0;00000000
+geändert;Bezeichnung: Isbank Berlin -> Isbank Filiale Berlin | Kurzbezeichnung: Isbank Berlin -> Isbank Filiale Berlin;20230600;ISBKDEFXXXX;Isbank Filiale Berlin;Isbank Filiale Berlin;13353;Berlin;29838;06;48642;0;00000000
+geändert;Filialen: 6 -> 5;21392218;GENODEF1EUT;Volksbank Eutin Raiffeisenbank;Volksbank Eutin;23693;Eutin;92135;33;21481;0;00000000
+geändert;PLZ: 24757 -> 24768;21480003;DRESDEFF214;Commerzbank vormals Dresdner Bank;Commerzbank Rendsburg;24768;Rendsburg;28214;76;6817;0;00000000
+geändert;Filialen: 2 -> 1;21520100;UNBNDE21XXX;Union-Bank Flensburg;Union-Bank Flensburg;24937;Flensburg;99027;06;13530;0;00000000
+geändert;Bezeichnung: PSD Bank -> PSD Bank -alt- | Kurzbezeichnung: PSD Bank Hannover -> PSD Bank Hannover -alt-;25090900;GENODEF1P09;PSD Bank -alt-;PSD Bank Hannover -alt-;30016;Hannover;92065;91;24641;0;00000000
+geändert;Filialen: 30 -> 25;25791635;GENODEF1HMN;Volksbank Südheide - Isenhagener Land - Altmark;VB Südh.-Isenh.L.-Altm;29221;Celle;92115;28;25849;0;00000000
+geändert;Filialen: 4 -> 4;26620010;OLBODEH2XXX;Oldenburgische Landesbank AG;OLB AG Lingen;49789;Lingen (Ems);25434;61;10359;0;00000000
+geändert;Kurzbezeichnung: Seeligerbank Wolfenbüttel -> Seeliger Bank | PAN: 26335 -> 99099 | Filialen: 0 -> 2;27032500;BCLSDE21XXX;Bankhaus C. L. Seeliger;Seeliger Bank;38300;Wolfenbüttel;99099;09;14941;0;00000000
+geändert;Filialen: 18 -> 14;27092555;GENODEF1WFV;Volksbank;Volksbank;38300;Wolfenbüttel;92143;28;22427;0;00000000
+geändert;Filialen: 4 -> 4;28021705;OLBODEH2XXX;Oldenburgische Landesbank AG;OLB AG Delmenhorst;27735;Delmenhorst;25443;61;10276;0;00000000
+geändert;Ort: Hude -> Hude (Oldenburg) | Filialen: 4 -> 4;28062249;GENODEF1HUD;Vereinigte Volksbank;Vereinigte Volksbank;27795;Hude (Oldenburg);62112;28;14781;0;00000000
+geändert;Ort: Hude -> Hude (Oldenburg);28062299;GENODEF1HUD;Vereinigte Volksbank GAA;Vereinigte Volksbank GAA;27798;Hude (Oldenburg);;28;57372;0;00000000
+geändert;PLZ: 26589 -> 26603 | Filialen: 9 -> 9;28562297;GENODEF1UPL;Raiffeisen-Volksbank;RVB Aurich;26603;Aurich;62117;28;28654;0;00000000
+geändert;Bezeichnung: Volksbank Düsseldorf Neuss -> Volksbank Düsseldorf Neuss -alt- | Kurzbezeichnung: VB Düsseldorf Neuss -> VB Düsseldorf Neuss -alt- | Filialen: 2 -> 1;30160213;GENODED1DNE;Volksbank Düsseldorf Neuss -alt-;VB Düsseldorf Neuss -alt-;40012;Düsseldorf;63027;06;14462;0;00000000
+geändert;Bezeichnung: Volksbank Düsseldorf Neuss (Gf GAA) -> Volksbank Düsseldorf Neuss (Gf GAA) -alt- | Kurzbezeichnung: VB Düsseldorf Neuss -> VB Düsseldorf Neuss -alt-;30160266;GENODED1DNE;Volksbank Düsseldorf Neuss (Gf GAA) -alt-;VB Düsseldorf Neuss -alt-;40215;Düsseldorf;;06;57281;0;00000000
+geändert;Bezeichnung: Volksbank Brüggen-Nettetal -> Volksbank Brüggen-Nettetal -alt- | Kurzbezeichnung: Volksbank Brüggen-Nettetal -> VB Brüggen-Nettetal -alt- | Filialen: 2 -> 1;31062154;GENODED1KBN;Volksbank Brüggen-Nettetal -alt-;VB Brüggen-Nettetal -alt-;41376;Brüggen;63249;06;14041;0;00000000
+geändert;Bezeichnung: Volksbank Krefeld -> Volksbank Düsseldorf Krefeld Neuss | Kurzbezeichnung: Volksbank Krefeld -> VB Düsseldorf Krefeld Neuss | Filialen: 4 -> 1;32060362;GENODED1HTK;Volksbank Düsseldorf Krefeld Neuss;VB Düsseldorf Krefeld Neuss;47832;Krefeld;63038;06;14164;0;00000000
+geändert;Bezeichnung: Volksbank Heinsberg -> Volksbank im Westen | Kurzbezeichnung: Volksbank Heinsberg -> Volksbank im Westen | Filialen: 7 -> 7;37069412;GENODED1HRB;Volksbank im Westen;Volksbank im Westen;52525;Heinsberg;63168;06;14043;0;00000000
+geändert;Bezeichnung: Aachener Bank -> Aachener Bank -alt- | Kurzbezeichnung: Aachener Bank -> Aachener Bank -alt- | PLZ: 52001 -> 52062;39060180;GENODED1AAC;Aachener Bank -alt-;Aachener Bank -alt-;52062;Aachen;63015;06;23606;0;00000000
+geändert;Filialen: 9 -> 1;39162980;GENODED1WUR;VR-Bank -alt-;VR-Bank Würselen -alt-;52135;Würselen;63103;06;23611;0;00000000
+geändert;Bezeichnung: Verbundsparkasse Emsdetten Ochtrup -> Verbundsparkasse Emsdetten Ochtrup -alt- | Kurzbezeichnung: Sparkasse Emsdetten Ochtrup -> Spk Emsdetten Ochtrup -alt- | Filialen: 1 -> 0;40153768;WELADED1EMS;Verbundsparkasse Emsdetten Ochtrup -alt-;Spk Emsdetten Ochtrup -alt-;48282;Emsdetten;54067;01;12102;0;00000000
+geändert;Bezeichnung: Stadtsparkasse Lengerich -> Stadtsparkasse Lengerich -alt- | Kurzbezeichnung: St Spk Lengerich -> St Spk Lengerich -alt-;40154476;WELADED1LEN;Stadtsparkasse Lengerich -alt-;St Spk Lengerich -alt-;49525;Lengerich;54003;00;29992;0;00000000
+geändert;Bezeichnung: Stadtsparkasse Rheine -> Stadtsparkasse Rheine -alt- | Kurzbezeichnung: St Spk Rheine -> St Spk Rheine -alt-;40350005;WELADED1RHN;Stadtsparkasse Rheine -alt-;St Spk Rheine -alt-;48410;Rheine;54004;00;12070;0;00000000
+geändert;Filialen: 19 -> 0;40351060;WELADED1STF;Kreissparkasse Steinfurt;Kreissparkasse Steinfurt;49477;Ibbenbüren;54002;49;12476;0;00000000
+geändert;Filialen: 1 -> 1;48020151;HAUKDEFFXXX;ABN AMRO Bank, Frankfurt Branch;ABN AMRO Bank Ffm;60329;Frankfurt am Main;26216;09;11120;0;00000000
+geändert;Prüfzifferberechnungsmethode: C1 -> 09;50010517;INGDDEFFXXX;ING-DiBa;ING-DiBa Frankfurt am Main;60628;Frankfurt am Main;29165;09;10750;0;00000000
+geändert;PLZ: 60487 -> 65760 | Ort: Frankfurt am Main -> Eschborn;50030600;DWPBDEFFXXX;Deutsche WertpapierService Bank;dwpbank;65760;Eschborn;;09;53188;0;00000000
+geändert;Filialen: 13 -> 13;50040000;COBADEFFXXX;Commerzbank;Commerzbank Frankfurt Main;60005;Frankfurt am Main;24500;13;5050;0;00000000
+geändert;Filialen: 8 -> 8;50070010;DEUTDEFFXXX;Deutsche Bank;Deutsche Bank;60254;Frankfurt am Main;27100;63;4807;0;00000000
+geändert;Filialen: 8 -> 8;50070024;DEUTDEDBFRA;Deutsche Bank;Deutsche Bank;60254;Frankfurt am Main;21100;63;50117;0;00000000
+geändert;Bezeichnung: PSD Bank Hessen-Thüringen -> PSD Bank Hessen-Thüringen -alt- | Kurzbezeichnung: PSD Bank Hessen-Thüringen -> PSD Bank Hessen -alt-;50090900;GENODEF1P06;PSD Bank Hessen-Thüringen -alt-;PSD Bank Hessen -alt-;65760;Eschborn;95241;91;24578;0;00000000
+geändert;Filialen: 24 -> 24;50190000;FFVBDEFFXXX;Frankfurter Volksbank Rhein-Main;Frankfurter Voba Rhein-Main;60008;Frankfurt am Main;95001;06;22998;0;00000000
+geändert;Filialen: 1 -> 1;50220900;HAUKDEFFXXX;ABN AMRO Bank, Frankfurt Branch;ABN AMRO Bank Ffm;60329;Frankfurt am Main;26180;00;13584;0;00000000
+geändert;Bezeichnung: Isbank -> Isbank Filiale Frankfurt | Kurzbezeichnung: Isbank Frankfurt Main -> Isbank Filiale Frankfurt;50230600;ISBKDEFXXXX;Isbank Filiale Frankfurt;Isbank Filiale Frankfurt;60022;Frankfurt am Main;29836;06;43027;0;00000000
+geändert;Bezeichnung: VR Bank Main-Kinzig-Büdingen -> VR RegionalBank | Kurzbezeichnung: VR Bk Main-Kinzig-Büdingen -> VR RegionalBank | PLZ: 63654 -> 36037 | Ort: Büdingen -> Fulda | Filialen: 27 -> 1;50661639;GENODEF1LSR;VR RegionalBank;VR RegionalBank;36037;Fulda;65156;32;15998;0;00000000
+geändert;Filialen: 64 -> 64;51050015;NASSDE55XXX;Nassauische Sparkasse;Nass Spk Wiesbaden;65034;Wiesbaden;55115;A2;7153;0;00000000
+geändert;Bezeichnung: Rheingauer Volksbank -> Rheingauer Volksbank -alt- | Kurzbezeichnung: Rheingauer Volksbank -> Rheingauer Volksbank -alt- | Filialen: 8 -> 1;51091500;GENODE51RGG;Rheingauer Volksbank -alt-;Rheingauer Volksbank -alt-;65359;Geisenheim;95151;06;23039;0;00000000
+geändert;Filialen: 24 -> 24;51250000;HELADEF1TSK;Taunus-Sparkasse;Taunus-Sparkasse Bad Hombg;61288;Bad Homburg;55100;06;7648;0;00000000
+geändert;Bezeichnung: VR Bank Fulda -> VR Bank Fulda -alt- | Kurzbezeichnung: VR Bank Fulda -> VR Bank Fulda -alt-;53060180;GENODE51FUL;VR Bank Fulda -alt-;VR Bank Fulda -alt-;36037;Fulda;65021;32;16210;0;00000000
+geändert;Bezeichnung: Raiffeisenbank -> Raiffeisenbank -alt- | Kurzbezeichnung: Raiffbk Niederwallmenach -> RB Niederwallmenach -alt-;57062675;GENODE51NWA;Raiffeisenbank -alt-;RB Niederwallmenach -alt-;56357;Niederwallmenach;65631;38;18054;0;00000000
+geändert;Bezeichnung: Volksbank Rhein-Lahn-Limburg -> Volksbank Rheingau-Lahn-Limburg | Kurzbezeichnung: VB Rhein-Lahn-Limburg -> VB Rheingau-Lahn-Limburg | PLZ: 65582 -> 65549 | Ort: Diez -> Limburg | Filialen: 22 -> 5;57092800;GENODE51DIE;Volksbank Rheingau-Lahn-Limburg;VB Rheingau-Lahn-Limburg;65549;Limburg;95204;06;22781;0;00000000
+geändert;Bezeichnung: Raiffeisenbank Mehring-Leiwen -> Raiffeisenbank Mehring-Leiwen -alt- | Kurzbezeichnung: Raiffbk Mehring-Leiwen -> Raiffbk Mehring-Leiwen-alt-;58561771;GENODED1MLW;Raiffeisenbank Mehring-Leiwen -alt-;Raiffbk Mehring-Leiwen-alt-;54340;Leiwen;65174;38;22823;0;00000000
+geändert;Bezeichnung: Raiffeisenbank Gruibingen -> Raiffeisenbank Stauferland | Kurzbezeichnung: Raiffbk Gruibingen -> Raiffeisenbank Stauferland | PLZ: 73344 -> 73113 | Ort: Gruibingen -> Ottenbach | Filialen: 1 -> 1;60069242;GENODES1RGR;Raiffeisenbank Stauferland;Raiffeisenbank Stauferland;73113;Ottenbach;66308;10;20780;0;00000000
+geändert;Bezeichnung: Raiffeisenbank Ottenbach -> Raiffeisenbank Ottenbach -alt- | Kurzbezeichnung: Raiffbk Ottenbach -> Raiffbk Ottenbach -alt-;60069457;GENODES1OTT;Raiffeisenbank Ottenbach -alt-;Raiffbk Ottenbach -alt-;73113;Ottenbach;66396;10;20984;0;00000000
+geändert;Bezeichnung: Abtsgmünder Bank -Raiffeisen- -> Abtsgmünder Bank -Raiffeisen- -alt- | Kurzbezeichnung: Abtsgmünder Bank -> Abtsgmünder Bank -alt-;60069673;GENODES1ABR;Abtsgmünder Bank -Raiffeisen- -alt-;Abtsgmünder Bank -alt-;73453;Abtsgmünd;66504;10;20588;0;00000000
+geändert;Bezeichnung: Raiffeisenbank Rosenstein -> VR-Bank Rosenstein Abtsgmünd | Kurzbezeichnung: Raiffeisenbank Rosenstein -> VR-Bank RA, Heubach | Filialen: 5 -> 6;61361722;GENODES1HEU;VR-Bank Rosenstein Abtsgmünd;VR-Bank RA, Heubach;73540;Heubach;66113;10;20803;0;00000000
+geändert;PLZ: 85609 -> 81671 | Ort: Aschheim -> München;70013010;EFSGDEM1XXX;FNZ Bank;FNZ Bank;81671;München;;67;56302;0;00000000
+geändert;PLZ: 81218 -> 81245 | Filialen: 1 -> 1;70169464;GENODEF1M07;Genossenschaftsbank München;Genossenschaftsbank;81245;München;67620;88;26902;0;00000000
+geändert;Bezeichnung: Bankhaus RSA -> Bankhaus RSA -alt- | Kurzbezeichnung: Bankhaus RSA -> Bankhaus RSA -alt- | Filialen: 5 -> 1;70169524;GENODEF1RME;Bankhaus RSA -alt-;Bankhaus RSA -alt-;83562;Rechtmehring;67665;88;27263;0;00000000
+geändert;Bezeichnung: Isbank Fil München -> Isbank Filiale München | Kurzbezeichnung: Isbank München -> Isbank Filiale München;70230600;ISBKDEFXMUN;Isbank Filiale München;Isbank Filiale München;80336;München;29837;06;44653;0;00000000
+geändert;Filialen: 6 -> 6;72070001;DEUTDEMM720;Deutsche Bank;Deutsche Bank;86004;Augsburg;27221;63;4997;0;00000000
+geändert;Filialen: 6 -> 6;72070024;DEUTDEDB720;Deutsche Bank;Deutsche Bank;86004;Augsburg;21221;63;50316;0;00000000
+geändert;Filialen: 35 -> 34;72160818;GENODEF1INP;Volksbank Raiffeisenbank Bayern Mitte;VR Bank Bayern Mitte;85023;Ingolstadt;67038;88;25370;0;00000000
+geändert;PLZ: 86604 -> 86609;72250160;BYLADEM1DON;Sparkasse Donauwörth -alt-;Sparkasse Donauwörth -alt-;86609;Donauwörth;57112;00;10041;0;00000000
+geändert;PLZ: 86604 -> 86609 | Filialen: 12 -> 12;72290100;GENODEF1DON;Raiffeisen-Volksbank Donauwörth;Raiff-VB Donauwörth;86609;Donauwörth;97125;88;21782;0;00000000
+geändert;PLZ: 94108 -> 94110 | Filialen: 2 -> 2;74064593;GENODEF1WSD;Raiffeisenbank;Raiffeisenbank Wegscheid;94110;Wegscheid;68004;88;27028;0;00000000
+geändert;Filialen: 4 -> 1;74260110;GENODEF1SR2;Raiffeisenbank Straubing;Raiffeisenbank Straubing;94315;Straubing;67230;88;27591;0;00000000
+geändert;Bezeichnung: VR-Bank Landshut -> VR-Bank Landshut -alt- | Kurzbezeichnung: VR-Bank Landshut -> VR-Bank Landshut -alt- | Filialen: 3 -> 1;74390000;GENODEF1LH1;VR-Bank Landshut -alt-;VR-Bank Landshut -alt-;84037;Landshut;97015;88;21980;0;00000000
+geändert;Bezeichnung: VR-Bank Isar-Vils -> VR-Bank Landshut-Isar-Vils | Kurzbezeichnung: VR-Bk Isar-Vils Vilsbiburg -> VR-Bk Landeshut-Isar-Vils | PLZ: 84131 -> 84032 | Ort: Vilsbiburg -> Landshut | Filialen: 8 -> 3;74392300;GENODEF1VBV;VR-Bank Landshut-Isar-Vils;VR-Bk Landeshut-Isar-Vils;84032;Landshut;97116;88;22580;0;00000000
+geändert;Bezeichnung: Sparkasse Oberpfalz Nord -> Sparkasse Nördliche Oberpfalz | Kurzbezeichnung: Spk Oberpfalz Nord -> Spk Nördliche Oberpfalz | PLZ: 92615 -> 92637 | Filialen: 8 -> 26;75350000;BYLADEM1WEN;Sparkasse Nördliche Oberpfalz;Spk Nördliche Oberpfalz;92637;Weiden i.d.OPf.;57241;00;8766;0;00000000
+geändert;Bezeichnung: Vereinigte Sparkassen Eschenbach i d Opf -> Vereinigte Sparkassen Eschenbach i d Opf -alt- | Kurzbezeichnung: Ver Spk Eschenbach -> Ver Spk Eschenbach -alt- | Filialen: 18 -> 0;75351960;BYLADEM1ESB;Vereinigte Sparkassen Eschenbach i d Opf -alt-;Ver Spk Eschenbach -alt-;92660;Neustadt a.d.Waldnaab;57261;00;10055;0;00000000
+geändert;Bezeichnung: Isbank Fil Nürnberg -> Isbank Filiale Nürnberg | Kurzbezeichnung: Isbank Nürnberg -> Isbank Filiale Nürnberg;76030600;ISBKDEFXNUR;Isbank Filiale Nürnberg;Isbank Filiale Nürnberg;90429;Nürnberg;29841;06;48647;0;00000000
+geändert;Bezeichnung: Raiffeisen Spar+Kreditbank Lauf a d Pegnitz -> Raiffeisen Spar+Kreditbank Lauf a d Pegnitz -alt- | Kurzbezeichnung: Raiffbk Spar+Kreditbk Lauf -> Raiff.Spar+Kreditbank -alt- | Filialen: 6 -> 1;76061025;GENODEF1LAU;Raiffeisen Spar+Kreditbank Lauf a d Pegnitz -alt-;Raiff.Spar+Kreditbank -alt-;91207;Lauf a.d.Pegnitz;67043;88;29390;0;00000000
+geändert;Bezeichnung: Raiffeisenbank -> Raiffeisenbank Bechhofen;76069378;GENODEF1BEH;Raiffeisenbank Bechhofen;Raiffeisenbank Bechhofen;91572;Bechhofen;67545;88;25101;0;00000000
+geändert;Filialen: 15 -> 15;76070012;DEUTDEMM760;Deutsche Bank;Deutsche Bank;90402;Nürnberg;27226;63;5687;0;00000000
+geändert;Filialen: 15 -> 15;76070024;DEUTDEDB760;Deutsche Bank;Deutsche Bank;90402;Nürnberg;21226;63;50348;0;00000000
+geändert;Filialen: 16 -> 16;78350000;BYLADEM1COB;Sparkasse Coburg-Lichtenfels;Spk Coburg-Lichtenfels;96421;Coburg;57292;00;11323;0;00000000
+geändert;Bezeichnung: Raiffeisen-Volksbank Haßberge -> Raiffeisen-Volksbank Haßberge -alt- | Kurzbezeichnung: Raiff-VB Haßberge -> Raiff-VB Haßberge -alt- | Filialen: 4 -> 3;79363151;GENODEF1HAS;Raiffeisen-Volksbank Haßberge -alt-;Raiff-VB Haßberge -alt-;97437;Haßfurt;68043;88;27540;0;00000000
+geändert;Filialen: 10 -> 9;85590100;GENODEF1NGS;Volksbank Löbau-Zittau;VB Löbau-Zittau;02727;Ebersbach-Neugersdorf;98076;06;44969;0;00000000
+geändert;PLZ: 08002 -> 08056;87020088;HYVEDEMM441;UniCredit Bank - HypoVereinsbank;UniCredit Bank-HypoVereinbk;08056;Zwickau;22116;99;46497;0;00000000
+geändert;Filialen: 24 -> 24;87040000;COBADEFFXXX;Commerzbank;Commerzbank Chemnitz;09004;Chemnitz;24870;13;44800;0;00000000
+geändert;Filialen: 40 -> 18;87054000;WELADED1STB;Erzgebirgssparkasse;Erzgebirgssparkasse;09456;Annaberg-Buchholz;58791;20;49736;0;00000000
+geändert;PLZ: 08009 -> 08056;87055000;WELADED1ZWI;Sparkasse Zwickau;Sparkasse Zwickau;08056;Zwickau;58797;20;45422;0;00000000
+geändert;Bezeichnung: Vereinigte Raiffeisenbank Burgstädt -> Vereinigte Raiffeisenbank Burgstädt -alt- | Kurzbezeichnung: Ver Raiffbk Burgstädt -> Ver Raiffbk Burgstädt -alt- | Filialen: 6 -> 1;87069077;GENODEF1BST;Vereinigte Raiffeisenbank Burgstädt -alt-;Ver Raiffbk Burgstädt -alt-;09217;Burgstädt;68546;06;46102;0;00000000
+geändert;Filialen: 42 -> 42;87070000;DEUTDE8CXXX;Deutsche Bank;Deutsche Bank;09003;Chemnitz;27710;63;44803;0;00000000
+geändert;Filialen: 42 -> 42;87070024;DEUTDEDBCHE;Deutsche Bank;Deutsche Bank;09003;Chemnitz;21710;63;50435;0;00000000
+geändert;Filialen: 8 -> 8;87080000;DRESDEFF870;Commerzbank vormals Dresdner Bank;Commerzbank Chemnitz;09111;Chemnitz;28870;76;44804;0;00000000
+geändert;Filialen: 20 -> 1;87096214;GENODEF1CH1;Volksbank Chemnitz;Volksbank Chemnitz;09003;Chemnitz;98040;06;44948;0;00000000
+entfernt;;51091501;GENODE51RGG;Rheingauer Volksbank (Gf GAA);Rheingauer Voba (Gf GAA);65366;Geisenheim;;06;57315;0;00000000
