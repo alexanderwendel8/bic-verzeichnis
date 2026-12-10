@@ -222,7 +222,7 @@
 8236;FSUICHGGXXX;Nexent Bank (Suisse) SA;Hauptsitz;8236;;Rue du Rhône;80;1204;Genève;CH;082367;ja;ja;ja;ja;nein;nein
 8238;IVESCHZZXXX;Investec Bank (Switzerland) AG;Hauptsitz;8238;;Bahnhofstrasse;75;8001;Zürich;CH;082380;ja;ja;nein;nein;nein;nein
 8243;AGRICHGXXXX;Crédit Agricole next Bank (Suisse) SA;Hauptsitz;8243;;Esplanade de Pont-Rouge;4-6;1212;Grand-Lancy;CH;082430;ja;ja;ja;ja;ja;nein
-8245;ANPRCH22XXX;Banque Richelieu (Schweiz) AG;Hauptsitz;8245;;Bellerivestrasse;17;8008;Zürich;CH;082456;ja;ja;ja;ja;nein;nein
+8245;ANPRCH22XXX;Banque Richelieu (Schweiz) AG;Hauptsitz;8245;;General-Guisan-Quai;38;8002;Zürich;CH;082456;ja;ja;ja;ja;nein;nein
 8248;FVLBCHZZXXX;Van Lanschot Kempen (Schweiz) AG;Hauptsitz;8248;;Mittelstrasse;10;8034;Zürich;CH;082488;ja;ja;ja;ja;ja;ja
 8252;POSOCH22XXX;Banca Popolare di Sondrio (Suisse) SA;Hauptsitz;8252;;Casella postale 5832;;6901;Lugano 1;CH;082524;ja;ja;ja;ja;ja;ja
 8268;BILSCHZZXXX;Banque Internationale à Luxembourg (Suisse) SA;Hauptsitz;8268;;Bahnhofstrasse;20;8001;Zürich;CH;082681;ja;ja;ja;ja;ja;nein
@@ -505,7 +505,7 @@
 30180;BSCHCHGGXXX;Banco Santander International SA;QR-IID;30180;8235;Case postale 1256;;1211;Genève 1;CH;301805;ja;nein;ja;nein;nein;nein
 30182;FSUICHGGXXX;Nexent Bank (Suisse) SA;QR-IID;30182;8236;Rue du Rhône;80;1204;Genève;CH;301821;ja;ja;ja;ja;nein;nein
 30184;IVESCHZZXXX;Investec Bank (Switzerland) AG;QR-IID;30184;8238;Bahnhofstrasse;75;8022;Zürich;CH;301844;ja;ja;nein;nein;nein;nein
-30186;ANPRCH22XXX;Banque Richelieu (Schweiz) AG;QR-IID;30186;8245;Bellerivestrasse;17;8008;Zürich;CH;301868;ja;ja;ja;ja;nein;nein
+30186;ANPRCH22XXX;Banque Richelieu (Schweiz) AG;QR-IID;30186;8245;General-Guisan-Quai;38;8002;Zürich;CH;301868;ja;ja;ja;ja;nein;nein
 30188;FVLBCHZZXXX;Van Lanschot Kempen (Schweiz) AG;QR-IID;30188;8248;Mittelstrasse;10;8034;Zürich;CH;301889;ja;ja;ja;ja;nein;nein
 30189;BILSCHZZXXX;Banque Internationale à Luxembourg (Suisse) SA;QR-IID;30189;8268;Bahnhofstrasse;20;8001;Zürich;CH;301897;ja;ja;ja;ja;nein;nein
 30190;BBVACHZZXXX;BBVA SA;QR-IID;30190;8270;Selnaustrasse;32/36;8021;Zürich;CH;301902;ja;ja;ja;ja;nein;nein

@@ -1,0 +1,3 @@
+﻿Änderung;Geänderte Felder;Bankleitzahl;BIC;Bankenname;Art;Hauptsitz-IID;QR-IID gehört zu;Straße;Hausnummer;PLZ;Ort;Sitzland;SIC-IID;SIC;euroSIC;SIC-Kundenzahlungen CHF;Instant Payments CHF;LSV+/BDD CHF;LSV+/BDD EUR
+geändert;Straße: Bellerivestrasse -> General-Guisan-Quai | Hausnummer: 17 -> 38 | PLZ: 8008 -> 8002;8245;ANPRCH22XXX;Banque Richelieu (Schweiz) AG;Hauptsitz;8245;;General-Guisan-Quai;38;8002;Zürich;CH;082456;ja;ja;ja;ja;nein;nein
+geändert;Straße: Bellerivestrasse -> General-Guisan-Quai | Hausnummer: 17 -> 38 | PLZ: 8008 -> 8002;30186;ANPRCH22XXX;Banque Richelieu (Schweiz) AG;QR-IID;30186;8245;General-Guisan-Quai;38;8002;Zürich;CH;301868;ja;ja;ja;ja;nein;nein
