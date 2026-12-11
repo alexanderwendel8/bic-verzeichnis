@@ -36,7 +36,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import kern
-from kern import SCHLUESSEL, Stand, leer
+from kern import SCHLUESSEL, Stand, leer, mit_versuchen
 from laender import _gleif
 
 CODE = "IT"
@@ -75,8 +75,10 @@ def _bdi_herunterladen() -> dict[str, bytes]:
     kopf = {"Accept": "application/json, text/plain, */*", "Referer": ng, "User-Agent": "bic-verzeichnis-update"}
 
     def holen(url: str, timeout: int = 300) -> bytes:
-        with op.open(urllib.request.Request(url, headers=kopf), timeout=timeout) as r:
-            return r.read()
+        def abruf() -> bytes:
+            with op.open(urllib.request.Request(url, headers=kopf), timeout=timeout) as r:
+                return r.read()
+        return mit_versuchen(abruf, "Banca d'Italia")
 
     holen(ng)  # Sitzung und Cookies (automatische Weiterleitung über auth.bancaditalia.it)
     liste = json.loads(holen(f"{ng}api/areaDown?languageId=it&refDate={int(time.time() * 1000)}"))

@@ -40,14 +40,7 @@ _psri_cache: tuple[list[dict], str] | None = None
 
 
 def holen(url: str) -> bytes:
-    for versuch in range(4):
-        try:
-            return herunterladen(url, timeout=180)
-        except Exception as e:
-            if versuch == 3:
-                raise
-            print(f"[EZB] Download fehlgeschlagen ({e}) – neuer Versuch")
-            time.sleep(5 * (versuch + 1))
+    return herunterladen(url, timeout=180)  # bis zu kern.VERSUCHE Versuche
 
 
 def mfi(land: str) -> tuple[list[dict], str]:
