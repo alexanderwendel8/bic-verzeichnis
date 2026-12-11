@@ -19,7 +19,7 @@ import re
 import urllib.parse
 import urllib.request
 
-from kern import SCHLUESSEL, Stand, herunterladen, leer
+from kern import SCHLUESSEL, Stand, herunterladen, leer, mit_versuchen
 
 CODE = "SK"
 NAME = "Slowakei"
@@ -42,7 +42,8 @@ def _csv_url(seite: str) -> str:
     links = dict.fromkeys(re.findall(r'href="([^"]*/dokument/[^"]+/stiahnut/[^"]*)"', seite))
     for l in links:
         url = urllib.parse.urljoin(SEITE, html.unescape(l))
-        kopf = urllib.request.urlopen(urllib.request.Request(url, method="HEAD", headers={"User-Agent": "bic-verzeichnis-update"}), timeout=60)
+        kopf = mit_versuchen(lambda: urllib.request.urlopen(urllib.request.Request(
+            url, method="HEAD", headers={"User-Agent": "bic-verzeichnis-update"}), timeout=60), "nbs.sk")
         if kopf.headers.get("Content-Type", "").startswith("text/csv"):
             return url
     raise RuntimeError("kein CSV-Download auf der NBS-Seite gefunden – Seite geändert?")

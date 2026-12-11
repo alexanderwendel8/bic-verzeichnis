@@ -8,6 +8,10 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ## 2026-12-11
 
+### Changed
+
+- All countries: up to five attempts per request on temporary errors, centrally in `kern.py` (previously only some countries with four attempts)
+
 ### Fixed
 
 - Croatia: several BICs in one cell of the HNB list (HPB after taking over Croatia banka); the daily run had been failing since 7 December 2026

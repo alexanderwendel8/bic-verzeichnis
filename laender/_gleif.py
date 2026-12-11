@@ -35,9 +35,8 @@ def swift_hinweis(tabelle: str | None) -> str:
 
 
 def holen(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "bic-verzeichnis-update", "Accept": "application/vnd.api+json"})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        return r.read()
+    from kern import herunterladen
+    return herunterladen(url, timeout=180, kopf={"Accept": "application/vnd.api+json"})
 
 
 def zuordnung() -> tuple[list[tuple[str, str]], str, str]:

@@ -427,7 +427,7 @@ This is followed by the entry (for `entfernt` the last known state). The key for
 - REGAFI offers an open interface with export as **JSON** (alongside CSV, XLSX and others), updated daily.
   Only the part with a code interbancaire is queried (`where=cib != "[]"`): around 840 institutions and 0.7 MB instead of
   26,000 entries and 18 MB. The field `cib` is a JSON list as text and is parsed a second time.
-- REGAFI occasionally drops connections; the download is attempted up to four times.
+- REGAFI occasionally drops connections; the download is attempted up to five times.
 - BICs: GLEIF mapping BIC → LEI, only BICs from France, Monaco and the overseas territories, French ones preferred.
 - **Correction list** `laender/fr_bic_korrekturen.csv` (bank code, BIC, institution, evidence, checked on): fills gaps
   in GLEIF or replaces a wrong main BIC. Currently 19 entries (16 gaps, 3 corrections), checked against the
@@ -455,7 +455,7 @@ This is followed by the entry (for `entfernt` the last known state). The key for
   (only short requests without download) and takes the newest file; the one found last is in `data/lt/meta.json`.
 - **Latvijas Banka:** only an Excel file in the old `.xls` format, which cannot be read without an additional library.
   The same table is read from the website (HTML); the `.xls` file is linked. The server rejects
-  Python's default user agent and occasionally drops connections (up to four attempts).
+  Python's default user agent and occasionally drops connections (up to five attempts).
 
 **Estonia – peculiarities of the source:**
 
@@ -484,7 +484,7 @@ This is followed by the entry (for `entfernt` the last known state). The key for
 
 - **HNB:** only Excel (`.xlsx`, fixed address) and the same table as HTML. BICs appear with spaces
   („HAAB HR 22“) and are stored without them. The list gives no date; the HNB updates it whenever something changes. The server occasionally does not respond
-  in time (up to four attempts with a waiting period).
+  in time (up to five attempts with a waiting period).
 - **BNR:** the participant list is only available as a PDF, whose name can change. The page loads its content
   afterwards; the link comes from the response to `POST https://www.bnr.ro//blocks`. The PDF is read with
   `laender/_pdf.py` (zlib, ToUnicode tables of the fonts). Credit institutions, the state treasury and the BNR are adopted;
@@ -538,7 +538,7 @@ This is followed by the entry (for `entfernt` the last known state). The key for
 - The codes are maintained by Bits AS, the infrastructure company of the Norwegian banks, for the participants in
   the NICS clearing. Bits offers the table as a JSON interface (`https://api.bits.no/public-ws/api/v1/banks`, with
   date `lastUpdated` and organisation number) and as an Excel file (`https://bits.no/document/iban/`). The interface
-  is read (up to four attempts); if it is unavailable, the Excel file is used, with the organisation numbers
+  is read (up to five attempts); if it is unavailable, the Excel file is used, with the organisation numbers
   taken from the previous state.
 - On request, Bits permitted the use without restrictions by e-mail of 30 November 2026. According to Bits the list
   is for information only, is updated when changes are reported from NICS and may lag a few days behind the NICS
@@ -625,7 +625,10 @@ python3 -m http.server -d /tmp/site 8000   # dann http://localhost:8000
 ### Running
 
 Automatically every day via GitHub Actions (`.github/workflows/bic-update.yml`), manually via
-„Actions → BIC-Verzeichnis aktualisieren → Run workflow“ (BIC-Verzeichnis aktualisieren = update BIC directory) or locally:
+„Actions → BIC-Verzeichnis aktualisieren → Run workflow“ (BIC-Verzeichnis aktualisieren = update BIC directory) or locally. Every
+request to a source is attempted up to five times on temporary errors (timeout, dropped connection, HTTP 5xx or 429),
+with pauses of 10, 20, 30 and 40 seconds (`kern.VERSUCHE`, `kern.mit_versuchen`); on other errors (e.g. 404) the
+country stops immediately. The Banca Națională a României is queried up to ten times because it often returns error pages.
 
 ```sh
 python3 update.py                        # alle Länder herunterladen und vergleichen

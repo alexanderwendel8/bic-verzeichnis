@@ -8,6 +8,10 @@ und auf der Website im Reiter „Änderungen“.
 
 ## 2026-12-11
 
+### Geändert
+
+- Alle Länder: bis zu fünf Abrufversuche je Anfrage bei vorübergehenden Fehlern, zentral in `kern.py` (vorher nur einzelne Länder mit vier Versuchen)
+
 ### Behoben
 
 - Kroatien: mehrere BICs in einer Zelle der HNB-Liste (HPB nach Übernahme der Croatia banka); der tägliche Lauf brach seit dem 07.12.2026 ab

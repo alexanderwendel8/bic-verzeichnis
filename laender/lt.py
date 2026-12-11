@@ -21,6 +21,7 @@ import re
 import urllib.error
 import urllib.request
 
+import kern
 from kern import SCHLUESSEL, Stand, herunterladen, leer
 
 CODE = "LT"
@@ -48,9 +49,12 @@ _KOPF = {"National ID": "Bankleitzahl", "BIC Code": "BIC", "Financial Institutio
 
 def _gibt_es(url: str) -> bool:
     req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "bic-verzeichnis-update"})
-    try:
+
+    def abruf() -> int:
         with urllib.request.urlopen(req, timeout=30) as r:
-            return r.status == 200
+            return r.status
+    try:
+        return kern.mit_versuchen(abruf, "www.lb.lt") == 200
     except urllib.error.HTTPError as e:
         if e.code == 404:
             return False

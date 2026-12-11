@@ -425,7 +425,7 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
 - REGAFI bietet eine offene Schnittstelle mit Export als **JSON** (daneben CSV, XLSX u. a.), täglich aktualisiert.
   Abgefragt wird nur der Teil mit code interbancaire (`where=cib != "[]"`): rund 840 Institute und 0,7 MB statt
   26.000 Einträgen und 18 MB. Das Feld `cib` ist eine JSON-Liste als Text und wird ein zweites Mal gelesen.
-- REGAFI bricht Verbindungen gelegentlich ab; der Download wird bis zu viermal versucht.
+- REGAFI bricht Verbindungen gelegentlich ab; der Download wird bis zu fünfmal versucht.
 - BICs: GLEIF-Zuordnung BIC → LEI, nur BICs aus Frankreich, Monaco und den Überseegebieten, französische bevorzugt.
 - **Korrekturliste** `laender/fr_bic_korrekturen.csv` (Bankleitzahl, BIC, Institut, Beleg, Geprüft am): füllt Lücken
   von GLEIF oder ersetzt einen falschen Haupt-BIC. Derzeit 19 Einträge (16 Lücken, 3 Korrekturen), geprüft anhand der
@@ -453,7 +453,7 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
   (nur kurze Anfragen ohne Download) und nimmt die neueste Datei; die zuletzt gefundene steht in `data/lt/meta.json`.
 - **Latvijas Banka:** nur eine Excel-Datei im alten `.xls`-Format, die sich ohne Zusatzbibliothek nicht lesen lässt.
   Gelesen wird dieselbe Tabelle von der Webseite (HTML); die `.xls`-Datei wird verlinkt. Der Server lehnt den
-  Standard-User-Agent von Python ab und bricht Verbindungen gelegentlich ab (bis zu vier Versuche).
+  Standard-User-Agent von Python ab und bricht Verbindungen gelegentlich ab (bis zu fünf Versuche).
 
 **Estland – Besonderheiten der Quelle:**
 
@@ -482,7 +482,7 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
 
 - **HNB:** nur Excel (`.xlsx`, feste Adresse) und dieselbe Tabelle als HTML. BICs stehen mit Leerzeichen
   („HAAB HR 22“) und werden ohne abgelegt. Die Liste nennt kein Datum; die HNB aktualisiert sie bei jeder Änderung. Der Server antwortet gelegentlich nicht
-  rechtzeitig (bis zu vier Versuche mit Wartezeit).
+  rechtzeitig (bis zu fünf Versuche mit Wartezeit).
 - **BNR:** Die Teilnehmerliste gibt es nur als PDF, deren Name sich ändern kann. Die Seite lädt ihren Inhalt
   nachträglich; der Link kommt aus der Antwort auf `POST https://www.bnr.ro//blocks`. Gelesen wird die PDF mit
   `laender/_pdf.py` (zlib, ToUnicode-Tabellen der Schriften). Übernommen werden Kreditinstitute, Staatskasse und BNR;
@@ -536,7 +536,7 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
 - Die Codes führt Bits AS, die Infrastrukturgesellschaft der norwegischen Banken, für die Teilnehmer am Clearing NICS.
   Bits bietet die Tabelle als JSON-Schnittstelle (`https://api.bits.no/public-ws/api/v1/banks`, mit Stand
   `lastUpdated` und Organisationsnummer) und als Excel-Datei (`https://bits.no/document/iban/`). Gelesen wird die
-  Schnittstelle (bis zu vier Versuche); ist sie nicht erreichbar, die Excel-Datei, dann mit den Organisationsnummern
+  Schnittstelle (bis zu fünf Versuche); ist sie nicht erreichbar, die Excel-Datei, dann mit den Organisationsnummern
   aus dem letzten Stand.
 - Bits hat die Nutzung auf Anfrage per E-Mail vom 30.11.2026 ohne Einschränkungen erlaubt. Laut Bits dient die Liste
   nur der Information, wird bei Änderungen aus NICS nachgeführt und kann einige Tage hinter dem NICS-Register liegen;
@@ -623,7 +623,10 @@ python3 -m http.server -d /tmp/site 8000   # dann http://localhost:8000
 ### Ausführung
 
 Automatisch täglich über GitHub Actions (`.github/workflows/bic-update.yml`), manuell über
-„Actions → BIC-Verzeichnis aktualisieren → Run workflow“ oder lokal:
+„Actions → BIC-Verzeichnis aktualisieren → Run workflow“ oder lokal. Jede Anfrage an eine Quelle wird bei
+vorübergehenden Fehlern (Zeitüberschreitung, Verbindungsabbruch, HTTP 5xx oder 429) bis zu fünfmal versucht, mit
+10, 20, 30 und 40 Sekunden Pause (`kern.VERSUCHE`, `kern.mit_versuchen`); bei anderen Fehlern (z. B. 404) bricht das
+Land sofort ab. Die Banca Națională a României wird bis zu zehnmal abgefragt, weil sie häufig Fehlerseiten liefert.
 
 ```sh
 python3 update.py                        # alle Länder herunterladen und vergleichen

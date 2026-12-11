@@ -19,7 +19,11 @@ from __future__ import annotations
 import csv
 import datetime as dt
 import json
+import http.client
 import sys
+import time
+import urllib.error
+import urllib.parse
 import urllib.request
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -32,6 +36,10 @@ KODIERUNG = "utf-8-sig"
 # Schutz gegen kaputte/abgeschnittene Downloads: Fällt die Anzahl der Bankleitzahlen unter
 # diesen Anteil des vorherigen Stands, wird abgebrochen statt massenhaft „entfernt“ zu melden.
 MIN_ANTEIL = 0.8
+# Abrufversuche je Anfrage bei vorübergehenden Fehlern (Zeitüberschreitung, Verbindungsabbruch, HTTP 5xx/429);
+# Wartezeit vor dem n-ten neuen Versuch: n × PAUSE Sekunden.
+VERSUCHE = 5
+PAUSE = 10
 ART_REIHENFOLGE = {"neu": 0, "geändert": 1, "entfernt": 2}
 
 
@@ -50,10 +58,34 @@ class Stand:
 
 # ---------------------------------------------------------------- Hilfen für Land-Module
 
-def herunterladen(url: str, timeout: int = 120) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "bic-verzeichnis-update"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+def _voruebergehend(e: BaseException) -> bool:
+    """Lohnt ein neuer Versuch? Nein bei 4xx (außer 408/425/429), ja bei Zeitüberschreitung, Netz- und Serverfehlern."""
+    if isinstance(e, urllib.error.HTTPError):
+        return e.code in (408, 425, 429) or e.code >= 500
+    return isinstance(e, (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException, OSError))
+
+
+def mit_versuchen(abruf, beschreibung: str, versuche: int = VERSUCHE, pause: int = PAUSE):
+    """abruf() bis zu `versuche`-mal ausführen; vorübergehende Fehler werden mit wachsender Pause wiederholt."""
+    for versuch in range(1, versuche + 1):
+        try:
+            return abruf()
+        except Exception as e:
+            if versuch == versuche or not _voruebergehend(e):
+                raise
+            print(f"Abruf fehlgeschlagen ({beschreibung}: {e}) – Versuch {versuch + 1} von {versuche} "
+                  f"in {pause * versuch} s")
+            time.sleep(pause * versuch)
+
+
+def herunterladen(url: str, timeout: int = 120, kopf: dict | None = None) -> bytes:
+    """GET mit bis zu VERSUCHE Versuchen."""
+    req = urllib.request.Request(url, headers={"User-Agent": "bic-verzeichnis-update", **(kopf or {})})
+
+    def abruf() -> bytes:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.read()
+    return mit_versuchen(abruf, urllib.parse.urlsplit(url).netloc)
 
 
 def leer(wert: str | None) -> str | None:

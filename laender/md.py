@@ -53,14 +53,7 @@ _OHNE_BIC = {"TR", "TI", "DC", "FG", "PN", "AR", "QW", "PM", "MC", "SA", "Id"}
 
 
 def _holen(url: str) -> bytes:
-    for versuch in range(4):
-        try:
-            return herunterladen(url, timeout=120)
-        except Exception as e:
-            if versuch == 3:
-                raise
-            print(f"[{CODE}] Download fehlgeschlagen ({e}) – neuer Versuch")
-            time.sleep(15 * (versuch + 1))
+    return herunterladen(url, timeout=120)  # bis zu kern.VERSUCHE Versuche
 
 
 def _pdf_url() -> tuple[str, str]:

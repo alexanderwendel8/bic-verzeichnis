@@ -52,14 +52,7 @@ SPALTEN = _ezb.SPALTEN + ["BAE (Zentrale)", "ЕИК", "BNB-Liste"]
 
 
 def _bnb_holen(url: str) -> bytes:
-    for versuch in range(4):
-        try:
-            return herunterladen(url, timeout=240)
-        except Exception as e:
-            if versuch == 3:
-                raise
-            print(f"[{CODE}] BNB: Download fehlgeschlagen ({e}) – neuer Versuch")
-            time.sleep(10 * (versuch + 1))
+    return herunterladen(url, timeout=240)  # bis zu kern.VERSUCHE Versuche
 
 
 def _bnb_teilnehmer() -> list[dict]:
