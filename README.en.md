@@ -268,7 +268,7 @@ Example for Germany: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.githu
   `muttergesellschaft` (for branches) and `adresse`. **Incomplete:** around 90 codes, while the official list has around
   100; missing are codes for which GLEIF knows no BIC (e.g. ASN `ASNB`, Knab), and some derived codes
   are not assigned for Dutch IBANs.
-- **Croatia:** only bank code, BIC and name; `rechtsform` and registered office (`adresse.ort`) are taken from the name, as the
+- **Croatia:** only bank code, BIC (further ones in `weitere_bics` if the HNB lists several) and name; `rechtsform` and registered office (`adresse.ort`) are taken from the name, as the
   HNB writes it („… d.d. Zagreb“). **Romania:** `art` (credit institution, state treasury, central bank); credit institutions
   are the participants in the ReGIS payment system – pure payment institutions are missing.
 - **Cyprus:** `art` (credit institution, e-money institution), `weitere_bics`. A bank can have several codes.

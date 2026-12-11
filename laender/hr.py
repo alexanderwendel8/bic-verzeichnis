@@ -4,7 +4,9 @@
   Kein XML, JSON oder CSV. Gelesen ohne Zusatzbibliothek (laender/_xlsx.py).
 - Die Bankleitzahl (vodeći broj, VBB) ist siebenstellig und steht in der IBAN an den Stellen 5–11; die letzte
   Stelle ist eine Prüfziffer.
-- BICs stehen mit Leerzeichen in der Datei („HAAB HR 22“) und werden ohne Leerzeichen abgelegt.
+- BICs stehen mit Leerzeichen in der Datei („HAAB HR 22“) und werden ohne Leerzeichen abgelegt. Stehen in einer
+  Zelle mehrere BICs untereinander (z. B. HPB: „HPBZ HR 2X“ und „CROA HR 2X“), gilt der erste als BIC, die übrigen
+  kommen in „Weitere BICs“.
 - Die HNB aktualisiert die Liste sofort bei jeder Änderung; ein Datum steht nicht in der Datei, sondern nur auf
   der Seite („Ažurirano: 27.3.2025“).
 - Der Server der HNB antwortet gelegentlich nicht rechtzeitig; bis zu vier Versuche mit Wartezeit.
@@ -36,7 +38,7 @@ QUELLE = {
                "nur umformatiert (BIC ohne Leerzeichen); die Originaldatei der HNB liegt unverändert bei.",
 }
 ORIGINAL = "original-hnb.xlsx"
-SPALTEN = ["Bankleitzahl", "BIC", "Bankenname"]
+SPALTEN = ["Bankleitzahl", "BIC", "Weitere BICs", "Bankenname"]
 
 
 def _holen(url: str) -> bytes:
@@ -84,10 +86,13 @@ def laden(args, alte_meta: dict) -> Stand:
             raise RuntimeError(f"unerwarteter vodeći broj in der HNB-Liste: {blz!r}")
         if blz in banken:
             raise RuntimeError(f"vodeći broj {blz} mehrfach in der HNB-Liste")
-        bic = w(p_bic).replace(" ", "").upper()
-        if bic and not re.fullmatch(r"[A-Z0-9]{8}([A-Z0-9]{3})?", bic):
-            raise RuntimeError(f"unerwarteter BIC in der HNB-Liste: {bic!r}")
-        banken[blz] = {"Bankleitzahl": blz, "BIC": bic, "Bankenname": w(p_name)}
+        roh_bic = (z[p_bic] if p_bic < len(z) else "").replace("\xa0", " ")
+        bics = [b.replace(" ", "").upper() for b in re.split(r"[\r\n,;/]+", roh_bic) if b.strip()]
+        for b in bics:
+            if not re.fullmatch(r"[A-Z0-9]{8}([A-Z0-9]{3})?", b):
+                raise RuntimeError(f"unerwarteter BIC in der HNB-Liste: {roh_bic!r}")
+        banken[blz] = {"Bankleitzahl": blz, "BIC": bics[0] if bics else "", "Weitere BICs": " ".join(bics[1:]),
+                       "Bankenname": w(p_name)}
     if not banken:
         raise RuntimeError("keine Einträge in der HNB-Liste")
     print(f"[{CODE}] HNB-Liste: {len(banken)} Codes, {sum(1 for z in banken.values() if z['BIC'])} mit BIC")
@@ -107,6 +112,7 @@ def api_eintrag(z: dict, filialen: list, meta: dict, entfernt: bool) -> dict:
         "name": g("Bankenname"),
         "status": None,
         "entfernt_am": None,
+        "weitere_bics": (z.get("Weitere BICs") or "").split(),
         "rechtsform": rechtsform,
         "adresse": {"ort": sitz},
     }
@@ -117,13 +123,14 @@ def api_eintrag(z: dict, filialen: list, meta: dict, entfernt: bool) -> dict:
 WEB = {
     "suche_platzhalter": "Vodeći broj (7-stellig), BIC oder Name …",
     "suche": ["bankleitzahl", "bic", "name", "adresse.ort"],
+    "suche_listen": ["weitere_bics"],
     "filter": [],
     "spalte5": {"titel": "Rechtsform", "feld": "rechtsform"},
     "aenderung_name": "Bankenname",
     "aenderung_bic": "BIC",
     "hinweis_aenderungen": "Die HNB aktualisiert die Liste sofort bei jeder Änderung. Täglicher Vergleich mit dem Vortag.",
     "details": [["Vodeći broj (Bankleitzahl)", "bankleitzahl", "kopieren"], ["BIC", "bic", "kopieren"],
-                ["Rechtsform", "rechtsform"], ["Sitz", "adresse.ort"]],
+                ["Weitere BICs", "weitere_bics"], ["Rechtsform", "rechtsform"], ["Sitz", "adresse.ort"]],
 }
 
 

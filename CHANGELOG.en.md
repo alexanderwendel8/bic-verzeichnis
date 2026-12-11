@@ -6,6 +6,12 @@ New countries, sources, website and API, by date (most recent first), with a ref
 to the **data** (new, changed, removed bank codes) are not listed here; they are in `changes/<land>/` per country
 and on the website in the „Änderungen“ (changes) tab.
 
+## 2026-12-11
+
+### Fixed
+
+- Croatia: several BICs in one cell of the HNB list (HPB after taking over Croatia banka); the daily run had been failing since 7 December 2026
+
 ## 2026-12-03
 
 ### Added

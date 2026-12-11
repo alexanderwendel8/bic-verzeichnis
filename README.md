@@ -266,7 +266,7 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.gith
   `muttergesellschaft` (bei Filialen) und `adresse`. **Unvollständig:** rund 90 Codes, die amtliche Liste hat rund
   100; es fehlen Codes, für die GLEIF keinen BIC kennt (z. B. ASN `ASNB`, Knab), und einzelne abgeleitete Codes
   werden nicht für niederländische IBANs vergeben.
-- **Kroatien:** nur Bankleitzahl, BIC und Name; `rechtsform` und Sitz (`adresse.ort`) stammen aus dem Namen, den die
+- **Kroatien:** nur Bankleitzahl, BIC (weitere in `weitere_bics`, wenn die HNB mehrere nennt) und Name; `rechtsform` und Sitz (`adresse.ort`) stammen aus dem Namen, den die
   HNB so schreibt („… d.d. Zagreb“). **Rumänien:** `art` (Kreditinstitut, Staatskasse, Zentralbank); Kreditinstitute
   sind die Teilnehmer am Zahlungssystem ReGIS – reine Zahlungsinstitute fehlen.
 - **Zypern:** `art` (Kreditinstitut, E-Geld-Institut), `weitere_bics`. Eine Bank kann mehrere Codes haben.
