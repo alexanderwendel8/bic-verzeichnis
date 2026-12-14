@@ -12,7 +12,8 @@ Ergebnis:
   <ziel>/api/v1/<CC>/index.json             alle Bankleitzahlen eines Landes kurz
   <ziel>/api/v1/<CC>/alle.json              alle Bankleitzahlen eines Landes mit allen Daten
   <ziel>/api/v1/<CC>/<bankleitzahl>.json    eine Bankleitzahl
-  (alles unter api/v1/ zusätzlich mit Ländercode in Kleinbuchstaben)
+  <ziel>/api/v1/bic/<BIC>.json              alle Einträge mit diesem BIC, über alle Länder (8 oder 11 Zeichen, groß)
+  (Länderordner unter api/v1/ zusätzlich mit Ländercode in Kleinbuchstaben)
 """
 
 from __future__ import annotations
@@ -56,6 +57,46 @@ def api_schreiben(api: Path, land, eintraege: dict[str, dict]) -> None:
         json_schreiben(ordner / "alle.json", list(eintraege.values()), kompakt=True)
 
 
+def _bic11(bic: str | None) -> str | None:
+    bic = (bic or "").strip().upper()
+    if len(bic) == 8:
+        return bic + "XXX"
+    return bic if len(bic) == 11 else None
+
+
+def bic_api_schreiben(api: Path, nach_bic: dict[str, list[dict]]) -> int:
+    """api/v1/bic/<BIC11>.json, bei Hauptsitz-BICs (…XXX) auch <BIC8>.json; nur in Großbuchstaben (Platz).
+    -> Anzahl der BICs."""
+    ordner = api / "bic"
+    for bic, treffer in nach_bic.items():
+        treffer.sort(key=lambda t: (t["status"] != "aktiv", t["land"], t["bankleitzahl"]))
+        inhalt = {"bic": bic, "anzahl": len(treffer), "treffer": treffer}
+        namen = [bic] + ([bic[:8]] if bic.endswith("XXX") else [])
+        for name in namen:
+            json_schreiben(ordner / f"{name}.json", inhalt, kompakt=True)
+    return len(nach_bic)
+
+
+def bics_sammeln(nach_bic: dict[str, list[dict]], eintraege: dict[str, dict]) -> None:
+    """BIC, weitere BICs und BICs der Filialen jedes Eintrags dem BIC-Verzeichnis zuordnen.
+
+    Die Liste der Filialen wird nicht mitgegeben (sie steht unter /<land>/<bankleitzahl>.json); bei einem Treffer
+    über eine Filiale steht diese unter „filiale“."""
+    for e in eintraege.values():
+        ohne_filialen = {k: v for k, v in e.items() if k != "filialen"}
+        gesehen = set()
+        quellen = [(e.get("bic"), "bic", None)] + [(b, "weitere_bics", None) for b in e.get("weitere_bics") or []] + \
+                  [(f.get("bic"), "filiale", f) for f in e.get("filialen") or [] if isinstance(f, dict)]
+        for bic, wo, filiale in quellen:
+            b = _bic11(bic)
+            if b and b not in gesehen:
+                gesehen.add(b)
+                treffer = {"gefunden_in": wo, **ohne_filialen}
+                if filiale is not None:
+                    treffer["filiale"] = filiale
+                nach_bic.setdefault(b, []).append(treffer)
+
+
 def main() -> int:
     if len(sys.argv) != 2:
         print(__doc__, file=sys.stderr)
@@ -76,7 +117,7 @@ def main() -> int:
         shutil.copytree(kern.BASIS / "changes", ziel / "changes")
 
     api = ziel / "api" / VERSION
-    uebersicht, web_laender = {}, {}
+    uebersicht, web_laender, nach_bic = {}, {}, {}
     for code, land in kern.laender_module().items():
         if not (kern.daten_ordner(land) / "bankleitzahlen.csv").exists():
             print(f"[{code}] noch keine Daten – übersprungen")
@@ -84,6 +125,7 @@ def main() -> int:
         eintraege = kern.api_eintraege(land)
         meta = kern.meta_lesen(land)
         api_schreiben(api, land, eintraege)
+        bics_sammeln(nach_bic, eintraege)
         cc = code.lower()
         idx = ziel / "changes" / cc / "index.json"
         if not idx.exists():
@@ -115,11 +157,14 @@ def main() -> int:
             shutil.copy2(kern.daten_ordner(land) / "bankleitzahlen.csv", ziel / alt)
         print(f"[{code}] API: {len(eintraege)} Bankleitzahlen ({aktiv} aktiv)")
 
+    n_bic = bic_api_schreiben(api, nach_bic)
+    print(f"[BIC] API: {n_bic} BICs")
     json_schreiben(api / "index.json", {
         "version": VERSION,
         "erzeugt_am": dt.datetime.now(ZoneInfo("Europe/Vienna")).date().isoformat(),
         "laender": uebersicht,
         "aufruf": f"/api/{VERSION}/{{land}}/{{bankleitzahl}}.json",
+        "aufruf_bic": f"/api/{VERSION}/bic/{{bic}}.json",
     })
     json_schreiben(ziel / "laender.json", web_laender)
     json_schreiben(ziel / "build.json", {"geprueft": dt.datetime.now(ZoneInfo("Europe/Vienna")).date().isoformat()})

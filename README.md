@@ -309,6 +309,30 @@ if (res.ok) {
 }
 ```
 
+**Abfrage über den BIC:** Übergeben wird nur der **BIC**, mit 8 oder 11 Zeichen und in Großbuchstaben. Zurück kommen alle
+Einträge mit diesem BIC aus allen Ländern, denn ein BIC kann zu mehreren Bankleitzahlen gehören (z. B. eine Bank mit
+vielen Filialcodes in Ungarn). Gefunden wird der BIC eines Eintrags, ein weiterer BIC (`weitere_bics`) oder der BIC
+einer Filiale (Deutschland); `gefunden_in` sagt, welcher. Aktive Einträge stehen zuerst. Die Liste der Filialen
+fehlt hier; bei einem Treffer über eine Filiale steht diese unter `filiale`. Ein 8-stelliger BIC findet den Hauptsitz
+(`…XXX`), nicht die Filial-BICs. Unbekannte BICs liefern 404.
+
+```
+https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/bic/{bic}.json
+```
+
+Beispiel: [`/api/v1/bic/GIBAATWW.json`](https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/bic/GIBAATWW.json)
+
+```json
+{
+  "bic": "GIBAATWWXXX",
+  "anzahl": 1,
+  "treffer": [
+    { "gefunden_in": "bic", "land": "AT", "bankleitzahl": "20111", "bic": "GIBAATWWXXX",
+      "name": "Erste Bank der oesterreichischen Sparkassen AG", "status": "aktiv", "…": "…" }
+  ]
+}
+```
+
 ---
 
 ## Für Entwickler
