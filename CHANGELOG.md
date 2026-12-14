@@ -10,7 +10,7 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Neu
 
-- API: Abfrage über den BIC (`/api/v1/bic/{bic}.json`), liefert alle Einträge mit diesem BIC aus allen Ländern
+- API: Abfrage über den BIC (`/api/v1/bic/{bic}.json`), liefert alle Einträge mit diesem BIC aus allen Ländern (#40)
 
 ## 2026-12-11
 

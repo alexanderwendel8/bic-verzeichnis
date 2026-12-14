@@ -10,7 +10,7 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Added
 
-- API: lookup by BIC (`/api/v1/bic/{bic}.json`), returns all entries with this BIC from all countries
+- API: lookup by BIC (`/api/v1/bic/{bic}.json`), returns all entries with this BIC from all countries (#40)
 
 ## 2026-12-11
 
