@@ -14,7 +14,7 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Changed
 
-- Website, API and README: addresses switched to the own domain `https://bic-verzeichnis.wendel.co.at` (the old github.io address redirects); IBAN check menu loaded from `https://iban-pruefung.wendel.co.at`
+- Website, API and README: addresses switched to the own domain `https://bic-verzeichnis.wendel.co.at` (the old github.io address redirects); IBAN check menu loaded from `https://iban-pruefung.wendel.co.at` (#41)
 
 ## 2026-12-11
 

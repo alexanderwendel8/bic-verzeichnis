@@ -14,7 +14,7 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Geändert
 
-- Website, API und README: Adressen auf die eigene Domain `https://bic-verzeichnis.wendel.co.at` umgestellt (die alte Adresse unter github.io leitet weiter); Menü der IBAN-Prüfung von `https://iban-pruefung.wendel.co.at` geladen
+- Website, API und README: Adressen auf die eigene Domain `https://bic-verzeichnis.wendel.co.at` umgestellt (die alte Adresse unter github.io leitet weiter); Menü der IBAN-Prüfung von `https://iban-pruefung.wendel.co.at` geladen (#41)
 
 ## 2026-12-11
 
