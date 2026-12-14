@@ -311,6 +311,30 @@ if (res.ok) {
 }
 ```
 
+**Lookup by BIC:** only the **BIC** is passed, with 8 or 11 characters and in upper case. The response contains all
+entries with this BIC from all countries, because a BIC can belong to several bank codes (e.g. a bank with many
+branch codes in Hungary). Matches are the BIC of an entry, a further BIC (`weitere_bics`) or the BIC of a branch
+(Germany); `gefunden_in` says which. Active entries come first. The list of branches is left out here; for a match
+via a branch, that branch is given under `filiale`. An 8-character BIC finds the head office (`…XXX`), not the branch
+BICs. Unknown BICs return 404.
+
+```
+https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/bic/{bic}.json
+```
+
+Example: [`/api/v1/bic/GIBAATWW.json`](https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/bic/GIBAATWW.json)
+
+```json
+{
+  "bic": "GIBAATWWXXX",
+  "anzahl": 1,
+  "treffer": [
+    { "gefunden_in": "bic", "land": "AT", "bankleitzahl": "20111", "bic": "GIBAATWWXXX",
+      "name": "Erste Bank der oesterreichischen Sparkassen AG", "status": "aktiv", "…": "…" }
+  ]
+}
+```
+
 ---
 
 ## For developers

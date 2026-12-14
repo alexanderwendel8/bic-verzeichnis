@@ -6,6 +6,12 @@ Neue Länder, Quellen, Website und API, nach Datum (jüngste zuerst), mit Verwei
 den **Daten** (neue, geänderte, entfernte Bankleitzahlen) stehen nicht hier, sondern je Land unter `changes/<land>/`
 und auf der Website im Reiter „Änderungen“.
 
+## 2026-12-14
+
+### Neu
+
+- API: Abfrage über den BIC (`/api/v1/bic/{bic}.json`), liefert alle Einträge mit diesem BIC aus allen Ländern (#40)
+
 ## 2026-12-11
 
 ### Geändert

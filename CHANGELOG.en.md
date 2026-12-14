@@ -6,6 +6,12 @@ New countries, sources, website and API, by date (most recent first), with a ref
 to the **data** (new, changed, removed bank codes) are not listed here; they are in `changes/<land>/` per country
 and on the website in the „Änderungen“ (changes) tab.
 
+## 2026-12-14
+
+### Added
+
+- API: lookup by BIC (`/api/v1/bic/{bic}.json`), returns all entries with this BIC from all countries (#40)
+
 ## 2026-12-11
 
 ### Changed
