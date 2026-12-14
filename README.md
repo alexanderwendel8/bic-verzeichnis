@@ -118,7 +118,7 @@ Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und S
 
 ## So nutzt du es
 
-👉 **[alexanderwendel8.github.io/bic-verzeichnis](https://alexanderwendel8.github.io/bic-verzeichnis/)**
+👉 **[bic-verzeichnis.wendel.co.at](https://bic-verzeichnis.wendel.co.at/)**
 
 - **Land wählen:** oben im Aufklappmenü neben der Überschrift (Flagge, Kürzel und Name; Österreich zuerst, die übrigen Länder alphabetisch; auch mit der Tastatur bedienbar, ein Buchstabe springt zum Land).
 - **Suchen:** Bankleitzahl, BIC, Banknamen oder Ort eintippen, die Treffer erscheinen sofort.
@@ -140,10 +140,10 @@ Banka Slovenije, NBB, Banco de España (BICs: GLEIF), ACPR (BICs: GLEIF), NBP, L
 Die Daten jeder Bank lassen sich als JSON abrufen. Übergeben werden **Land** und **Bankleitzahl**:
 
 ```
-https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/{land}/{bankleitzahl}.json
+https://bic-verzeichnis.wendel.co.at/api/v1/{land}/{bankleitzahl}.json
 ```
 
-Beispiel: [`/api/v1/AT/20111.json`](https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/AT/20111.json)
+Beispiel: [`/api/v1/AT/20111.json`](https://bic-verzeichnis.wendel.co.at/api/v1/AT/20111.json)
 
 ```json
 {
@@ -166,7 +166,7 @@ Beispiel: [`/api/v1/AT/20111.json`](https://alexanderwendel8.github.io/bic-verze
 }
 ```
 
-Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/DE/12070000.json)
+Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://bic-verzeichnis.wendel.co.at/api/v1/DE/12070000.json)
 (gekürzt – die Deutsche Bank hat unter dieser Bankleitzahl 37 weitere Orte)
 
 ```json
@@ -296,13 +296,13 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://alexanderwendel8.gith
 Beispiel mit der Kommandozeile:
 
 ```sh
-curl https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/AT/20111.json
+curl https://bic-verzeichnis.wendel.co.at/api/v1/AT/20111.json
 ```
 
 Beispiel in JavaScript:
 
 ```js
-const res = await fetch("https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/AT/20111.json");
+const res = await fetch("https://bic-verzeichnis.wendel.co.at/api/v1/AT/20111.json");
 if (res.ok) {
   const bank = await res.json();
   console.log(bank.bic); // GIBAATWWXXX
@@ -317,10 +317,10 @@ fehlt hier; bei einem Treffer über eine Filiale steht diese unter `filiale`. Ei
 (`…XXX`), nicht die Filial-BICs. Unbekannte BICs liefern 404.
 
 ```
-https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/bic/{bic}.json
+https://bic-verzeichnis.wendel.co.at/api/v1/bic/{bic}.json
 ```
 
-Beispiel: [`/api/v1/bic/GIBAATWW.json`](https://alexanderwendel8.github.io/bic-verzeichnis/api/v1/bic/GIBAATWW.json)
+Beispiel: [`/api/v1/bic/GIBAATWW.json`](https://bic-verzeichnis.wendel.co.at/api/v1/bic/GIBAATWW.json)
 
 ```json
 {
