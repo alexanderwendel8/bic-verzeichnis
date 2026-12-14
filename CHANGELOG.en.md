@@ -12,6 +12,10 @@ and on the website in the „Änderungen“ (changes) tab.
 
 - API: lookup by BIC (`/api/v1/bic/{bic}.json`), returns all entries with this BIC from all countries (#40)
 
+### Changed
+
+- Website, API and README: addresses switched to the own domain `https://bic-verzeichnis.wendel.co.at` (the old github.io address redirects); IBAN check menu loaded from `https://iban-pruefung.wendel.co.at`
+
 ## 2026-12-11
 
 ### Changed
