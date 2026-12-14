@@ -1578,6 +1578,13 @@
    "Name": "BANCA SVILUPPO ECONOMICO S.P.A. IN FORMA ABBREVIATA BASE S.P.A. IN LIQUIDAZIONE COATTA AMMINISTRATIVA"
   },
   {
+   "Bankleitzahl": "3395",
+   "Nachfolge-Bankleitzahl": "3205",
+   "Datum": "2026-12-07",
+   "Art": "Incorporazione",
+   "Name": "ILLIMITY BANK S.P.A."
+  },
+  {
    "Bankleitzahl": "3396",
    "Nachfolge-Bankleitzahl": "3573",
    "Datum": "1967-09-13",
@@ -11558,6 +11565,13 @@
    "Datum": "2021-11-11",
    "Art": "Incorporazione",
    "Name": "CONFAPIFIDI - SOCIETA' COOPERATIVA DI GARANZIA COLLETTIVA DEI FIDI"
+  },
+  {
+   "Bankleitzahl": "19527",
+   "Nachfolge-Bankleitzahl": "8362",
+   "Datum": "2026-11-23",
+   "Art": "Incorporazione",
+   "Name": "CONFIDI SARDEGNA SOCIETÀ CONSORZIO GARANZIA COLLETTIVA FIDI FRA LE PICCOLE E MEDIE INDUSTRIE DELLA SARDEGNA SOC. COOP.VA"
   },
   {
    "Bankleitzahl": "19532",
