@@ -11,7 +11,7 @@ und auf der Website im Reiter „Änderungen“.
 ### Neu
 
 - Österreich: weitere BICs der Banken aus der BIC/LEI-Zuordnung von GLEIF, verknüpft über den LEI (z. B. Filial-BICs und BICs übernommener Banken wie `RLNWATWWASC`), in `data/at/weitere-bics.csv`, im API-Feld `weitere_bics`, in der Suche und in der Abfrage über den BIC; SWIFT-Hinweis auf der Website und in `data/at/HINWEIS-BIC.txt` (#42)
-- Österreich: frühere BICs mit Nachfolger, Ereignis, Datum und Beleg (von Hand gepflegte Liste `laender/at_fruehere_bics.csv`, Startbestand 20 BICs, z. B. `KRECAT2G` → Steiermärkische Sparkasse); im API-Feld `fruehere_bics`, in der Suche (auch nach früheren Banknamen), in der Detailansicht und in der Abfrage über den BIC (`gefunden_in: "fruehere_bics"`, Angaben unter `frueherer_bic`)
+- Österreich: frühere BICs mit Nachfolger, Ereignis, Datum und Beleg (von Hand gepflegte Liste `laender/at_fruehere_bics.csv`, Startbestand 20 BICs, z. B. `KRECAT2G` → Steiermärkische Sparkasse); im API-Feld `fruehere_bics`, in der Suche (auch nach früheren Banknamen), in der Detailansicht und in der Abfrage über den BIC (`gefunden_in: "fruehere_bics"`, Angaben unter `frueherer_bic`) (#44)
 
 ### Behoben
 
