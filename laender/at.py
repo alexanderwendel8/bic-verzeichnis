@@ -12,6 +12,10 @@ und hängen an der Hauptanstalt (bei Zweigniederlassungen ausländischer Banken 
 Frühere BICs, die es nicht mehr gibt (Fusion, Umbenennung, aufgegebene Filial-BICs), stehen mit Nachfolger,
 Ereignis und Beleg in der von Hand gepflegten Liste laender/at_fruehere_bics.csv. Sie hängen am Eintrag des
 Nachfolgers (fruehere_bics) und werden bei jedem Lauf gegen das OeNB-Verzeichnis geprüft.
+
+Damit neue Fälle auffallen, speichert jeder Lauf alle österreichischen BICs der Zuordnung (data/at/gleif-bics.csv).
+Verschwindet einer, der nicht schon als früherer BIC erfasst ist, landet er als Kandidat in
+data/at/bic-kandidaten.csv und als Warnung im Protokoll; Nachfolger und Beleg trägt man von Hand nach.
 """
 
 from __future__ import annotations
@@ -19,6 +23,7 @@ from __future__ import annotations
 import csv
 import datetime as dt
 import io
+import json
 import re
 from pathlib import Path
 
@@ -75,8 +80,12 @@ def laden(args, alte_meta: dict) -> Stand:
     try:
         zeilen_gleif, tabelle, datei = weitere_bics_ermitteln(banken)
         meta = {"GLEIF-Tabelle": tabelle, "GLEIF-Datei": datei}
-        dateien = {WEITERE_BICS: weitere_bics_csv(zeilen_gleif), "HINWEIS-BIC.txt": _hinweis_datei(tabelle)}
-        print(f"[{CODE}] GLEIF {tabelle}: {len(zeilen_gleif)} weitere BICs")
+        alle = alle_bics(_gleif.zuordnung()[0])
+        kandidaten = kandidaten_ermitteln(alle, banken, tabelle)
+        dateien = {WEITERE_BICS: weitere_bics_csv(zeilen_gleif), GLEIF_BICS: _csv_bytes(GLEIF_SPALTEN, alle),
+                   KANDIDATEN: _csv_bytes(KANDIDATEN_SPALTEN, kandidaten), "HINWEIS-BIC.txt": _hinweis_datei(tabelle)}
+        print(f"[{CODE}] GLEIF {tabelle}: {len(zeilen_gleif)} weitere BICs, {len(alle)} österreichische BICs, "
+              f"{len(kandidaten)} Kandidaten für frühere BICs")
     except Exception as e:  # GLEIF ist Zusatz: bei Fehlern bleibt der letzte Stand der weiteren BICs erhalten
         print(f"[{CODE}] Weitere BICs von GLEIF nicht geladen ({e}) – letzter Stand bleibt.")
     return Stand(spalten=spalten, banken=banken, datum=datum, meta=meta, dateien=dateien)
@@ -122,18 +131,71 @@ def weitere_bics_ermitteln(banken: list[dict]) -> tuple[list[dict], str, str]:
     return zeilen, tabelle, datei
 
 
-def weitere_bics_csv(zeilen: list[dict]) -> bytes:
+def _csv_bytes(spalten: list[str], zeilen: list[dict]) -> bytes:
     puffer = io.StringIO()
-    w = csv.DictWriter(puffer, fieldnames=WEITERE_SPALTEN, delimiter=";", lineterminator="\n")
+    w = csv.DictWriter(puffer, fieldnames=spalten, delimiter=";", lineterminator="\n")
     w.writeheader()
     w.writerows(zeilen)
     return puffer.getvalue().encode(KODIERUNG)
 
 
+def weitere_bics_csv(zeilen: list[dict]) -> bytes:
+    return _csv_bytes(WEITERE_SPALTEN, zeilen)
+
+
+# ---------------------------------------------------------------- verschwundene BICs erkennen
+
+GLEIF_BICS = "gleif-bics.csv"
+GLEIF_SPALTEN = ["BIC", "LEI"]
+KANDIDATEN = "bic-kandidaten.csv"
+KANDIDATEN_SPALTEN = ["BIC", "LEI", "Institut laut OeNB", "Bankleitzahl", "Zuletzt in Zuordnung", "Fehlt seit"]
+
+
+def alle_bics(paare: list[tuple[str, str]]) -> list[dict]:
+    """Alle österreichischen BICs der Zuordnung (ohne Test-BICs), sortiert."""
+    alle = {}
+    for bic, lei in paare:
+        b = _bic11(bic)
+        if len(b) == 11 and b[4:6] == CODE and _gleif.ort_rang(b) > 0:
+            alle.setdefault(b, lei)
+    return [{"BIC": b, "LEI": alle[b]} for b in sorted(alle)]
+
+
+def kandidaten_ermitteln(alle: list[dict], banken: list[dict], tabelle: str) -> list[dict]:
+    """Bisherige Kandidaten plus BICs, die seit dem letzten Lauf aus der Zuordnung verschwunden sind.
+
+    Ausgenommen sind BICs, die schon als frühere BICs erfasst sind oder (wieder) in der Zuordnung bzw. im
+    OeNB-Verzeichnis stehen. Neue Kandidaten erscheinen als Warnung (in GitHub Actions als Hinweis)."""
+    ordner = BASIS / "data" / CODE.lower()
+    vorher = {r["BIC"]: r for r in csv_lesen(ordner / GLEIF_BICS)[1]}
+    alt_stand = json.loads((ordner / "meta.json").read_text(encoding="utf-8")).get("GLEIF-Tabelle", "") \
+        if (ordner / "meta.json").exists() else ""
+    jetzt = {r["BIC"] for r in alle}
+    erfasst = {_bic11(k["BIC"]) for k in fruehere_bics_lesen()}
+    oenb = {_bic11(z.get("SWIFT-Code", "")) for z in banken}
+    nach_lei = {}
+    for z in banken:
+        if z.get("LEI") and (z.get("Kennzeichen") == "Hauptanstalt" or z.get("LEI") not in nach_lei):
+            nach_lei[z["LEI"]] = z
+    kandidaten = {r["BIC"]: r for r in csv_lesen(ordner / KANDIDATEN)[1]}
+    for bic, r in vorher.items():
+        if bic not in jetzt and bic not in kandidaten:
+            z = nach_lei.get(r["LEI"], {})
+            kandidaten[bic] = {"BIC": bic, "LEI": r["LEI"], "Institut laut OeNB": z.get("Bankenname", ""),
+                               "Bankleitzahl": z.get(SCHLUESSEL, ""), "Zuletzt in Zuordnung": alt_stand,
+                               "Fehlt seit": tabelle}
+            if bic not in erfasst and bic not in oenb:
+                print(f"::warning::[{CODE}] BIC {bic} fehlt in der BIC/LEI-Zuordnung {tabelle} "
+                      f"(LEI {r['LEI']}{', ' + z['Bankenname'] if z else ''}) – Kandidat für "
+                      f"laender/at_fruehere_bics.csv")
+    return sorted((k for b, k in kandidaten.items() if b not in jetzt and b not in erfasst and b not in oenb),
+                  key=lambda k: k["BIC"])
+
+
 def _hinweis_datei(tabelle: str) -> bytes:
     """Inhalt von data/at/HINWEIS-BIC.txt."""
-    return (f"Die BICs in {WEITERE_BICS} stammen aus der BIC/LEI-Zuordnung von SWIFT und GLEIF,\n"
-            "verknüpft über den LEI im OeNB-Verzeichnis. Für sie gilt:\n\n" + _gleif.swift_hinweis(tabelle) +
+    return (f"Die BICs in {WEITERE_BICS}, {GLEIF_BICS} und {KANDIDATEN} stammen aus der BIC/LEI-Zuordnung\n"
+            f"von SWIFT und GLEIF ({WEITERE_BICS}: verknüpft über den LEI im OeNB-Verzeichnis). Für sie gilt:\n\n" + _gleif.swift_hinweis(tabelle) +
             "\n\nLizenz: " + _gleif.LIZENZ + "\n\nbankleitzahlen.csv (einschließlich Spalte SWIFT-Code): "
             + QUELLE["hinweis"] + "\n").encode("utf-8")
 

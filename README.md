@@ -235,7 +235,9 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://bic-verzeichnis.wende
 - **Österreich – frühere BICs:** `fruehere_bics` nennt BICs, die nach einer Fusion, Umbenennung oder Aufgabe einer
   Filiale nicht mehr gelten oder von SWIFT nur noch für den Nachfolger geführt werden, jeweils mit `bic`, `institut`,
   `ereignis`, `datum` (`JJJJ`, `JJJJ-MM` oder `JJJJ-MM-TT`) und `beleg`. Sie stehen beim Nachfolger und stammen aus
-  einer von Hand gepflegten, belegten Liste (`laender/at_fruehere_bics.csv`), nicht aus der OeNB-Datei.
+  einer von Hand gepflegten, belegten Liste (`laender/at_fruehere_bics.csv`), nicht aus der OeNB-Datei. Neue Fälle
+  fallen von selbst auf: Verschwindet ein österreichischer BIC aus der BIC/LEI-Zuordnung von GLEIF und ist er noch
+  nicht erfasst, steht er in `data/at/bic-kandidaten.csv` und als Warnung im Protokoll des Laufs.
 - **Schweiz/Liechtenstein:** `art` (Hauptsitz, Filiale, QR-IID), `hauptsitz_bankleitzahl`, `qr_iid_gehoert_zu`,
   `sic_iid`, `teilnahme` (z. B. SIC, euroSIC, Instant Payments CHF) und bei überführten IIDs `nachfolge_bankleitzahl`.
   Die Schweiz enthält auch ausländische Teilnehmer am Schweizer Zahlungsverkehr; ihr Sitzland steht in `adresse.land`.
@@ -375,6 +377,8 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 | `web/flaggen/` | Flaggen der Länderauswahl als SVG aus [flag-icons](https://github.com/lipis/flag-icons) (MIT); neues Land: Datei `<land>.svg` ergänzen |
 | `data/<land>/bankleitzahlen.csv` | aktueller Stand, eine Zeile je Bankleitzahl |
 | `data/<land>/filialen.csv` | weitere Orte je Bankleitzahl (Deutschland: Zusatzeinträge, Italien: Filialen mit CAB) |
+| `data/at/gleif-bics.csv` | alle österreichischen BICs der BIC/LEI-Zuordnung (BIC, LEI), Vergleichsstand für verschwundene BICs |
+| `data/at/bic-kandidaten.csv` | aus der Zuordnung verschwundene BICs, die noch nicht in `laender/at_fruehere_bics.csv` stehen (Nachfolger und Beleg von Hand nachtragen) |
 | `data/at/weitere-bics.csv` | weitere BICs österreichischer Banken aus GLEIF (Bankleitzahl, BIC, LEI); getrennt von der unveränderten OeNB-Datei |
 | `data/<land>/meta.json` | Angaben zur verwendeten Quelldatei (z. B. Gültigkeit in DE, CZ und HU, Version in BE, frühere Codes in ES, Stand in FR, Veröffentlichung in PL, verwendete Datei in LT und LV, Stand der Listen in EE, PSRI-Liste in NL, Überführungen in CH/LI, Fusionen in IT, Stand der GLEIF-Zuordnung in AT) |
 | `changes/<land>/JJJJ-MM-TT.csv` | Änderungen eines Tages (nur an Tagen mit Änderungen) |
@@ -597,7 +601,10 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
 - **Montenegro:** Die Centralna banka Crne Gore veröffentlicht auf ihrer Seite zum RTGS-System die Tabelle „Pregled
   bankarskih kodova za identifikaciju banaka u RTGS sistemu“ (Bank, BIC, fiksni broj) als HTML, ohne Datum. Die
   Website nennt keine Lizenz; der Zakon o slobodnom pristupu informacijama (2025) gibt jedem ein Recht auf
-  Weiterverwendung, auch kommerziell (Bedingungen: Inhalt unverändert, Quelle und Stand angeben).
+  Weiterverwendung, auch kommerziell (Bedingungen: Inhalt unverändert, Quelle und Stand angeben). Seit dem 16.12.2026
+  sperrt eine Web-Firewall der CBCG zeitweise automatische Abrufe („Request Rejected“). Dann bleibt der letzte Stand,
+  der Beginn der Sperre steht in `data/me/meta.json` („Sperre seit“) und auf der Webseite, und der Lauf meldet nur eine
+  Warnung; dauert die Sperre länger als 14 Tage, gilt Montenegro als fehlgeschlagen.
 - **Moldau:** Die Kennung ist zweistellig und nicht immer der Anfang des BIC (Moldindconbank: `ML`, `MOLDMD2X`). Die
   Banca Națională a Moldovei veröffentlicht die Kennungen als PDF (Dateiname wechselt je Fassung), die BICs auf der
   Seite der lizenzierten Banken. Übernommen werden nur die 11 Teilnehmer mit BIC (Banken und BNM), nicht Staatskasse,
@@ -676,7 +683,8 @@ python3 update.py DE --input a.xml b.xml --today 2026-12-07   # Deutschland: lok
 Liefert eine Quelle deutlich weniger Einträge als bisher (unter 80 %), wird dieses Land nicht übernommen, statt
 massenhaft Banken als „entfernt“ zu melden. Mit `--force` wird der Stand trotzdem übernommen.
 Die Länder laufen unabhängig voneinander: Fällt eine Quelle aus, werden die anderen trotzdem übernommen und
-veröffentlicht, der Workflow wird aber als fehlgeschlagen markiert.
+veröffentlicht, der Workflow wird aber als fehlgeschlagen markiert. Ausnahme ist eine kurze Sperre durch die Quelle
+(Montenegro, siehe oben): Sie erscheint nur als Warnung.
 
 ---
 
