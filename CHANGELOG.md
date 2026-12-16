@@ -14,7 +14,7 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Behoben
 
-- Montenegro: Die Web-Firewall der CBCG lehnt seit dem 16.12.2026 nachmittags automatische Abrufe ab (Sperrseite „Request Rejected“ statt der RTGS-Seite). Die Sperre wird jetzt erkannt und klar gemeldet, statt eine geänderte Seite zu vermuten; drei Versuche mit Pause, der letzte Stand bleibt erhalten
+- Montenegro: Die Web-Firewall der CBCG lehnt seit dem 16.12.2026 nachmittags automatische Abrufe ab (Sperrseite „Request Rejected“ statt der RTGS-Seite). Die Sperre wird jetzt erkannt und klar gemeldet, statt eine geänderte Seite zu vermuten; drei Versuche mit Pause, der letzte Stand bleibt erhalten (#43)
 
 ## 2026-12-14
 

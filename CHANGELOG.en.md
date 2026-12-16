@@ -14,7 +14,7 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Fixed
 
-- Montenegro: since the afternoon of 2026-12-16 the CBCG web firewall rejects automated requests (block page “Request Rejected” instead of the RTGS page). The block is now detected and reported clearly instead of assuming a changed page; three attempts with a pause, the last state is kept
+- Montenegro: since the afternoon of 2026-12-16 the CBCG web firewall rejects automated requests (block page “Request Rejected” instead of the RTGS page). The block is now detected and reported clearly instead of assuming a changed page; three attempts with a pause, the last state is kept (#43)
 
 ## 2026-12-14
 
