@@ -11,6 +11,7 @@ and on the website in the „Änderungen“ (changes) tab.
 ### Added
 
 - Austria: further BICs of the banks from the GLEIF BIC/LEI mapping, linked via the LEI (e.g. branch BICs and BICs of banks taken over such as `RLNWATWWASC`), in `data/at/weitere-bics.csv`, in the API field `weitere_bics`, in the search and in the lookup by BIC; SWIFT notice on the website and in `data/at/HINWEIS-BIC.txt` (#42)
+- Austria: former BICs with successor, event, date and source (hand-maintained list `laender/at_fruehere_bics.csv`, initially 20 BICs, e.g. `KRECAT2G` → Steiermärkische Sparkasse); in the API field `fruehere_bics`, in the search (also by former bank names), in the detail view and in the lookup by BIC (`gefunden_in: "fruehere_bics"`, details under `frueherer_bic`)
 
 ### Fixed
 

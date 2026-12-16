@@ -78,22 +78,26 @@ def bic_api_schreiben(api: Path, nach_bic: dict[str, list[dict]]) -> int:
 
 
 def bics_sammeln(nach_bic: dict[str, list[dict]], eintraege: dict[str, dict]) -> None:
-    """BIC, weitere BICs und BICs der Filialen jedes Eintrags dem BIC-Verzeichnis zuordnen.
+    """BIC, weitere BICs, frühere BICs und BICs der Filialen jedes Eintrags dem BIC-Verzeichnis zuordnen.
 
     Die Liste der Filialen wird nicht mitgegeben (sie steht unter /<land>/<bankleitzahl>.json); bei einem Treffer
-    über eine Filiale steht diese unter „filiale“."""
+    über eine Filiale steht diese unter „filiale“, bei einem früheren BIC dessen Angaben unter „frueherer_bic“."""
     for e in eintraege.values():
         ohne_filialen = {k: v for k, v in e.items() if k != "filialen"}
-        gesehen = set()
+        gesehen: dict[str, dict] = {}
         quellen = [(e.get("bic"), "bic", None)] + [(b, "weitere_bics", None) for b in e.get("weitere_bics") or []] + \
-                  [(f.get("bic"), "filiale", f) for f in e.get("filialen") or [] if isinstance(f, dict)]
+                  [(f.get("bic"), "filiale", f) for f in e.get("filialen") or [] if isinstance(f, dict)] + \
+                  [(f.get("bic"), "fruehere_bics", f) for f in e.get("fruehere_bics") or [] if isinstance(f, dict)]
         for bic, wo, filiale in quellen:
             b = _bic11(bic)
-            if b and b not in gesehen:
-                gesehen.add(b)
-                treffer = {"gefunden_in": wo, **ohne_filialen}
-                if filiale is not None:
+            if b and b in gesehen and wo == "fruehere_bics":  # z. B. weitergeführter BIC einer übernommenen Bank
+                gesehen[b]["frueherer_bic"] = filiale
+            elif b and b not in gesehen:
+                treffer = gesehen[b] = {"gefunden_in": wo, **ohne_filialen}
+                if wo == "filiale":
                     treffer["filiale"] = filiale
+                elif wo == "fruehere_bics":
+                    treffer["frueherer_bic"] = filiale
                 nach_bic.setdefault(b, []).append(treffer)
 
 

@@ -125,7 +125,8 @@ Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und S
   Ein Klick auf eine Bank zeigt alle Details, BLZ und BIC lassen sich mit einem Klick kopieren.
   In Deutschland findet die Suche auch Filial-BICs und frühere Banknamen und zeigt, zu welcher
   Bankleitzahl sie gehören. In Österreich findet sie auch weitere BICs aus GLEIF, etwa Filial-BICs
-  oder BICs übernommener Banken (z. B. `RLNWATWWASC` → Raiffeisenbank Region Amstetten). Bankleitzahlen lassen sich auch so eingeben, wie sie in der IBAN stehen
+  oder BICs übernommener Banken (z. B. `RLNWATWWASC` → Raiffeisenbank Region Amstetten), und frühere BICs und
+  Banknamen nach Fusionen (z. B. `KRECAT2G` oder „Krentschker“ → Steiermärkische Sparkasse). Bankleitzahlen lassen sich auch so eingeben, wie sie in der IBAN stehen
   (z. B. `0200` in der Slowakei). Entfernte oder überführte Bankleitzahlen erscheinen, wenn man sie
   genau eingibt, mit Hinweis auf den Nachfolger.
 - **Änderungen ansehen:** Der Reiter „Änderungen“ zeigt Tag für Tag, was sich getan hat.
@@ -152,6 +153,7 @@ Beispiel: [`/api/v1/AT/20111.json`](https://bic-verzeichnis.wendel.co.at/api/v1/
   "bankleitzahl": "20111",
   "bic": "GIBAATWWXXX",
   "weitere_bics": [],
+  "fruehere_bics": [],
   "name": "Erste Bank der oesterreichischen Sparkassen AG",
   "status": "aktiv",
   "entfernt_am": null,
@@ -230,6 +232,10 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://bic-verzeichnis.wende
   Bank aus der BIC/LEI-Zuordnung von GLEIF, verknüpft über den LEI (z. B. Filial-BICs und BICs übernommener Banken, die
   SWIFT nach einer Fusion weiterführt). Sie stehen nur bei der Hauptanstalt (bei Zweigniederlassungen ausländischer
   Banken bei der Filiale), Test-BICs fehlen. Für Zahlungen gilt `bic`. Die Abfrage über den BIC findet auch diese BICs.
+- **Österreich – frühere BICs:** `fruehere_bics` nennt BICs, die nach einer Fusion, Umbenennung oder Aufgabe einer
+  Filiale nicht mehr gelten oder von SWIFT nur noch für den Nachfolger geführt werden, jeweils mit `bic`, `institut`,
+  `ereignis`, `datum` (`JJJJ`, `JJJJ-MM` oder `JJJJ-MM-TT`) und `beleg`. Sie stehen beim Nachfolger und stammen aus
+  einer von Hand gepflegten, belegten Liste (`laender/at_fruehere_bics.csv`), nicht aus der OeNB-Datei.
 - **Schweiz/Liechtenstein:** `art` (Hauptsitz, Filiale, QR-IID), `hauptsitz_bankleitzahl`, `qr_iid_gehoert_zu`,
   `sic_iid`, `teilnahme` (z. B. SIC, euroSIC, Instant Payments CHF) und bei überführten IIDs `nachfolge_bankleitzahl`.
   Die Schweiz enthält auch ausländische Teilnehmer am Schweizer Zahlungsverkehr; ihr Sitzland steht in `adresse.land`.
@@ -317,8 +323,8 @@ if (res.ok) {
 
 **Abfrage über den BIC:** Übergeben wird nur der **BIC**, mit 8 oder 11 Zeichen und in Großbuchstaben. Zurück kommen alle
 Einträge mit diesem BIC aus allen Ländern, denn ein BIC kann zu mehreren Bankleitzahlen gehören (z. B. eine Bank mit
-vielen Filialcodes in Ungarn). Gefunden wird der BIC eines Eintrags, ein weiterer BIC (`weitere_bics`) oder der BIC
-einer Filiale (Deutschland); `gefunden_in` sagt, welcher. Aktive Einträge stehen zuerst. Die Liste der Filialen
+vielen Filialcodes in Ungarn). Gefunden wird der BIC eines Eintrags, ein weiterer BIC (`weitere_bics`), ein früherer BIC
+(`fruehere_bics`, Österreich; Angaben unter `frueherer_bic`) oder der BIC einer Filiale (Deutschland); `gefunden_in` sagt, welcher. Aktive Einträge stehen zuerst. Die Liste der Filialen
 fehlt hier; bei einem Treffer über eine Filiale steht diese unter `filiale`. Ein 8-stelliger BIC findet den Hauptsitz
 (`…XXX`), nicht die Filial-BICs. Unbekannte BICs liefern 404.
 
@@ -352,6 +358,7 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 |---|---|
 | `laender/__init__.py` | Liste der Länder und Beschreibung, was ein Land-Modul bereitstellen muss |
 | `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py`, `no.py`, `lu.py`, `me.py`, `md.py`, `ua.py` | je Land: Download, Umwandlung, API-Felder, Einstellungen der Webseite |
+| `laender/at_fruehere_bics.csv` | frühere österreichische BICs mit Nachfolger, Ereignis, Datum und Beleg (von Hand gepflegt, bei jedem Lauf gegen das OeNB-Verzeichnis geprüft) |
 | `laender/_handliste.py` | gemeinsame Hilfen für von Hand gepflegte Listen (Andorra, Vatikanstadt): Prüfung der Zeilen, Abgleich der BICs mit GLEIF |
 | `laender/_six.py` | gemeinsame SIX-Quelle für die Schweiz und Liechtenstein |
 | `laender/_xlsx.py` | liest Excel-Dateien (`.xlsx`) ohne Zusatzbibliothek (Ungarn, Belgien, Spanien, Kroatien, Zypern, Bulgarien) |
