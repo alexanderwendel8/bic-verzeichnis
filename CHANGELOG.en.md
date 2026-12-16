@@ -12,6 +12,10 @@ and on the website in the „Änderungen“ (changes) tab.
 
 - Austria: further BICs of the banks from the GLEIF BIC/LEI mapping, linked via the LEI (e.g. branch BICs and BICs of banks taken over such as `RLNWATWWASC`), in `data/at/weitere-bics.csv`, in the API field `weitere_bics`, in the search and in the lookup by BIC; SWIFT notice on the website and in `data/at/HINWEIS-BIC.txt` (#42)
 
+### Fixed
+
+- Montenegro: since the afternoon of 2026-12-16 the CBCG web firewall rejects automated requests (block page “Request Rejected” instead of the RTGS page). The block is now detected and reported clearly instead of assuming a changed page; three attempts with a pause, the last state is kept
+
 ## 2026-12-14
 
 ### Added

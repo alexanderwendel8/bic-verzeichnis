@@ -17,7 +17,7 @@ import re
 import time
 from html.parser import HTMLParser
 
-from kern import SCHLUESSEL, Stand, herunterladen, leer
+from kern import SCHLUESSEL, Stand, herunterladen, leer, mit_versuchen
 
 CODE = "ME"
 NAME = "Montenegro"
@@ -67,12 +67,42 @@ class _Tabellen(HTMLParser):
             self._zelle.append(data.replace("\xa0", " "))
 
 
+class _Abgelehnt(ConnectionError):
+    """Die Web-Firewall der CBCG hat die Anfrage abgelehnt („Request Rejected“, HTTP 200 mit Sperrseite)."""
+
+
+# Bei einer Sperre durch die Web-Firewall: VERSUCHE_SPERRE Versuche, Pause vor dem n-ten neuen Versuch n × PAUSE_SPERRE s
+VERSUCHE_SPERRE = 3
+PAUSE_SPERRE = 60
+
+
+def _abgelehnt(roh: bytes) -> str | None:
+    """Support-ID der Sperrseite der Web-Firewall, sonst None."""
+    text = roh[:2000].decode("utf-8", "replace")
+    if "<title>Request Rejected</title>" not in text:
+        return None
+    m = re.search(r"support ID is:\s*<?(\d+)", text)
+    return m.group(1) if m else "?"
+
+
 def _holen(url: str) -> bytes:
-    return herunterladen(url, timeout=120)  # bis zu kern.VERSUCHE Versuche
+    def abruf() -> bytes:
+        roh = herunterladen(url, timeout=120)  # bis zu kern.VERSUCHE Versuche bei Netz- und Serverfehlern
+        sperre = _abgelehnt(roh)
+        if sperre:
+            raise _Abgelehnt(f"Web-Firewall der CBCG lehnt die Anfrage ab (Support-ID {sperre})")
+        return roh
+    try:
+        return mit_versuchen(abruf, "www.cbcg.me", versuche=VERSUCHE_SPERRE, pause=PAUSE_SPERRE)
+    except _Abgelehnt as e:
+        raise RuntimeError(f"{e} – keine Änderung der Seite, sondern eine Sperre des Abrufs; "
+                           "der letzte Stand bleibt erhalten") from None
 
 
 def laden(args, alte_meta: dict) -> Stand:
     roh = args.input[0].read_bytes() if args.input else _holen(SEITE)
+    if _abgelehnt(roh):
+        raise RuntimeError("Eingabedatei ist die Sperrseite der Web-Firewall der CBCG, nicht die RTGS-Seite")
     p = _Tabellen()
     p.feed(roh.decode("utf-8", "replace"))
     tabelle = next((t for t in p.tabellen if t and "BIC kod" in t[0] and "Fiksni broj" in t[0]), None)

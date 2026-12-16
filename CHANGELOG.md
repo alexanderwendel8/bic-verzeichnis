@@ -12,6 +12,10 @@ und auf der Website im Reiter „Änderungen“.
 
 - Österreich: weitere BICs der Banken aus der BIC/LEI-Zuordnung von GLEIF, verknüpft über den LEI (z. B. Filial-BICs und BICs übernommener Banken wie `RLNWATWWASC`), in `data/at/weitere-bics.csv`, im API-Feld `weitere_bics`, in der Suche und in der Abfrage über den BIC; SWIFT-Hinweis auf der Website und in `data/at/HINWEIS-BIC.txt` (#42)
 
+### Behoben
+
+- Montenegro: Die Web-Firewall der CBCG lehnt seit dem 16.12.2026 nachmittags automatische Abrufe ab (Sperrseite „Request Rejected“ statt der RTGS-Seite). Die Sperre wird jetzt erkannt und klar gemeldet, statt eine geänderte Seite zu vermuten; drei Versuche mit Pause, der letzte Stand bleibt erhalten
+
 ## 2026-12-14
 
 ### Neu
