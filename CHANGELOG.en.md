@@ -6,6 +6,12 @@ New countries, sources, website and API, by date (most recent first), with a ref
 to the **data** (new, changed, removed bank codes) are not listed here; they are in `changes/<land>/` per country
 and on the website in the „Änderungen“ (changes) tab.
 
+## 2026-12-16
+
+### Added
+
+- Austria: further BICs of the banks from the GLEIF BIC/LEI mapping, linked via the LEI (e.g. branch BICs and BICs of banks taken over such as `RLNWATWWASC`), in `data/at/weitere-bics.csv`, in the API field `weitere_bics`, in the search and in the lookup by BIC; SWIFT notice on the website and in `data/at/HINWEIS-BIC.txt`
+
 ## 2026-12-14
 
 ### Added

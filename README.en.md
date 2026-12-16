@@ -53,7 +53,7 @@ Germany, Switzerland, Liechtenstein, Italy, the Czech Republic, Slovakia, Hungar
 ## What it does
 
 - **Every morning** it downloads the official lists:
-  - Austria: the directory of the [Oesterreichische Nationalbank](https://www.oenb.at/Statistik/Klassifikationen/SEPA-Zahlungsverkehrs-Verzeichnis.html) (OeNB), updated daily
+  - Austria: the directory of the [Oesterreichische Nationalbank](https://www.oenb.at/Statistik/Klassifikationen/SEPA-Zahlungsverkehrs-Verzeichnis.html) (OeNB), updated daily; further BICs of the same banks (e.g. branch BICs and BICs of banks taken over) come from the GLEIF BIC/LEI mapping via the LEI
   - Germany: the [bank code file of the Deutsche Bundesbank](https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/serviceangebot/bankleitzahlen/download-bankleitzahlen-602592),
     which is published four times a year (March, June, September, December). The new file is adopted automatically
     on exactly the day from which it applies.
@@ -126,7 +126,8 @@ Germany, Switzerland, Liechtenstein, Italy, the Czech Republic, Slovakia, Hungar
 - **Search:** type a bank code, BIC, bank name or town; the results appear immediately.
   Clicking a bank shows all details; the bank code and BIC can be copied with one click.
   In Germany the search also finds branch BICs and former bank names and shows which
-  bank code they belong to. Bank codes can also be entered as they appear in the IBAN
+  bank code they belong to. In Austria it also finds further BICs from GLEIF, such as branch BICs
+  or BICs of banks taken over (e.g. `RLNWATWWASC` → Raiffeisenbank Region Amstetten). Bank codes can also be entered as they appear in the IBAN
   (e.g. `0200` in Slovakia). Removed or transferred bank codes appear when entered
   exactly, with a note on the successor.
 - **View changes:** the „Änderungen“ (changes) tab shows day by day what has happened.
@@ -152,6 +153,7 @@ Example: [`/api/v1/AT/20111.json`](https://bic-verzeichnis.wendel.co.at/api/v1/A
   "land": "AT",
   "bankleitzahl": "20111",
   "bic": "GIBAATWWXXX",
+  "weitere_bics": [],
   "name": "Erste Bank der oesterreichischen Sparkassen AG",
   "status": "aktiv",
   "entfernt_am": null,
@@ -226,6 +228,10 @@ Example for Germany: [`/api/v1/DE/12070000.json`](https://bic-verzeichnis.wendel
   but instead a short name, check digit method, announced deletion, successor bank code and branches.
 - **Germany – which BIC applies:** for payments, `bic` applies. The BICs in `filialen` are for matching only.
 - **Germany – validity:** `gueltig_ab` and `gueltig_bis` indicate which Bundesbank file was used.
+- **Austria – further BICs:** `bic` is the BIC according to the OeNB. `weitere_bics` are further Austrian BICs of the same
+  bank from the GLEIF BIC/LEI mapping, linked via the LEI (e.g. branch BICs and BICs of banks taken over that SWIFT
+  keeps after a merger). They appear only on the head office (for branches of foreign banks on the branch); test BICs
+  are left out. For payments, `bic` applies. The lookup by BIC also finds these BICs.
 - **Switzerland/Liechtenstein:** `art` (head office, branch, QR-IID), `hauptsitz_bankleitzahl`, `qr_iid_gehoert_zu`,
   `sic_iid`, `teilnahme` (e.g. SIC, euroSIC, Instant Payments CHF) and, for transferred IIDs, `nachfolge_bankleitzahl`.
   Switzerland also includes foreign participants in Swiss payment transactions; their country of domicile is in `adresse.land`.
@@ -353,7 +359,7 @@ change log, storage, API and website – is the same code for all countries.
 | `laender/_xlsx.py` | reads Excel files (`.xlsx`) without an additional library (Hungary, Belgium, Spain, Croatia, Cyprus, Bulgaria) |
 | `laender/_ezb.py` | institution lists of the ECB (MFI, PSRI) and bank codes derived from them (Netherlands, Bulgaria, Malta, Greece, Portugal, Ireland), loaded only once per run |
 | `laender/_pdf.py` | reads simple PDF tables without an additional library (Romania, Moldova) |
-| `laender/_gleif.py` | BICs from the GLEIF BIC/LEI mapping including the SWIFT notice (Italy, Spain, France, Estonia, Netherlands), loaded only once per run, and correction lists |
+| `laender/_gleif.py` | BICs from the GLEIF BIC/LEI mapping including the SWIFT notice (Austria, Italy, Spain, France, Estonia, Netherlands), loaded only once per run, and correction lists |
 | `kern.py` | shared part: comparison, change log, storage, API entries |
 | `README.md`, `README.en.md` | this description in German and English; **always change both together** (see `CLAUDE.md`, checked by `.github/workflows/readme-sync.yml`) |
 | `CHANGELOG.md`, `CHANGELOG.en.md` | changes to the project by date (new countries, sources, website, API); likewise always change both together |
@@ -364,7 +370,8 @@ change log, storage, API and website – is the same code for all countries.
 | `web/flaggen/` | flags of the country selector as SVG from [flag-icons](https://github.com/lipis/flag-icons) (MIT); new country: add file `<land>.svg` |
 | `data/<land>/bankleitzahlen.csv` | current state, one row per bank code |
 | `data/<land>/filialen.csv` | further locations per bank code (Germany: additional entries, Italy: branches with CAB) |
-| `data/<land>/meta.json` | details of the source file used (e.g. validity in DE, CZ and HU, version in BE, former codes in ES, as-of date in FR, publication in PL, file used in LT and LV, as-of date of the lists in EE, PSRI list in NL, transfers in CH/LI, mergers in IT) |
+| `data/at/weitere-bics.csv` | further BICs of Austrian banks from GLEIF (bank code, BIC, LEI); kept apart from the unmodified OeNB file |
+| `data/<land>/meta.json` | details of the source file used (e.g. validity in DE, CZ and HU, version in BE, former codes in ES, as-of date in FR, publication in PL, file used in LT and LV, as-of date of the lists in EE, PSRI list in NL, transfers in CH/LI, mergers in IT, as-of date of the GLEIF mapping in AT) |
 | `changes/<land>/JJJJ-MM-TT.csv` | changes of one day (only on days with changes) |
 | `changes/<land>/index.json` | list of days with changes |
 
@@ -622,7 +629,7 @@ This is followed by the entry (for `entfernt` the last known state). The key for
 ### Web interface (GitHub Pages)
 
 `web/` contains a static page with an Austria/Germany switch, search (bank code, BIC, name,
-town, LEI; in Germany also branch BICs and branch names), filters by federal state and sector (Austria),
+town, LEI; in Austria also further BICs from GLEIF, in Germany also branch BICs and branch names), filters by federal state and sector (Austria),
 a detail view with a link to GLEIF or the branch list, and an overview of all changes per country.
 A search can be linked directly via `#land=DE&q=…` in the address.
 
@@ -676,7 +683,7 @@ the footer, right next to the CSV download.
 
 **When using the API or the CSV files, the attribution must be displayed visibly** – with the wording from
 the table for every country whose data are used, and a link to the terms of use, e.g. in the
-footer, in the legal notice or directly next to the data displayed. For BICs from Italy, Spain, France, Estonia, the Netherlands, Bulgaria, Malta, Greece, Portugal, Ireland, Monaco, San Marino, Andorra, Vatican City and Ukraine (in NL, BG, MT and IE also for the bank codes), the SWIFT notice
+footer, in the legal notice or directly next to the data displayed. For the further BICs from Austria and for BICs from Italy, Spain, France, Estonia, the Netherlands, Bulgaria, Malta, Greece, Portugal, Ireland, Monaco, San Marino, Andorra, Vatican City and Ukraine (in NL, BG, MT and IE also for the bank codes), the SWIFT notice
 (below) is additionally mandatory. The sources accept no liability for accuracy and completeness; the same applies to this
 directory.
 
@@ -714,8 +721,8 @@ directory.
 | NO | Bits AS | Kilde: Bits AS – IBAN-BIC Tabell for deltakende banker i NICS. Mit Erlaubnis von Bits AS; nur zur Information, kann einige Tage hinter dem NICS-Register liegen. | No published terms. Permission from Bits AS by e-mail of 30 November 2026: “We have no restrictions for the use that you request” (daily download, publication with attribution, change log, further reuse); no guarantee of technical availability. |
 | ES | Banco de España | Fuente: Banco de España. Geändert: gefiltert, umformatiert, BICs von GLEIF ergänzt. | [Aviso legal](https://www.bde.es/wbe/es/pie/aviso-legal/): reproduction permitted if it is done „fielmente, sin manipular ni alterar los contenidos“ and the Banco de España is cited as the source |
 
-**SWIFT notice for the BICs from the GLEIF mapping** (IT, ES, FR, MC, EE, NL, BG, MT, GR, PT, IE, SM, AD, VA, UA) (mandatory for every copy, including partial copies; `[Monat Jahr]` = as-of date of the
-mapping table used, filled in on the website and in `data/it/`, `data/es/`, `data/fr/`, `data/ee/`, `data/nl/`, `data/bg/`, `data/mt/`, `data/gr/`, `data/pt/`, `data/ie/`, `data/mc/`, `data/sm/`, `data/ad/`, `data/va/` and `data/ua/HINWEIS-BIC.txt` respectively):
+**SWIFT notice for the BICs from the GLEIF mapping** (AT: further BICs, IT, ES, FR, MC, EE, NL, BG, MT, GR, PT, IE, SM, AD, VA, UA) (mandatory for every copy, including partial copies; `[Monat Jahr]` = as-of date of the
+mapping table used, filled in on the website and in `data/at/`, `data/it/`, `data/es/`, `data/fr/`, `data/ee/`, `data/nl/`, `data/bg/`, `data/mt/`, `data/gr/`, `data/pt/`, `data/ie/`, `data/mc/`, `data/sm/`, `data/ad/`, `data/va/` and `data/ua/HINWEIS-BIC.txt` respectively):
 
 > SWIFT © and database rights [Monat Jahr]. All rights reserved. This Mapping Table has been developed by SWIFT. Any use
 > of the Mapping Table, in whole or in part, is subject to the BIC/LEI Mapping Table License Agreement as published with

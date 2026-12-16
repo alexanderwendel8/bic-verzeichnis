@@ -6,6 +6,12 @@ Neue Länder, Quellen, Website und API, nach Datum (jüngste zuerst), mit Verwei
 den **Daten** (neue, geänderte, entfernte Bankleitzahlen) stehen nicht hier, sondern je Land unter `changes/<land>/`
 und auf der Website im Reiter „Änderungen“.
 
+## 2026-12-16
+
+### Neu
+
+- Österreich: weitere BICs der Banken aus der BIC/LEI-Zuordnung von GLEIF, verknüpft über den LEI (z. B. Filial-BICs und BICs übernommener Banken wie `RLNWATWWASC`), in `data/at/weitere-bics.csv`, im API-Feld `weitere_bics`, in der Suche und in der Abfrage über den BIC; SWIFT-Hinweis auf der Website und in `data/at/HINWEIS-BIC.txt`
+
 ## 2026-12-14
 
 ### Neu
