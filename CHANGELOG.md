@@ -10,7 +10,7 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Neu
 
-- Österreich: weitere BICs der Banken aus der BIC/LEI-Zuordnung von GLEIF, verknüpft über den LEI (z. B. Filial-BICs und BICs übernommener Banken wie `RLNWATWWASC`), in `data/at/weitere-bics.csv`, im API-Feld `weitere_bics`, in der Suche und in der Abfrage über den BIC; SWIFT-Hinweis auf der Website und in `data/at/HINWEIS-BIC.txt`
+- Österreich: weitere BICs der Banken aus der BIC/LEI-Zuordnung von GLEIF, verknüpft über den LEI (z. B. Filial-BICs und BICs übernommener Banken wie `RLNWATWWASC`), in `data/at/weitere-bics.csv`, im API-Feld `weitere_bics`, in der Suche und in der Abfrage über den BIC; SWIFT-Hinweis auf der Website und in `data/at/HINWEIS-BIC.txt` (#42)
 
 ## 2026-12-14
 
