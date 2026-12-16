@@ -3,6 +3,11 @@
 Die OeNB aktualisiert die CSV täglich. Sie ist Latin-1-kodiert, nutzt Semikolons und hat vor
 der Kopfzeile einige Hinweiszeilen sowie die Zeile „SEPA-Verzeichnis-Abfrage vom TT.MM.JJJJ“.
 Die Bankleitzahl ist eindeutig und in der IBAN fünfstellig (Stellen 5–9).
+
+Die OeNB nennt je Bankleitzahl nur einen BIC. Weitere österreichische BICs derselben Bank (z. B.
+Filial-BICs und BICs übernommener Banken) kommen über den LEI aus der BIC/LEI-Zuordnung von SWIFT
+und GLEIF. Sie stehen getrennt in data/at/weitere-bics.csv, damit die OeNB-Datei unverändert bleibt,
+und hängen an der Hauptanstalt (bei Zweigniederlassungen ausländischer Banken an der Filiale).
 """
 
 from __future__ import annotations
@@ -12,7 +17,8 @@ import datetime as dt
 import io
 import re
 
-from kern import SCHLUESSEL, Stand, herunterladen, leer
+from kern import BASIS, KODIERUNG, SCHLUESSEL, Stand, csv_lesen, herunterladen, leer
+from laender import _gleif
 
 CODE = "AT"
 NAME = "Österreich"
@@ -59,7 +65,83 @@ def laden(args, alte_meta: dict) -> Stand:
             banken.append(z)
     datum = (stichtag or args.today).isoformat()
     print(f"[{CODE}] OeNB-Verzeichnis vom {datum}: {len(banken)} Einträge")
-    return Stand(spalten=spalten, banken=banken, datum=datum)
+    meta, dateien = {}, {}
+    try:
+        zeilen_gleif, tabelle, datei = weitere_bics_ermitteln(banken)
+        meta = {"GLEIF-Tabelle": tabelle, "GLEIF-Datei": datei}
+        dateien = {WEITERE_BICS: weitere_bics_csv(zeilen_gleif), "HINWEIS-BIC.txt": _hinweis_datei(tabelle)}
+        print(f"[{CODE}] GLEIF {tabelle}: {len(zeilen_gleif)} weitere BICs")
+    except Exception as e:  # GLEIF ist Zusatz: bei Fehlern bleibt der letzte Stand der weiteren BICs erhalten
+        print(f"[{CODE}] Weitere BICs von GLEIF nicht geladen ({e}) – letzter Stand bleibt.")
+    return Stand(spalten=spalten, banken=banken, datum=datum, meta=meta, dateien=dateien)
+
+
+# ---------------------------------------------------------------- weitere BICs (GLEIF)
+
+WEITERE_BICS = "weitere-bics.csv"
+WEITERE_SPALTEN = ["Bankleitzahl", "BIC", "LEI"]
+
+
+def _bic11(bic: str) -> str:
+    bic = (bic or "").strip().upper()
+    return bic + "XXX" if len(bic) == 8 else bic
+
+
+def weitere_bics_ermitteln(banken: list[dict]) -> tuple[list[dict], str, str]:
+    """-> ([{Bankleitzahl, BIC, LEI}, …], Stand der GLEIF-Tabelle JJJJ-MM, Dateiname).
+
+    Je LEI alle österreichischen BICs der Zuordnung außer Test-BICs und dem BIC, den die OeNB schon nennt.
+    Ziel ist die Hauptanstalt; gibt es zu einem LEI keine, die Filiale(n), sonst alle Einträge mit dem LEI."""
+    paare, tabelle, datei = _gleif.zuordnung()
+    nach_lei: dict[str, set[str]] = {}
+    for bic, lei in paare:
+        b = _bic11(bic)
+        if len(b) == 11 and b[4:6] == CODE and _gleif.ort_rang(b) > 0:
+            nach_lei.setdefault(lei, set()).add(b)
+    je_lei: dict[str, list[dict]] = {}
+    for z in banken:
+        if z.get("LEI"):
+            je_lei.setdefault(z["LEI"], []).append(z)
+    zeilen = []
+    for lei, zs in je_lei.items():
+        bics = nach_lei.get(lei)
+        if not bics:
+            continue
+        ziele = [z for z in zs if z.get("Kennzeichen") == "Hauptanstalt"] \
+            or [z for z in zs if z.get("Kennzeichen") == "Filiale"] or zs
+        oenb = {_bic11(z.get("SWIFT-Code", "")) for z in zs}
+        for z in ziele:
+            zeilen += [{"Bankleitzahl": z[SCHLUESSEL], "BIC": b, "LEI": lei} for b in sorted(bics - oenb)]
+    zeilen.sort(key=lambda r: (r["Bankleitzahl"].zfill(5), r["BIC"]))
+    return zeilen, tabelle, datei
+
+
+def weitere_bics_csv(zeilen: list[dict]) -> bytes:
+    puffer = io.StringIO()
+    w = csv.DictWriter(puffer, fieldnames=WEITERE_SPALTEN, delimiter=";", lineterminator="\n")
+    w.writeheader()
+    w.writerows(zeilen)
+    return puffer.getvalue().encode(KODIERUNG)
+
+
+def _hinweis_datei(tabelle: str) -> bytes:
+    """Inhalt von data/at/HINWEIS-BIC.txt."""
+    return (f"Die BICs in {WEITERE_BICS} stammen aus der BIC/LEI-Zuordnung von SWIFT und GLEIF,\n"
+            "verknüpft über den LEI im OeNB-Verzeichnis. Für sie gilt:\n\n" + _gleif.swift_hinweis(tabelle) +
+            "\n\nLizenz: " + _gleif.LIZENZ + "\n\nbankleitzahlen.csv (einschließlich Spalte SWIFT-Code): "
+            + QUELLE["hinweis"] + "\n").encode("utf-8")
+
+
+_weitere: dict[str, list[str]] | None = None
+
+
+def _weitere_bics(blz: str | None) -> list[str]:
+    global _weitere
+    if _weitere is None:
+        _weitere = {}
+        for r in csv_lesen(BASIS / "data" / CODE.lower() / WEITERE_BICS)[1]:
+            _weitere.setdefault(r["Bankleitzahl"], []).append(r["BIC"])
+    return _weitere.get(blz or "", [])
 
 
 # ---------------------------------------------------------------- API
@@ -88,6 +170,8 @@ def api_eintrag(z: dict, filialen: list, meta: dict, entfernt: bool) -> dict:
         "land": CODE,
         "bankleitzahl": _leer(g("Bankleitzahl")),
         "bic": _leer(g("SWIFT-Code")),
+        # weitere österreichische BICs derselben Bank aus der BIC/LEI-Zuordnung (GLEIF); nur aktive Einträge
+        "weitere_bics": [] if entfernt else _weitere_bics(_leer(g("Bankleitzahl"))),
         "name": _leer(g("Bankenname")),
         "status": None,
         "entfernt_am": None,
@@ -112,6 +196,7 @@ def api_eintrag(z: dict, filialen: list, meta: dict, entfernt: bool) -> dict:
 WEB = {
     "suche_platzhalter": "Bankleitzahl, BIC, Bankname, Ort oder LEI …",
     "suche": ["bankleitzahl", "bic", "name", "adresse.plz", "adresse.ort", "lei", "adresse.bundesland", "sektor"],
+    "suche_listen": ["weitere_bics"],
     "filter": [{"feld": "adresse.bundesland", "alle": "Alle Bundesländer"}, {"feld": "sektor", "alle": "Alle Sektoren"}],
     "spalte5": {"titel": "Sektor", "feld": "sektor"},
     "aenderung_name": "Bankenname",
@@ -119,7 +204,8 @@ WEB = {
     "hinweis_aenderungen": "Täglicher Vergleich mit dem Vortag. Banken, die aus dem OeNB-Verzeichnis "
                            "verschwinden, bleiben hier mit ihrem letzten Stand erhalten.",
     "details": [
-        ["Bankleitzahl", "bankleitzahl", "kopieren"], ["BIC", "bic", "kopieren"], ["LEI", "lei", "lei"],
+        ["Bankleitzahl", "bankleitzahl", "kopieren"], ["BIC", "bic", "kopieren"],
+        ["Weitere BICs (GLEIF)", "weitere_bics", "liste"], ["LEI", "lei", "lei"],
         ["Art", "art"], ["Sektor", "sektor"], ["Institutsart", "institutsart"],
         ["Identnummer", "identnummer"], ["Firmenbuchnummer", "firmenbuchnummer"],
         ["Adresse", "adresse", "adresse"], ["Postadresse", "postadresse", "adresse"],
@@ -132,3 +218,8 @@ WEB = {
 
 def stand_text(meta: dict) -> str:
     return ""
+
+
+def zusatz_hinweis(meta: dict) -> str:
+    """SWIFT-Hinweis für die weiteren BICs aus der BIC/LEI-Zuordnung (Pflicht nach Abschnitt 2 der Lizenz)."""
+    return _gleif.swift_hinweis(meta["GLEIF-Tabelle"]) if meta.get("GLEIF-Tabelle") else ""
