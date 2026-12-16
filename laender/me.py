@@ -9,6 +9,9 @@
   (2025, Art. 5 und 26) hat jeder das Recht, Informationen öffentlicher Stellen weiterzuverwenden, auch kommerziell;
   zulässige Bedingungen sind unveränderter Inhalt sowie Angabe von Quelle und Stand. Die Werte werden deshalb
   unverändert übernommen, Quelle und Abrufdatum werden genannt.
+- Sperrt die Web-Firewall der CBCG den Abruf (Sperrseite „Request Rejected“), bleibt der letzte Stand; der Beginn
+  der Sperre steht in meta.json („Sperre seit“) und auf der Webseite. Der Lauf meldet das nur als Warnung, nach
+  MAX_SPERRE_TAGE Tagen aber als Fehler, damit eine dauerhafte Sperre nicht unbemerkt bleibt.
 """
 
 from __future__ import annotations
@@ -17,7 +20,9 @@ import re
 import time
 from html.parser import HTMLParser
 
-from kern import SCHLUESSEL, Stand, herunterladen, leer, mit_versuchen
+import datetime as dt
+
+from kern import SCHLUESSEL, Stand, csv_lesen, daten_ordner, herunterladen, leer, mit_versuchen
 
 CODE = "ME"
 NAME = "Montenegro"
@@ -71,6 +76,12 @@ class _Abgelehnt(ConnectionError):
     """Die Web-Firewall der CBCG hat die Anfrage abgelehnt („Request Rejected“, HTTP 200 mit Sperrseite)."""
 
 
+class _Gesperrt(RuntimeError):
+    """Abruf nach allen Versuchen weiter gesperrt."""
+
+
+# Ab so vielen Tagen Sperre bricht der Lauf ab (vorher nur Warnung, letzter Stand bleibt)
+MAX_SPERRE_TAGE = 14
 # Bei einer Sperre durch die Web-Firewall: VERSUCHE_SPERRE Versuche, Pause vor dem n-ten neuen Versuch n × PAUSE_SPERRE s
 VERSUCHE_SPERRE = 3
 PAUSE_SPERRE = 60
@@ -95,12 +106,34 @@ def _holen(url: str) -> bytes:
     try:
         return mit_versuchen(abruf, "www.cbcg.me", versuche=VERSUCHE_SPERRE, pause=PAUSE_SPERRE)
     except _Abgelehnt as e:
-        raise RuntimeError(f"{e} – keine Änderung der Seite, sondern eine Sperre des Abrufs; "
-                           "der letzte Stand bleibt erhalten") from None
+        raise _Gesperrt(f"{e} – keine Änderung der Seite, sondern eine Sperre des Abrufs") from None
+
+
+def _letzter_stand(args, alte_meta: dict, grund: Exception) -> Stand:
+    """Bei gesperrtem Abruf: letzten Stand unverändert behalten und den Beginn der Sperre vermerken."""
+    import sys
+    spalten, banken = csv_lesen(daten_ordner(sys.modules[__name__]) / "bankleitzahlen.csv")
+    if not banken:
+        raise RuntimeError(f"{grund}; kein früherer Stand vorhanden") from None
+    seit = alte_meta.get("Sperre seit") or args.today.isoformat()
+    tage = (args.today - dt.date.fromisoformat(seit)).days
+    if tage > MAX_SPERRE_TAGE:
+        raise RuntimeError(f"{grund}; gesperrt seit {seit} ({tage} Tage) – bitte bei der CBCG um Freigabe bitten "
+                           "oder eine andere Quelle suchen") from None
+    print(f"::warning::[{CODE}] {grund}; gesperrt seit {seit} ({tage} Tage), letzter Stand bleibt "
+          f"(Fehler erst nach {MAX_SPERRE_TAGE} Tagen)")
+    return Stand(spalten=spalten or SPALTEN, banken=banken, datum=args.today.isoformat(),
+                 meta={"Quelle": SEITE, "Sperre seit": seit})
 
 
 def laden(args, alte_meta: dict) -> Stand:
-    roh = args.input[0].read_bytes() if args.input else _holen(SEITE)
+    if args.input:
+        roh = args.input[0].read_bytes()
+    else:
+        try:
+            roh = _holen(SEITE)
+        except _Gesperrt as e:
+            return _letzter_stand(args, alte_meta, e)
     if _abgelehnt(roh):
         raise RuntimeError("Eingabedatei ist die Sperrseite der Web-Firewall der CBCG, nicht die RTGS-Seite")
     p = _Tabellen()
@@ -156,4 +189,7 @@ WEB = {
 
 
 def stand_text(meta: dict) -> str:
+    if meta.get("Sperre seit"):
+        d = meta["Sperre seit"]
+        return f"Tabelle der CBCG (ohne Datum); Abruf seit {d[8:10]}.{d[5:7]}.{d[:4]} gesperrt, letzter Stand"
     return "Tabelle der CBCG (ohne Datum)"

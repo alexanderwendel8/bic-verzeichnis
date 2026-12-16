@@ -7,6 +7,8 @@ const PAGE = 100;
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmtDate = (iso) => { if (!iso) return ""; const [y, m, d] = iso.split("-"); return `${d}.${m}.${y}`; };
+// Datum, das nur Jahr oder Jahr und Monat enthalten kann (JJJJ, JJJJ-MM, JJJJ-MM-TT)
+const fmtTeildatum = (iso) => { if (!iso) return ""; const [y, m, d] = iso.split("-"); return d ? `${d}.${m}.${y}` : m ? `${m}/${y}` : y; };
 const fmtNum = (n) => n.toLocaleString("de-AT");
 const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss");
 const get = (obj, path) => path.split(".").reduce((o, k) => (o == null ? o : o[k]), obj);
@@ -57,7 +59,7 @@ function prepare(conf, records) {
       rec: r,
       blz: r.bankleitzahl,
       blzKeys: new Set([r.bankleitzahl, padded].filter(Boolean)),
-      search: norm([...conf.suche.map((p) => get(r, p)), ...(conf.suche_listen || []).flatMap((p) => get(r, p) || []), padded]
+      search: norm([...conf.suche.map((p) => get(r, p)), ...(conf.suche_listen || []).flatMap((p) => (get(r, p) || []).flatMap((v) => (v && typeof v === "object" ? [v.bic, v.institut] : [v]))), padded]
         .filter(Boolean).join(" ")),
       branchSearch: (r.filialen || []).map((f) => norm((conf.filial_suche || ["bic", "name", "plz", "ort"])
         .map((k) => f[k]).filter(Boolean).join(" "))),
@@ -157,6 +159,9 @@ function fieldHtml(value, kind = "") {
   }
   if (kind.startsWith("ja:")) return value === true ? esc(kind.slice(3)) : null;
   if (kind === "liste") return Array.isArray(value) && value.length ? esc(value.join(", ")) : null;
+  if (kind === "fruehere") return Array.isArray(value) && value.length ? value.map((f) =>
+    `<span class="mono">${esc(f.bic)}</span> – ${esc(f.institut)} (${esc([f.ereignis, fmtTeildatum(f.datum)].filter(Boolean).join(", "))})` +
+    (f.beleg ? ` · <a href="${esc(f.beleg)}" target="_blank" rel="noopener">Beleg</a>` : "")).join("<br>") : null;
   if (typeof value === "object") return null;
   const html = esc(value);
   const copy = ` <button class="copy" data-copy="${html}">Kopieren</button>`;

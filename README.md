@@ -125,7 +125,8 @@ Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und S
   Ein Klick auf eine Bank zeigt alle Details, BLZ und BIC lassen sich mit einem Klick kopieren.
   In Deutschland findet die Suche auch Filial-BICs und frühere Banknamen und zeigt, zu welcher
   Bankleitzahl sie gehören. In Österreich findet sie auch weitere BICs aus GLEIF, etwa Filial-BICs
-  oder BICs übernommener Banken (z. B. `RLNWATWWASC` → Raiffeisenbank Region Amstetten). Bankleitzahlen lassen sich auch so eingeben, wie sie in der IBAN stehen
+  oder BICs übernommener Banken (z. B. `RLNWATWWASC` → Raiffeisenbank Region Amstetten), und frühere BICs und
+  Banknamen nach Fusionen (z. B. `KRECAT2G` oder „Krentschker“ → Steiermärkische Sparkasse). Bankleitzahlen lassen sich auch so eingeben, wie sie in der IBAN stehen
   (z. B. `0200` in der Slowakei). Entfernte oder überführte Bankleitzahlen erscheinen, wenn man sie
   genau eingibt, mit Hinweis auf den Nachfolger.
 - **Änderungen ansehen:** Der Reiter „Änderungen“ zeigt Tag für Tag, was sich getan hat.
@@ -152,6 +153,7 @@ Beispiel: [`/api/v1/AT/20111.json`](https://bic-verzeichnis.wendel.co.at/api/v1/
   "bankleitzahl": "20111",
   "bic": "GIBAATWWXXX",
   "weitere_bics": [],
+  "fruehere_bics": [],
   "name": "Erste Bank der oesterreichischen Sparkassen AG",
   "status": "aktiv",
   "entfernt_am": null,
@@ -230,6 +232,12 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://bic-verzeichnis.wende
   Bank aus der BIC/LEI-Zuordnung von GLEIF, verknüpft über den LEI (z. B. Filial-BICs und BICs übernommener Banken, die
   SWIFT nach einer Fusion weiterführt). Sie stehen nur bei der Hauptanstalt (bei Zweigniederlassungen ausländischer
   Banken bei der Filiale), Test-BICs fehlen. Für Zahlungen gilt `bic`. Die Abfrage über den BIC findet auch diese BICs.
+- **Österreich – frühere BICs:** `fruehere_bics` nennt BICs, die nach einer Fusion, Umbenennung oder Aufgabe einer
+  Filiale nicht mehr gelten oder von SWIFT nur noch für den Nachfolger geführt werden, jeweils mit `bic`, `institut`,
+  `ereignis`, `datum` (`JJJJ`, `JJJJ-MM` oder `JJJJ-MM-TT`) und `beleg`. Sie stehen beim Nachfolger und stammen aus
+  einer von Hand gepflegten, belegten Liste (`laender/at_fruehere_bics.csv`), nicht aus der OeNB-Datei. Neue Fälle
+  fallen von selbst auf: Verschwindet ein österreichischer BIC aus der BIC/LEI-Zuordnung von GLEIF und ist er noch
+  nicht erfasst, steht er in `data/at/bic-kandidaten.csv` und als Warnung im Protokoll des Laufs.
 - **Schweiz/Liechtenstein:** `art` (Hauptsitz, Filiale, QR-IID), `hauptsitz_bankleitzahl`, `qr_iid_gehoert_zu`,
   `sic_iid`, `teilnahme` (z. B. SIC, euroSIC, Instant Payments CHF) und bei überführten IIDs `nachfolge_bankleitzahl`.
   Die Schweiz enthält auch ausländische Teilnehmer am Schweizer Zahlungsverkehr; ihr Sitzland steht in `adresse.land`.
@@ -317,8 +325,8 @@ if (res.ok) {
 
 **Abfrage über den BIC:** Übergeben wird nur der **BIC**, mit 8 oder 11 Zeichen und in Großbuchstaben. Zurück kommen alle
 Einträge mit diesem BIC aus allen Ländern, denn ein BIC kann zu mehreren Bankleitzahlen gehören (z. B. eine Bank mit
-vielen Filialcodes in Ungarn). Gefunden wird der BIC eines Eintrags, ein weiterer BIC (`weitere_bics`) oder der BIC
-einer Filiale (Deutschland); `gefunden_in` sagt, welcher. Aktive Einträge stehen zuerst. Die Liste der Filialen
+vielen Filialcodes in Ungarn). Gefunden wird der BIC eines Eintrags, ein weiterer BIC (`weitere_bics`), ein früherer BIC
+(`fruehere_bics`, Österreich; Angaben unter `frueherer_bic`) oder der BIC einer Filiale (Deutschland); `gefunden_in` sagt, welcher. Aktive Einträge stehen zuerst. Die Liste der Filialen
 fehlt hier; bei einem Treffer über eine Filiale steht diese unter `filiale`. Ein 8-stelliger BIC findet den Hauptsitz
 (`…XXX`), nicht die Filial-BICs. Unbekannte BICs liefern 404.
 
@@ -352,6 +360,7 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 |---|---|
 | `laender/__init__.py` | Liste der Länder und Beschreibung, was ein Land-Modul bereitstellen muss |
 | `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py`, `no.py`, `lu.py`, `me.py`, `md.py`, `ua.py` | je Land: Download, Umwandlung, API-Felder, Einstellungen der Webseite |
+| `laender/at_fruehere_bics.csv` | frühere österreichische BICs mit Nachfolger, Ereignis, Datum und Beleg (von Hand gepflegt, bei jedem Lauf gegen das OeNB-Verzeichnis geprüft) |
 | `laender/_handliste.py` | gemeinsame Hilfen für von Hand gepflegte Listen (Andorra, Vatikanstadt): Prüfung der Zeilen, Abgleich der BICs mit GLEIF |
 | `laender/_six.py` | gemeinsame SIX-Quelle für die Schweiz und Liechtenstein |
 | `laender/_xlsx.py` | liest Excel-Dateien (`.xlsx`) ohne Zusatzbibliothek (Ungarn, Belgien, Spanien, Kroatien, Zypern, Bulgarien) |
@@ -368,6 +377,8 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 | `web/flaggen/` | Flaggen der Länderauswahl als SVG aus [flag-icons](https://github.com/lipis/flag-icons) (MIT); neues Land: Datei `<land>.svg` ergänzen |
 | `data/<land>/bankleitzahlen.csv` | aktueller Stand, eine Zeile je Bankleitzahl |
 | `data/<land>/filialen.csv` | weitere Orte je Bankleitzahl (Deutschland: Zusatzeinträge, Italien: Filialen mit CAB) |
+| `data/at/gleif-bics.csv` | alle österreichischen BICs der BIC/LEI-Zuordnung (BIC, LEI), Vergleichsstand für verschwundene BICs |
+| `data/at/bic-kandidaten.csv` | aus der Zuordnung verschwundene BICs, die noch nicht in `laender/at_fruehere_bics.csv` stehen (Nachfolger und Beleg von Hand nachtragen) |
 | `data/at/weitere-bics.csv` | weitere BICs österreichischer Banken aus GLEIF (Bankleitzahl, BIC, LEI); getrennt von der unveränderten OeNB-Datei |
 | `data/<land>/meta.json` | Angaben zur verwendeten Quelldatei (z. B. Gültigkeit in DE, CZ und HU, Version in BE, frühere Codes in ES, Stand in FR, Veröffentlichung in PL, verwendete Datei in LT und LV, Stand der Listen in EE, PSRI-Liste in NL, Überführungen in CH/LI, Fusionen in IT, Stand der GLEIF-Zuordnung in AT) |
 | `changes/<land>/JJJJ-MM-TT.csv` | Änderungen eines Tages (nur an Tagen mit Änderungen) |
@@ -590,7 +601,10 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
 - **Montenegro:** Die Centralna banka Crne Gore veröffentlicht auf ihrer Seite zum RTGS-System die Tabelle „Pregled
   bankarskih kodova za identifikaciju banaka u RTGS sistemu“ (Bank, BIC, fiksni broj) als HTML, ohne Datum. Die
   Website nennt keine Lizenz; der Zakon o slobodnom pristupu informacijama (2025) gibt jedem ein Recht auf
-  Weiterverwendung, auch kommerziell (Bedingungen: Inhalt unverändert, Quelle und Stand angeben).
+  Weiterverwendung, auch kommerziell (Bedingungen: Inhalt unverändert, Quelle und Stand angeben). Seit dem 16.12.2026
+  sperrt eine Web-Firewall der CBCG zeitweise automatische Abrufe („Request Rejected“). Dann bleibt der letzte Stand,
+  der Beginn der Sperre steht in `data/me/meta.json` („Sperre seit“) und auf der Webseite, und der Lauf meldet nur eine
+  Warnung; dauert die Sperre länger als 14 Tage, gilt Montenegro als fehlgeschlagen.
 - **Moldau:** Die Kennung ist zweistellig und nicht immer der Anfang des BIC (Moldindconbank: `ML`, `MOLDMD2X`). Die
   Banca Națională a Moldovei veröffentlicht die Kennungen als PDF (Dateiname wechselt je Fassung), die BICs auf der
   Seite der lizenzierten Banken. Übernommen werden nur die 11 Teilnehmer mit BIC (Banken und BNM), nicht Staatskasse,
@@ -669,7 +683,8 @@ python3 update.py DE --input a.xml b.xml --today 2026-12-07   # Deutschland: lok
 Liefert eine Quelle deutlich weniger Einträge als bisher (unter 80 %), wird dieses Land nicht übernommen, statt
 massenhaft Banken als „entfernt“ zu melden. Mit `--force` wird der Stand trotzdem übernommen.
 Die Länder laufen unabhängig voneinander: Fällt eine Quelle aus, werden die anderen trotzdem übernommen und
-veröffentlicht, der Workflow wird aber als fehlgeschlagen markiert.
+veröffentlicht, der Workflow wird aber als fehlgeschlagen markiert. Ausnahme ist eine kurze Sperre durch die Quelle
+(Montenegro, siehe oben): Sie erscheint nur als Warnung.
 
 ---
 

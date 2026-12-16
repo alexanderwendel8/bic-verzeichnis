@@ -11,9 +11,12 @@ and on the website in the „Änderungen“ (changes) tab.
 ### Added
 
 - Austria: further BICs of the banks from the GLEIF BIC/LEI mapping, linked via the LEI (e.g. branch BICs and BICs of banks taken over such as `RLNWATWWASC`), in `data/at/weitere-bics.csv`, in the API field `weitere_bics`, in the search and in the lookup by BIC; SWIFT notice on the website and in `data/at/HINWEIS-BIC.txt` (#42)
+- Austria: former BICs with successor, event, date and source (hand-maintained list `laender/at_fruehere_bics.csv`, initially 20 BICs, e.g. `KRECAT2G` → Steiermärkische Sparkasse); in the API field `fruehere_bics`, in the search (also by former bank names), in the detail view and in the lookup by BIC (`gefunden_in: "fruehere_bics"`, details under `frueherer_bic`) (#44)
+- Austria: detect BICs that disappear – every run compares the Austrian BICs of the BIC/LEI mapping with the last state (`data/at/gleif-bics.csv`); BICs not yet listed go to `data/at/bic-kandidaten.csv` and appear as a warning in the log (#44)
 
 ### Fixed
 
+- Montenegro: a block by the CBCG web firewall no longer turns the run red; the last state is kept, the start of the block is recorded in `data/me/meta.json` and on the website, only a block of more than 14 days counts as a failure (#44)
 - Montenegro: since the afternoon of 2026-12-16 the CBCG web firewall rejects automated requests (block page “Request Rejected” instead of the RTGS page). The block is now detected and reported clearly instead of assuming a changed page; three attempts with a pause, the last state is kept (#43)
 
 ## 2026-12-14

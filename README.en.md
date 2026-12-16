@@ -127,7 +127,8 @@ Germany, Switzerland, Liechtenstein, Italy, the Czech Republic, Slovakia, Hungar
   Clicking a bank shows all details; the bank code and BIC can be copied with one click.
   In Germany the search also finds branch BICs and former bank names and shows which
   bank code they belong to. In Austria it also finds further BICs from GLEIF, such as branch BICs
-  or BICs of banks taken over (e.g. `RLNWATWWASC` → Raiffeisenbank Region Amstetten). Bank codes can also be entered as they appear in the IBAN
+  or BICs of banks taken over (e.g. `RLNWATWWASC` → Raiffeisenbank Region Amstetten), and former BICs and
+  bank names after mergers (e.g. `KRECAT2G` or “Krentschker” → Steiermärkische Sparkasse). Bank codes can also be entered as they appear in the IBAN
   (e.g. `0200` in Slovakia). Removed or transferred bank codes appear when entered
   exactly, with a note on the successor.
 - **View changes:** the „Änderungen“ (changes) tab shows day by day what has happened.
@@ -154,6 +155,7 @@ Example: [`/api/v1/AT/20111.json`](https://bic-verzeichnis.wendel.co.at/api/v1/A
   "bankleitzahl": "20111",
   "bic": "GIBAATWWXXX",
   "weitere_bics": [],
+  "fruehere_bics": [],
   "name": "Erste Bank der oesterreichischen Sparkassen AG",
   "status": "aktiv",
   "entfernt_am": null,
@@ -232,6 +234,12 @@ Example for Germany: [`/api/v1/DE/12070000.json`](https://bic-verzeichnis.wendel
   bank from the GLEIF BIC/LEI mapping, linked via the LEI (e.g. branch BICs and BICs of banks taken over that SWIFT
   keeps after a merger). They appear only on the head office (for branches of foreign banks on the branch); test BICs
   are left out. For payments, `bic` applies. The lookup by BIC also finds these BICs.
+- **Austria – former BICs:** `fruehere_bics` lists BICs that no longer apply after a merger, renaming or closure of
+  a branch, or that SWIFT only keeps for the successor, each with `bic`, `institut`, `ereignis`, `datum` (`JJJJ`,
+  `JJJJ-MM` or `JJJJ-MM-TT`) and `beleg`. They appear on the successor and come from a hand-maintained list with
+  sources (`laender/at_fruehere_bics.csv`), not from the OeNB file. New cases show up by themselves: if an Austrian
+  BIC disappears from the GLEIF BIC/LEI mapping and is not yet listed, it appears in `data/at/bic-kandidaten.csv` and
+  as a warning in the log of the run.
 - **Switzerland/Liechtenstein:** `art` (head office, branch, QR-IID), `hauptsitz_bankleitzahl`, `qr_iid_gehoert_zu`,
   `sic_iid`, `teilnahme` (e.g. SIC, euroSIC, Instant Payments CHF) and, for transferred IIDs, `nachfolge_bankleitzahl`.
   Switzerland also includes foreign participants in Swiss payment transactions; their country of domicile is in `adresse.land`.
@@ -319,8 +327,8 @@ if (res.ok) {
 
 **Lookup by BIC:** only the **BIC** is passed, with 8 or 11 characters and in upper case. The response contains all
 entries with this BIC from all countries, because a BIC can belong to several bank codes (e.g. a bank with many
-branch codes in Hungary). Matches are the BIC of an entry, a further BIC (`weitere_bics`) or the BIC of a branch
-(Germany); `gefunden_in` says which. Active entries come first. The list of branches is left out here; for a match
+branch codes in Hungary). Matches are the BIC of an entry, a further BIC (`weitere_bics`), a former BIC
+(`fruehere_bics`, Austria; details under `frueherer_bic`) or the BIC of a branch (Germany); `gefunden_in` says which. Active entries come first. The list of branches is left out here; for a match
 via a branch, that branch is given under `filiale`. An 8-character BIC finds the head office (`…XXX`), not the branch
 BICs. Unknown BICs return 404.
 
@@ -354,6 +362,7 @@ change log, storage, API and website – is the same code for all countries.
 |---|---|
 | `laender/__init__.py` | List of countries and description of what a country module must provide |
 | `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py`, `no.py`, `lu.py`, `me.py`, `md.py`, `ua.py` | per country: download, conversion, API fields, website settings |
+| `laender/at_fruehere_bics.csv` | former Austrian BICs with successor, event, date and source (hand-maintained, checked against the OeNB directory on every run) |
 | `laender/_handliste.py` | shared helpers for hand-maintained lists (Andorra, Vatican City): validation of the rows, check of the BICs against GLEIF |
 | `laender/_six.py` | shared SIX source for Switzerland and Liechtenstein |
 | `laender/_xlsx.py` | reads Excel files (`.xlsx`) without an additional library (Hungary, Belgium, Spain, Croatia, Cyprus, Bulgaria) |
@@ -370,6 +379,8 @@ change log, storage, API and website – is the same code for all countries.
 | `web/flaggen/` | flags of the country selector as SVG from [flag-icons](https://github.com/lipis/flag-icons) (MIT); new country: add file `<land>.svg` |
 | `data/<land>/bankleitzahlen.csv` | current state, one row per bank code |
 | `data/<land>/filialen.csv` | further locations per bank code (Germany: additional entries, Italy: branches with CAB) |
+| `data/at/gleif-bics.csv` | all Austrian BICs of the BIC/LEI mapping (BIC, LEI), reference state for BICs that disappear |
+| `data/at/bic-kandidaten.csv` | BICs that disappeared from the mapping and are not yet in `laender/at_fruehere_bics.csv` (add successor and source by hand) |
 | `data/at/weitere-bics.csv` | further BICs of Austrian banks from GLEIF (bank code, BIC, LEI); kept apart from the unmodified OeNB file |
 | `data/<land>/meta.json` | details of the source file used (e.g. validity in DE, CZ and HU, version in BE, former codes in ES, as-of date in FR, publication in PL, file used in LT and LV, as-of date of the lists in EE, PSRI list in NL, transfers in CH/LI, mergers in IT, as-of date of the GLEIF mapping in AT) |
 | `changes/<land>/JJJJ-MM-TT.csv` | changes of one day (only on days with changes) |
@@ -592,7 +603,10 @@ This is followed by the entry (for `entfernt` the last known state). The key for
 - **Montenegro:** the Centralna banka Crne Gore publishes the table „Pregled bankarskih kodova za identifikaciju
   banaka u RTGS sistemu“ (bank, BIC, fiksni broj) as HTML on its RTGS page, without a date. The website states no
   licence; the Zakon o slobodnom pristupu informacijama (2025) gives everyone a right to reuse, including commercially
-  (conditions: content unchanged, source and date stated).
+  (conditions: content unchanged, source and date stated). Since 2026-12-16 a CBCG web firewall at times blocks
+  automated requests (“Request Rejected”). The last state is then kept, the start of the block is recorded in
+  `data/me/meta.json` („Sperre seit“) and on the website, and the run only reports a warning; if the block lasts
+  longer than 14 days, Montenegro counts as failed.
 - **Moldova:** the identifier has two characters and is not always the start of the BIC (Moldindconbank: `ML`,
   `MOLDMD2X`). The Banca Națională a Moldovei publishes the identifiers as a PDF (file name changes with each version)
   and the BICs on its page of licensed banks. Only the 11 participants with a BIC (banks and the BNM) are included,
@@ -671,7 +685,8 @@ python3 update.py DE --input a.xml b.xml --today 2026-12-07   # Deutschland: lok
 If a source returns significantly fewer entries than before (below 80 %), that country is not adopted, rather than
 reporting masses of banks as „entfernt“ (removed). With `--force` the state is adopted anyway.
 The countries run independently of each other: if one source fails, the others are still adopted and
-published, but the workflow is marked as failed.
+published, but the workflow is marked as failed. The exception is a short block by the source (Montenegro, see
+above): it only appears as a warning.
 
 ---
 
