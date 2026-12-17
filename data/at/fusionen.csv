@@ -1,0 +1,261 @@
+﻿Datum;Ereignis;BIC;Bankleitzahl;Institut;Nachfolge-BIC;Nachfolge-Bankleitzahl;Nachfolger;Datei
+2016-01-20;Verschmelzung;VOGKAT21XXX;43380;Volksbank Gmünd eGen;OVLIAT21XXX;40730;DolomitenBank Osttirol-Westkärnten eG;Bankenstammdaten 2016.xlsx
+2016-03-19;Verschmelzung;SPDAAT21XXX;49460;SPARDA-BANK AUSTRIA Nord eGen;SVIEAT21XXX;46660;SPARDA-BANK AUSTRIA Süd eGen;Bankenstammdaten 2016.xlsx
+2016-04-05;Verschmelzung;VBOEATWWSPI;42820;VOLKSBANK OBERKÄRNTEN reg.Gen.m.b.H.;VBOEATWWKLA;42130;Volksbank Kärnten eG;Bankenstammdaten 2016.xlsx
+2016-04-05;Verschmelzung;VOFFAT21XXX;42600;Volksbank Feldkirchen eG;VBOEATWWKLA;42130;Volksbank Kärnten eG;Bankenstammdaten 2016.xlsx
+2016-04-05;Verschmelzung;VORFAT21XXX;46900;Volksbank Kärnten Süd e.Gen.;VBOEATWWKLA;42130;Volksbank Kärnten eG;Bankenstammdaten 2016.xlsx
+2016-05-03;Verschmelzung;RLNWATW1414;32414;Raiffeisenbank Laaben - Maria Anzbach eGen;RLNWATWWPRB;32667;Raiffeisenbank Wienerwald eGen;Bankenstammdaten 2016.xlsx
+2016-05-20;Verschmelzung;RLNWATW1936;32936;Raiffeisenbank Weitra eGen;RLNWATWWOWS;32415;Raiffeisenbank Oberes Waldviertel eGen;Bankenstammdaten 2016.xlsx
+2016-06-03;Einbringung;VBOEATWWROT;43030;Volksbank Obersteiermark e.Gen.;VBOEATWWGRA;44770;Volksbank Steiermark AG;Bankenstammdaten 2016.xlsx
+2016-06-03;Einbringung;VHARAT21XXX;48150;Volksbank Süd-Oststeiermark e.Gen.;VBOEATWWGRA;44770;Volksbank Steiermark AG;Bankenstammdaten 2016.xlsx
+2016-06-07;Verschmelzung;RLNWATWW651;32651;Raiffeisenbank Region Melk eGen;RLNWATWW939;32939;Raiffeisenbank Mittleres Mostviertel eGen;Bankenstammdaten 2016.xlsx
+2016-06-15;Verschmelzung;RLNWATW1631;32631;Raiffeisenbank Payerbach-Reichenau-Schwarzau im Gebirge eGen;RLNWATWWASP;32195;Raiffeisenbank NÖ-Süd Alpin eGen;Bankenstammdaten 2016.xlsx
+2016-06-16;Verschmelzung;RLBBAT2E092;33092;Raiffeisenbank St. Margarethen-Trausdorf-Oslip eGen;RLBBAT2E012;33012;Raiffeisenbank Neusiedlersee-Hügelland eGen;Bankenstammdaten 2016.xlsx
+2016-07-06;Verschmelzung;RZSTAT2G262;38262;Raiffeisenbank Leutschach-Oberhaag eGen;RZSTAT2G102;38102;Raiffeisenbank Gleinstätten-Leutschach eGen;Bankenstammdaten 2016.xlsx
+2016-07-13;Verschmelzung;RLBBAT2E074;33074;Raiffeisenbank Podersdorf am See eGen;RLBBAT2E116;33116;Raiffeisenbank Frauenkirchen-Podersdorf am See eGen;Bankenstammdaten 2016.xlsx
+2016-07-19;Verschmelzung;VSGKAT2K101;39101;POSOJILNICA-BANK BILCOVS-HODISESKOFICE, registrirana zadruga z omejenim jamstvom (KREDITBANK LUDMANNSDORF-KEUTSCHACH-SCHIEFLING,reg.Gen.m.b.H.);VSGKAT2KXXX;39100;Posojilnica Bank eGen;Bankenstammdaten 2016.xlsx
+2016-07-19;Verschmelzung;VSGKAT2K102;39102;POSOJILNICA-BANK BOROVLJE - CELOVEC, registrirana zadruga z omejenim jamstvom (Kreditbank Ferlach - Klagenfurt reg.Gen.m.b.H.);VSGKAT2KXXX;39100;Posojilnica Bank eGen;Bankenstammdaten 2016.xlsx
+2016-07-19;Verschmelzung;VSGKAT2K104;39104;Posojilnica-Bank Podjuna, registrirana zadruga z omejenim jamstvom (Kreditbank Jauntal, reg.Gen.m.b.H.);VSGKAT2KXXX;39100;Posojilnica Bank eGen;Bankenstammdaten 2016.xlsx
+2016-07-19;Verschmelzung;VSGKAT2K109;39109;Posojilnica-Bank St. Jakob v Rozu, registrirana zadruga z omejenim jamstvom (Kreditbank St. Jakob im Rosental, reg.Gen.m.b.H.);VSGKAT2KXXX;39100;Posojilnica Bank eGen;Bankenstammdaten 2016.xlsx
+2016-07-19;Verschmelzung;VSGKAT2K116;39116;Posojilnica-Bank Zila, registrirana zadruga z omejenim jamstvom (Kreditbank Gailtal, reg.Gen.m.b.H.);VSGKAT2KXXX;39100;Posojilnica Bank eGen;Bankenstammdaten 2016.xlsx
+2016-07-19;Verschmelzung;VSGKAT2K117;39117;Posojilnica-Bank Pliberk, registrirana zadruga z omejenim jamstvom (Kreditbank Bleiburg, reg.Gen.m.b.H.);VSGKAT2KXXX;39100;Posojilnica Bank eGen;Bankenstammdaten 2016.xlsx
+2016-07-19;Verschmelzung;VSGKAT2K130;39130;Posojilnica-Bank Zelezna Kapla, registrirana zadruga z omejenim jamstvom (Kreditbank Eisenkappel, reg.Gen.m.b.H.);VSGKAT2KXXX;39100;Posojilnica Bank eGen;Bankenstammdaten 2016.xlsx
+2016-07-19;Einbringung;WVMIAT21XXX;40100;Volksbank Weinviertel e.Gen.;VBOEATWWXXX;43000;VOLKSBANK WIEN AG;Bankenstammdaten 2016.xlsx
+2016-08-02;Einbringung;VOOWAT21XXX;40170;VOLKSBANK OBERES WALDVIERTEL reg.Gen.m.b.H.;VBOEATWWNOM;47150;Volksbank Niederösterreich AG;Bankenstammdaten 2016.xlsx
+2016-08-18;Verschmelzung;AAIAATW1XXX;76256;Valartis Asset Management (Austria) Kapitalanlagegesellschaft m.b.H.;CPKPATW1XXX;76300;Semper Constantia Invest GmbH;Bankenstammdaten 2016.xlsx
+2016-09-01;Einbringung;VBOEATWWKUF;43770;Volksbank Kufstein-Kitzbühel eG;VBOEATWWINN;42390;Volksbank Tirol Innsbruck-Schwaz AG;Bankenstammdaten 2016.xlsx
+2016-09-01;Einbringung;VBOEATWWLAN;45850;VOLKSBANK LANDECK eG;VBOEATWWINN;42390;Volksbank Tirol Innsbruck-Schwaz AG;Bankenstammdaten 2016.xlsx
+2016-09-02;Verschmelzung;RZSTAT2G452;38452;Raiffeisenbank Teufenbach-Oberwölz-St. Peter a. K. eGen;RZSTAT2G402;38402;Raiffeisenbank Neumarkt-Scheifling eGen;Bankenstammdaten 2016.xlsx
+2016-09-03;Verschmelzung;RZSTAT2G120;38120;Raiffeisenbank Großsteinbach eGen;RZSTAT2G151;38151;Raiffeisenbank Ilz eGen;Bankenstammdaten 2016.xlsx
+2016-09-03;Verschmelzung;RZSTAT2G132;38132;Raiffeisenbank Hatzendorf-Unterlamm eGen;RZSTAT2G071;38071;Raiffeisenbank Fehring-St.Anna am Aigen eGen;Bankenstammdaten 2016.xlsx
+2016-09-03;Verschmelzung;RZSTAT2G326;38326;Raiffeisenbank Riegersburg-Breitenfeld eGen;RZSTAT2G151;38151;Raiffeisenbank Ilz eGen;Bankenstammdaten 2016.xlsx
+2016-09-10;Verschmelzung;RLBBAT2E067;33067;Raiffeisenbank Oberschützen - Bernstein - Mariasdorf - Wiesfleck eGen;RLBBAT2E125;33125;Raiffeisenbezirksbank Oberwart eGen;Bankenstammdaten 2016.xlsx
+2016-09-14;Verschmelzung;RZSTAT2G261;38261;Raiffeisenbank Obdach-Weißkirchen eGen;RZSTAT2G368;38368;Raiffeisenbank Judenburg eGen;Bankenstammdaten 2016.xlsx
+2016-09-16;Verschmelzung;RZSTAT2G240;38240;Raiffeisenbank Oberes Mürztal eGen;RZSTAT2G186;38186;Raiffeisenbank Mittleres Mürztal eGen;Bankenstammdaten 2016.xlsx
+2016-09-16;Verschmelzung;RZSTAT2G240;38462;Raiffeisenbank Turnau-Aflenz-Etmißl eGen;RZSTAT2G186;38347;Raiffeisenbank St. Lorenzen im Mürztal eGen;Bankenstammdaten 2016.xlsx
+2016-09-17;Verschmelzung;RZOOAT2L157;34157;Raiffeisenbank Enns eGen;RZOOAT2L560;34560;Raiffeisenbank Region Sierning eGen;Bankenstammdaten 2016.xlsx
+2016-09-17;Verschmelzung;RZOOAT2L233;34233;Raiffeisenbank Kremsmünster eGen;RZOOAT2L380;34380;Raiffeisenbank Region Kirchdorf eGen;Bankenstammdaten 2016.xlsx
+2016-09-17;Verschmelzung;RZOOAT2L321;34321;Raiffeisenbank Molln-Leonstein eGen;RZOOAT2L380;34380;Raiffeisenbank Region Kirchdorf eGen;Bankenstammdaten 2016.xlsx
+2016-09-17;Verschmelzung;RZOOAT2L362;34362;Raiffeisenbank Nußbach eGen;RZOOAT2L380;34380;Raiffeisenbank Region Kirchdorf eGen;Bankenstammdaten 2016.xlsx
+2016-09-17;Verschmelzung;RZOOAT2L427;34427;Raiffeisenbank Pettenbach eGen;RZOOAT2L380;34380;Raiffeisenbank Region Kirchdorf eGen;Bankenstammdaten 2016.xlsx
+2016-09-17;Verschmelzung;RZOOAT2L430;34430;Raiffeisenbank Pichl bei Wels eGen;RZOOAT2L129;34129;Raiffeisenbank Gunskirchen eGen;Bankenstammdaten 2016.xlsx
+2016-09-17;Verschmelzung;RZOOAT2L481;34481;Raiffeisenbank Ried/Traunkreis eGen;RZOOAT2L380;34380;Raiffeisenbank Region Kirchdorf eGen;Bankenstammdaten 2016.xlsx
+2016-09-17;Verschmelzung;RZOOAT2L543;34543;Raiffeisenbank St. Ulrich-Steyr eGen;RZOOAT2L114;34114;Raiffeisenbank Region Steyr eGen;Bankenstammdaten 2016.xlsx
+2016-09-17;Verschmelzung;RZOOAT2L606;34606;Raiffeisenbank Schlierbach eGen;RZOOAT2L380;34380;Raiffeisenbank Region Kirchdorf eGen;Bankenstammdaten 2016.xlsx
+2016-09-22;Verschmelzung;RZKTAT2K465;39465;Raiffeisenbank St. Stefan im Lavanttal, reg.Gen.m.b.H.;RZKTAT2K481;39481;Raiffeisenbank St. Andrä-Wolfsberg reg.Gen.m.b.H.;Bankenstammdaten 2016.xlsx
+2016-09-22;Verschmelzung;RZKTAT2K505;39505;Raiffeisenkasse St. Urban, reg.Gen.m.b.H.;RZKTAT2K475;39475;Raiffeisen-Bezirksbank St. Veit a.d. Glan-Feldkirchen, reg.Gen.m.b.H.;Bankenstammdaten 2016.xlsx
+2016-09-23;Verschmelzung;RZSTAT2G053;38053;Raiffeisenbank Edelschrott eGen;RZSTAT2G487;38487;Raiffeisenbank Voitsberg eGen;Bankenstammdaten 2016.xlsx
+2016-09-23;Verschmelzung;RZTIAT22254;36254;Raiffeisen RegionalBank Fieberbrunn - St.Johann in Tirol eGen;RZTIAT22263;36263;RaiffeisenBank Kitzbühel eGen;Bankenstammdaten 2016.xlsx
+2016-09-23;Verschmelzung;RZTIAT22276;36276;Raiffeisenbank Mieminger Plateau eGen;RZTIAT22336;36336;Raiffeisen-Regionalbank Telfs eGen;Bankenstammdaten 2016.xlsx
+2016-10-04;Einbringung;VOENAT21XXX;43920;Volksbank Enns - St. Valentin eG;VBOEATWWNOM;47150;Volksbank Niederösterreich AG;Bankenstammdaten 2016.xlsx
+2016-10-04;Einbringung;VOETAT2102P;40850;Volksbank Ötscherland eG;VBOEATWWNOM;47150;Volksbank Niederösterreich AG;Bankenstammdaten 2016.xlsx
+2016-10-15;Verschmelzung;RVSAAT2S009;35009;Raiffeisenbank Berndorf-Seeham eGen;RVSAAT2S047;35047;Raiffeisenbank Salzburger Seenland eGen;Bankenstammdaten 2016.xlsx
+2016-10-15;Verschmelzung;RVSAAT2S050;35050;Raiffeisenbank Ramingstein-Thomatal eGen;RVSAAT2S063;35063;Raiffeisenbank Tamsweg eGen;Bankenstammdaten 2016.xlsx
+2016-10-15;Verschmelzung;VOBOAT21XXX;44480;Volksbank Oberndorf registrierte Genossenschaft mit beschränkter Haftung;VBOEATWWSAL;45010;Volksbank Salzburg eG;Bankenstammdaten 2016.xlsx
+2016-11-03;Einbringung;VBOEATWWWRN;44430;Volksbank Niederösterreich Süd eG;VBOEATWWXXX;43000;VOLKSBANK WIEN AG;Bankenstammdaten 2016.xlsx
+2016-11-12;Verschmelzung;RVSAAT2S013;35013;Raiffeisenbank Dienten eGen;RVSAAT2S003;35003;Raiffeisenbank Maria Alm-Hinterthal reg.Gen.m.b.H.;Bankenstammdaten 2016.xlsx
+2016-11-12;Verschmelzung;RVSAAT2S014;35014;Raiffeisenbank Elixhausen eGen;RVSAAT2S007;35007;Raiffeisenbank Anthering eGen;Bankenstammdaten 2016.xlsx
+2016-11-19;Einbringung;VOPIAT2102G;49220;Volksbank Südburgenland eG;VBOEATWWXXX;43000;VOLKSBANK WIEN AG;Bankenstammdaten 2016.xlsx
+2017-03-18;Verschmelzung;RZBHATWWXXX;30000;Raiffeisen Zentralbank Österreich AG;RZBAATWWXXX;31000;Raiffeisen Bank International AG;Bankenstammdaten 2017.xlsx
+2017-07-08;Verschmelzung;VBGOAT21XXX;40720;Volksbank Bad Goisern e. Gen.;VBOEATWWSAL;45010;Volksbank Salzburg eG;Bankenstammdaten 2017.xlsx
+2017-07-22;Verschmelzung;VOSSAT2102G;42740;Volksbank Steirisches Salzkammergut, reg.Gen.m.b.H.;VBOEATWWSAL;45010;Volksbank Salzburg eG;Bankenstammdaten 2017.xlsx
+2017-08-11;Verschmelzung;RZSTAT2G348;38348;Raiffeisenbank Trieben eGen;RZSTAT2G215;38215;Raiffeisenbank Liezen-Rottenmann-Trieben eGen;Bankenstammdaten 2017.xlsx
+2017-08-17;Einbringung;SVIEAT21XXX;46660;SPARDA-BANK AUSTRIA eGen;VBOEATWWXXX;43000;VOLKSBANK WIEN AG;Bankenstammdaten 2017.xlsx
+2017-08-22;Einbringung;VBOEATWWBHA;43180;Volksbank Bad Hall e.Gen.;VBWEAT2WXXX;44800;Volksbank Oberösterreich AG;Bankenstammdaten 2017.xlsx
+2017-09-05;Verschmelzung;RZSTAT2G266;38266;Raiffeisenbank Öblarn eGen;RZSTAT2G249;38249;Raiffeisenbank Steirisches Salzkammergut-Öblarn eGen;Bankenstammdaten 2017.xlsx
+2017-09-12;Verschmelzung;RLBBAT2E004;33004;Raiffeisenbank Apetlon eGen;RLBBAT2E033;33033;Raiffeisenbank Neusiedlersee-Seewinkel eGen;Bankenstammdaten 2017.xlsx
+2017-09-12;Verschmelzung;RLBBAT2E071;33071;Raiffeisenbank Pamhagen eGen;RLBBAT2E033;33033;Raiffeisenbank Neusiedlersee-Seewinkel eGen;Bankenstammdaten 2017.xlsx
+2017-09-13;Verschmelzung;RZSTAT2G131;38131;Raiffeisenbank Markt Hartmannsdorf eGen;RZSTAT2G497;38497;Raiffeisenbank Region Feldbach eGen;Bankenstammdaten 2017.xlsx
+2017-09-13;Verschmelzung;RZSTAT2G211;38211;Raiffeisenbank Ligist-St.Johann eGen;RZSTAT2G487;38487;Raiffeisenbank Lipizzanerheimat eGen;Bankenstammdaten 2017.xlsx
+2017-09-13;Verschmelzung;RZSTAT2G235;38235;Raiffeisenbank Mooskirchen-Söding eGen;RZSTAT2G487;38487;Raiffeisenbank Lipizzanerheimat eGen;Bankenstammdaten 2017.xlsx
+2017-09-14;Verschmelzung;RZSTAT2G335;38335;Raiffeisenbank St. Georgen a. d. Stiefing eGen;RZSTAT2G170;38170;Raiffeisenbank Heiligenkreuz-Kirchbach -St. Georgen eGen;Bankenstammdaten 2017.xlsx
+2017-09-20;Verschmelzung;RLBBAT2E085;33085;Raiffeisenbank Freistadt Rust eGen;RLBBAT2E055;33055;Raiffeisenbank Rust-Mörbisch eGen;Bankenstammdaten 2017.xlsx
+2017-09-23;Verschmelzung;HYINAT22XXX;53100;HYPO NOE Gruppe Bank AG;HYPNATWWXXX;53000;HYPO NOE Landesbank für Niederösterreich und Wien AG;Bankenstammdaten 2017.xlsx
+2017-10-03;Einbringung;VBOEATWWAPO;44220;Österreichische Apothekerbank eG;BWFBATW1XXX;18130;Österreichische Ärzte- und Apothekerbank AG;Bankenstammdaten 2017.xlsx
+2017-10-04;Verschmelzung;RZKTAT2K305;39305;Raiffeisenbank Fürnitz, reg.Gen.m.b.H.;RZKTAT2K257;39257;Raiffeisenbank Arnoldstein-Fürnitz eG;Bankenstammdaten 2017.xlsx
+2017-10-04;Verschmelzung;RZKTAT2K355;39355;Raiffeisenbank Keutschach-Maria Wörth, e. Gen. m.b.H.;RZKTAT2K390;39390;Raiffeisenbank Region Wörthersee eG;Bankenstammdaten 2017.xlsx
+2017-10-06;Verschmelzung;RZTIAT22201;36201;Raiffeisenbank Achenkirch und Umgebung eGen;RZTIAT22218;36218;Raiffeisen Regionalbank Achensee eGen;Bankenstammdaten 2017.xlsx
+2017-10-06;Verschmelzung;RZTIAT22213;36213;Raiffeisenbank Brandenberg eGen;RZTIAT22358;36358;Raiffeisen Bezirksbank Kufstein eGen;Bankenstammdaten 2017.xlsx
+2017-10-06;Verschmelzung;RZTIAT22249;36249;Raiffeisenbank Jenbach - Wiesing eGen;RZTIAT22218;36218;Raiffeisen Regionalbank Achensee eGen;Bankenstammdaten 2017.xlsx
+2017-10-06;Verschmelzung;RZTIAT22303;36303;Raiffeisenbank Reith im Alpbachtal eGen;RZTIAT22203;36203;Raiffeisenbank Alpbachtal eGen;Bankenstammdaten 2017.xlsx
+2017-10-06;Verschmelzung;RZTIAT22345;36345;Raiffeisenbank Vils und Umgebung eGen;RBRTAT22XXX;36990;Raiffeisenbank Reutte reg.Gen.m.b.H.;Bankenstammdaten 2017.xlsx
+2017-10-07;Verschmelzung;RVSAAT2S011;35011;Raiffeisenbank Bramberg eGen;RVSAAT2S039;35039;Raiffeisenbank Oberpinzgau eGen;Bankenstammdaten 2017.xlsx
+2017-10-07;Verschmelzung;RVSAAT2S028;35028;Raiffeisenbank Krimml reg.Gen.m.b.H.;RVSAAT2S039;35039;Raiffeisenbank Oberpinzgau eGen;Bankenstammdaten 2017.xlsx
+2017-10-07;Verschmelzung;RVSAAT2S042;35042;Raiffeisenbank Markt Neukirchen eGen;RVSAAT2S039;35039;Raiffeisenbank Oberpinzgau eGen;Bankenstammdaten 2017.xlsx
+2017-10-07;Verschmelzung;RVSAAT2S068;35068;Raiffeisenbank Uttendorf eGen;RVSAAT2S039;35039;Raiffeisenbank Oberpinzgau eGen;Bankenstammdaten 2017.xlsx
+2017-10-07;Verschmelzung;RVSAAT2S070;35070;Raiffeisenbank Wald reg.Gen.m.b.H.;RVSAAT2S039;35039;Raiffeisenbank Oberpinzgau eGen;Bankenstammdaten 2017.xlsx
+2017-10-07;Verschmelzung;RZOOAT2L126;34126;Raiffeisenbank Großraming eGen;RZOOAT2L080;34080;Raiffeisenbank Ennstal eGen (übernehmendes KI);Bankenstammdaten 2017.xlsx
+2017-10-07;Verschmelzung;RZOOAT2L400;34400;Raiffeisenbank Ottnang-Wolfsegg eGen;RZOOAT2L630;34630;Raiffeisenbank Region Schwanenstadt eGen;Bankenstammdaten 2017.xlsx
+2017-10-07;Verschmelzung;RZOOAT2L661;34661;Raiffeisenbank Tarsdorf eGen;RZOOAT2L060;34060;Raiffeisenbank Region Braunau eGen;Bankenstammdaten 2017.xlsx
+2017-10-17;Verschmelzung;RLNWATWW642;32642;Raiffeisenbank Piestingtal eGen;RLNWATWWASP;32865;Raiffeisenbank Schneebergland eGen;Bankenstammdaten 2017.xlsx
+2017-10-17;Verschmelzung;RLNWATWWKIG;32374;Raiffeisenkasse Kirchschlag in der Buckligen Welt eGen;RLNWATWWASP;32195;Raiffeisenbank NÖ-Süd Alpin eGen;Bankenstammdaten 2017.xlsx
+2017-10-17;Verschmelzung;RVVGAT2B424;37424;RAIFFEISENBANK FRASTANZ-SATTEINS reg.Gen.m.b.H.;RVVGAT2B458;37458;RAIFFEISENBANK im Walgau eGen;Bankenstammdaten 2017.xlsx
+2017-10-24;Verschmelzung;TIKAAT21XXX;76247;Tirolinvest Kapitalanlagegesellschaft m.b.H.;ERSAATW1XXX;76260;ERSTE-SPARINVEST Kapitalanlagegesellschaft m.b.H.;Bankenstammdaten 2017.xlsx
+2018-06-20;Einbringung;WVOHAT21XXX;43600;Waldviertler Volksbank Horn reg. Gen.m.b.H.;VBOEATWWXXX;43000;VOLKSBANK WIEN AG;Bankenstammdaten 2018.xlsx
+2018-07-28;Verschmelzung;OEEXATW1XXX;19800;Österreichischer Exportfonds GmbH;OEKOATWWXXX;10000;Oesterreichische Kontrollbank Aktiengesellschaft;Bankenstammdaten 2018.xlsx
+2018-09-08;Verschmelzung;RZSTAT2G292;38292;Raiffeisenbank Preding-Hengsberg-St. Nikolai i. S. eGen;RZSTAT2G499;38499;Raiffeisenbank Wildon-Lebring eGen;Bankenstammdaten 2018.xlsx
+2018-09-08;Verschmelzung;RZSTAT2G375;38375;Raiffeisenbank Schilcherland eGen;RZSTAT2G043;38043;Raiffeisenbank Deutschlandsberg eGen;Bankenstammdaten 2018.xlsx
+2018-09-13;Verschmelzung;RVVGAT2B439;37439;RAIFFEISENBANK LEIBLACHTAL reg. Gen.m.b.H.;RVVGAT2B431;37431;Raiffeisenbank am Bodensee reg.Gen.m.b.H.;Bankenstammdaten 2018.xlsx
+2018-09-14;Verschmelzung;RVVGAT2B445;37445;Raiffeisenbank Langen-Thal registrierte Genossenschaft mit beschränkter Haftung;RVVGAT2B474;37474;Raiffeisenbank Weissachtal eGen;Bankenstammdaten 2018.xlsx
+2018-09-14;Verschmelzung;RZSTAT2G481;38481;Raiffeisenbank Schladming-Ramsau-Haus eGen;RZSTAT2G113;38113;Raiffeisenbank Gröbming eGen;Bankenstammdaten 2018.xlsx
+2018-09-22;Verschmelzung;RZSTAT2G026;38026;Raiffeisenbank Breitenau eGen;RZSTAT2G282;38282;Raiffeisenbank Passail eGen;Bankenstammdaten 2018.xlsx
+2018-09-28;Verschmelzung;LILAATWWXXX;19450;Liechtensteinische Landesbank (Oesterreich) AG;COPRATWWXXX;76520;SEMPER CONSTANTIA PRIVATBANK AG;Bankenstammdaten 2018.xlsx
+2018-10-09;Verschmelzung;RLNWATW1615;32615;Raiffeisenbank Ottenschlag-Martinsberg eGen;RLNWATWWZWE;32990;Raiffeisenbank Region Waldviertel Mitte eGen;Bankenstammdaten 2018.xlsx
+2018-10-09;Verschmelzung;RLNWATWWASC;32033;Raiffeisenbank im Mostviertel Aschbach eGen;RLNWATWWAMS;32025;Raiffeisenbank Region Amstetten eGen;Bankenstammdaten 2018.xlsx
+2018-10-10;Verschmelzung;RZKTAT2K383;39383;Raiffeisenbank Finkenstein - Faaker See, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K496;39496;Raiffeisen Bank Villach registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten 2018.xlsx
+2018-10-10;Verschmelzung;RZKTAT2K407;39407;Raiffeisenbank Metnitz und Umgebung registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K475;39475;Raiffeisen-Bezirksbank St. Veit a.d. Glan-Feldkirchen, registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten 2018.xlsx
+2018-10-12;Verschmelzung;RLBBAT2E124;33124;Raiffeisenbezirksbank Mattersburg eGen;RLBBAT2E065;33065;Raiffeisenbezirksbank Oberpullendorf eGen;Bankenstammdaten 2018.xlsx
+2018-10-12;Verschmelzung;RZKTAT2K358;39358;RBB AG;RZKTAT2KXXX;39000;Raiffeisenlandesbank Kärnten - Rechenzentrum und Revisionsverband, registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten 2018.xlsx
+2018-10-13;Verschmelzung;RVSAAT2S008;35008;Raiffeisenbank Bergheim eGen;RVSAAT2S015;35015;Raiffeisenbank Flachgau-Mitte eGen;Bankenstammdaten 2018.xlsx
+2018-10-13;Verschmelzung;RVSAAT2S023;35023;Raiffeisenkasse Hallwang eGen;RVSAAT2S015;35015;Raiffeisenbank Flachgau-Mitte eGen;Bankenstammdaten 2018.xlsx
+2018-10-13;Verschmelzung;RVSAAT2S036;35036;Raiffeisenbank Mariapfarr eGen;RVSAAT2S063;35063;Raiffeisenbank Lungau eGen;Bankenstammdaten 2018.xlsx
+2018-10-13;Verschmelzung;RVSAAT2S037;35037;Raiffeisenbank Mauterndorf-Tweng-Obertauern eGen;RVSAAT2S063;35063;Raiffeisenbank Lungau eGen;Bankenstammdaten 2018.xlsx
+2018-10-13;Verschmelzung;RVSAAT2S061;35061;Raiffeisenbank St.Michael - Oberlungau eGen;RVSAAT2S063;35063;Raiffeisenbank Lungau eGen;Bankenstammdaten 2018.xlsx
+2018-10-19;Verschmelzung;RZTIAT22275;36275;Raiffeisenkasse Mieders-Schönberg reg. Gen.m.b.H.;RZTIAT22285;36285;Raiffeisenbank Neustift-Mieders-Schönberg im Stubaital eGen;Bankenstammdaten 2018.xlsx
+2018-10-20;Verschmelzung;RZOOAT2L361;34361;Raiffeisenbank Niederwaldkirchen eGen;RZOOAT2L300;34300;Raiffeisenbank Region Neufelden eGen;Bankenstammdaten 2018.xlsx
+2018-10-20;Verschmelzung;RZOOAT2L535;34535;Raiffeisenbank St. Martin i.M.-Kleinzell eGen;RZOOAT2L300;34300;Raiffeisenbank Region Neufelden eGen;Bankenstammdaten 2018.xlsx
+2018-11-03;Verschmelzung;ERSAATW1XXX;76260;ERSTE-SPARINVEST Kapitalanlagegesellschaft m.b.H.;EAMHATWWXXX;76263;Erste Asset Management GmbH;Bankenstammdaten 2018.xlsx
+2019-09-11;Verschmelzung;RZSTAT2G373;38373;Raiffeisenbank St.Stefan-Kraubath eGen;RZSTAT2G227;38227;Raiffeisenbank Liesingtal eGen;Bankenstammdaten 2019.xlsx
+2019-09-13;Verschmelzung;RZTIAT22360;36360;Raiffeisenbank Zell am Ziller und Umgebung eGen;RZTIAT22229;36229;Raiffeisenbank im Vorderen Zillertal, Fügen, Fügenberg, Kaltenbach, Ried und Uderns eGen NEU: Raiffeisen Regionalbank Fügen-Kaltenbach-Zell eGen;Bankenstammdaten 2019.xlsx
+2019-09-14;Verschmelzung;RZOOAT2L160;34160;Raiffeisenbank Helfenberg - St. Stefan a.W. eGen;RZOOAT2L410;34410;Raiffeisenbank Region Rohrbach eGen;Bankenstammdaten 2019.xlsx
+2019-09-14;Verschmelzung;RZOOAT2L161;34161;Raiffeisenbank Hellmonsödt eGen;RZOOAT2L111;34111;Raiffeisenbank Region Gallneukirchen eGen;Bankenstammdaten 2019.xlsx
+2019-09-14;Verschmelzung;RZOOAT2L420;34420;Raiffeisenbank Pabneukirchen eGen;RZOOAT2L330;34330;Raiffeisenbank Muehlviertler Alm eGen;Bankenstammdaten 2019.xlsx
+2019-09-14;Verschmelzung;RZOOAT2L475;34475;Raiffeisenbank Reichenau eGen;RZOOAT2L111;34111;Raiffeisenbank Region Gallneukirchen eGen;Bankenstammdaten 2019.xlsx
+2019-09-14;Verschmelzung;RZOOAT2L637;34637;Raiffeisenbank Steyregg eGen;RZOOAT2L777;34777;Raiffeisenbank Perg eGen;Bankenstammdaten 2019.xlsx
+2019-09-14;Verschmelzung;RZSTAT2G118;38118;Raiffeisenbank Groß St. Florian-Wettmannstätten eGen;RZSTAT2G102;38102;Raiffeisenbank Gleinstätten-Leutschach eGen;Bankenstammdaten 2019.xlsx
+2019-09-14;Verschmelzung;RZSTAT2G411;38411;Raiffeisenbank Thermenland eGen;RZSTAT2G403;38403;Raiffeisenbank Hartberg eGen;Bankenstammdaten 2019.xlsx
+2019-09-17;Verschmelzung;RLNWATW1982;32982;Raiffeisenkasse Ziersdorf reg.Gen.m.b.H.;RLNWATW1322;32322;Raiffeisenbank Hollabrunn eGen;Bankenstammdaten 2019.xlsx
+2019-09-17;Verschmelzung;RLNWATWW769;32769;Raiffeisenbank Herzogenburg-Kapelln eGen;RLNWATWWOBG;32585;Raiffeisenbank Region St. Pölten eGen;Bankenstammdaten 2019.xlsx
+2019-09-17;Verschmelzung;RLNWATWWBGA;32227;Raiffeisenbank Bernhardsthal-Großkrut-Altlichtenwarth eGen;RLNWATWWZDF;32985;Raiffeisenbank Weinviertel Nordost;Bankenstammdaten 2019.xlsx
+2019-09-21;Verschmelzung;RLBBAT2E054;33054;Raiffeisenbank Mönchhof eGen;RLBBAT2E116;33116;Raiffeisenbank Frauenkirchen-Podersdorf am See eGen;Bankenstammdaten 2019.xlsx
+2019-10-16;Verschmelzung;RZKTAT2K254;39254;Raiffeisenbank Sirnitz-Himmelberg-Deutsch-Griffen, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K475;39475;Raiffeisen-Bezirksbank St. Veit a.d. Glan-Feldkirchen, registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten 2019.xlsx
+2019-10-16;Verschmelzung;RZKTAT2K436;39436;Raiffeisenbank Mittleres Mölltal, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K412;39412;Raiffeisen Bank Lurnfeld-Reißeck registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten 2019.xlsx
+2019-10-16;Verschmelzung;RZKTAT2K461;39461;Raiffeisenbank Reichenau-Gnesau, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K457;39457;Raiffeisenbank Radenthein-Bad Kleinkirchheim registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten 2019.xlsx
+2019-10-19;Verschmelzung;RVSAAT2S024;35024;Raiffeisenbank Henndorf am Wallersee eGen;RVSAAT2S021;35021;Raiffeisenbank Wallersee eGen;Bankenstammdaten 2019.xlsx
+2019-10-19;Verschmelzung;RVSAAT2S054;35054;Raiffeisenbank Salzburg Maxglan-Siezenheim eGen;RVSAAT2S034;35034;Raiffeisenbank Salzburg Liefering-Maxglan-Siezenheim eGen;Bankenstammdaten 2019.xlsx
+2019-10-19;Verschmelzung;RVSAAT2S058;35058;Raiffeisenbank St. Koloman reg.Gen.m.b.H.;RVSAAT2S029;35029;Raiffeisenkasse Kuchl reg.Gen.m.b.H.;Bankenstammdaten 2019.xlsx
+2020-03-28;Verschmelzung;EASYATW1XXX;14200;easybank AG;BAWAATWWXXX;14000;BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft;Bankenstammdaten-2020.xlsx
+2020-07-03;Verschmelzung;KRECAT2GXXX;19520;Bankhaus Krentschker & Co. Aktiengesellschaft;STSPAT2GXXX;20815;Steiermärkische Bank und Sparkassen Aktiengesellschaft;Bankenstammdaten-2020.xlsx
+2020-09-04;Verschmelzung;RZSTAT2G223;38223;Raiffeisenbank Graz-Mariatrost eGen;RZSTAT2G377;38377;Raiffeisenbank Graz-Andritz eGen.;Bankenstammdaten-2020.xlsx
+2020-09-05;Verschmelzung;RZSTAT2G122;38122;Raiffeisenbank Großwilfersdorf eGen;RZSTAT2G077;38077;Raiffeisenbank Fürstenfeld eGen;Bankenstammdaten-2020.xlsx
+2020-09-08;Verschmelzung;RZSTAT2G112;38112;Raiffeisenbank Gratwein eGen;RZSTAT2G138;38138;Raiffeisenbank Hitzendorf-Rein eGen;Bankenstammdaten-2020.xlsx
+2020-09-09;Verschmelzung;RZSTAT2G041;38041;Raiffeienbank Wechselland e Gen;RZSTAT2G023;38023;Raiffeisenbank Pöllau-Birkfeld eGen;Bankenstammdaten-2020.xlsx
+2020-09-09;Verschmelzung;RZSTAT2G108;38108;Raiffeisenbank Nördliche Oststeiermark eGen;RZSTAT2G023;38023;Raiffeisenbank Pöllau-Birkfeld eGen;Bankenstammdaten-2020.xlsx
+2020-09-11;Verschmelzung;RZTIAT22306;36306;Raiffeisenbank Ried in Tirol Fendels-Tösens und Umgebung registrierte Genossenschaft mit beschränkter Haftung;RZTIAT22315;36315;Raiffeisenbank Serfaus-Fiss eGen;Bankenstammdaten-2020.xlsx
+2020-09-11;Verschmelzung;RZTIAT22367;36367;Raiffeisenbank Defereggental eGen;RZTIAT22378;36378;Raiffeisenbank Matrei in Osttirol, Virgen-Prägraten-Kals am Großglockner reg.Gen.m.b.H.;Bankenstammdaten-2020.xlsx
+2020-09-18;Verschmelzung;RLBBAT2E031;33031;Raiffeisenbank Horitschon und Umgebung eGen;RLBBAT2E010;33010;Raiffeisenbank Mittelburgenland Ost eGen;Bankenstammdaten-2020.xlsx
+2020-09-18;Verschmelzung;RLBBAT2E041;33041;Raiffeisenbank Königsdorf eGen;RLBBAT2E034;33034;Raiffeisenbezirksbank Jennersdorf eGen;Bankenstammdaten-2020.xlsx
+2020-09-18;Verschmelzung;RLBBAT2E058;33058;Raiffeisenbank Neckenmarkt eGen;RLBBAT2E010;33010;Raiffeisenbank Mittelburgenland Ost eGen;Bankenstammdaten-2020.xlsx
+2020-09-26;Verschmelzung;RVVGAT2B429;37429;Raiffeisenbank amKumma eGen;RVVGAT2B422;37422;Raiffeisenbank Feldkirch, registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2020.xlsx
+2020-09-26;Verschmelzung;RVVGAT2B461;37461;Raiffeisenbank Rankweil registrierte Genossenschaft mit beschränkter Haftung;RVVGAT2B422;37422;Raiffeisenbank Feldkirch, registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2020.xlsx
+2020-09-29;Verschmelzung;VOHGATW1XXX;47050;IMMO-BANK Aktiengesellschaft;BAWOATW1XXX;19750;BAWAG P.S.K. Wohnbaubank Aktiengesellschaft (übernehmendes Institut);Bankenstammdaten-2020.xlsx
+2020-10-13;Verschmelzung;RLNWATW1242;32242;Raiffeisenkasse Großweikersdorf-Wiesendorf-Ruppersthal eGen;RLNWATW1002;32202;Raiffeisenbank Region Wagram eGen;Bankenstammdaten-2020.xlsx
+2020-10-13;Verschmelzung;RLNWATW1497;32497;Raiffeisenbank Michelhausen eGen;RLNWATW1880;32880;Raiffeisenbank Tulln eGen;Bankenstammdaten-2020.xlsx
+2020-10-13;Verschmelzung;RLNWATWWGUE;32247;Raiffeisenkasse Günselsdorf eGen;RLNWATWWBAD;32045;Raiffeisenbank Region Baden eGen;Bankenstammdaten-2020.xlsx
+2020-10-13;Verschmelzung;RLNWATWWWEB;32930;Raiffeisenbank Oberes Triestingtal eGen;RLNWATWWBAD;32045;Raiffeisenbank Region Baden eGen;Bankenstammdaten-2020.xlsx
+2020-10-15;Verschmelzung;RZKTAT2K400;39400;Raiffeisenbank Maltatal, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K464;39464;Raiffeisenbank Liesertal, registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2020.xlsx
+2020-10-15;Verschmelzung;RZKTAT2K404;39404;Raiffeisenbank Maria Saal registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K442;39442;Raiffeisenbank Drautal registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2020.xlsx
+2020-10-15;Verschmelzung;RZKTAT2K431;39431;Raiffeisenbank Oberdrauburg, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K561;39561;Raiffeisenbank Oberes Mölltal, registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2020.xlsx
+2020-10-17;Verschmelzung;RVSAAT2S003;35003;Raiffeisenbank Hochkoenig eGen;RVSAAT2S053;35053;Raiffeisenbank Saalfelden registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2020.xlsx
+2020-10-17;Verschmelzung;RVSAAT2S031;35031;Raiffeisenbank Leogang eGen;RVSAAT2S053;35053;Raiffeisenbank Saalfelden registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2020.xlsx
+2020-10-17;Verschmelzung;RVSAAT2S035;35035;Raiffeisenbank Maishofen eGen;RVSAAT2S053;35053;Raiffeisenbank Saalfelden registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2020.xlsx
+2020-10-17;Verschmelzung;RVSAAT2S043;35043;Raiffeisenbank Niedernsill eGen;RVSAAT2S012;35012;Raiffeisenbank Bruck-Fusch-Kaprun eGen;Bankenstammdaten-2020.xlsx
+2020-10-17;Verschmelzung;RVSAAT2S045;35045;Raiffeisenbank Oberalm-Puch registrierte Genossenschaft mit beschränkter Haftung;RVSAAT2S022;35022;Raiffeisenbank Hallein eGen;Bankenstammdaten-2020.xlsx
+2020-10-17;Verschmelzung;RVSAAT2S057;35057;Raiffeisenbank St. Johann im Pongau registrierte Genossenschaft mit beschränkter Haftung;RVSAAT2S069;35069;Raiffeisenbank Wagrain-Kleinarl eGen;Bankenstammdaten-2020.xlsx
+2020-10-21;Verschmelzung;RVSAAT2S048;35048;Raiffeisenbank Piesendorf registrierte Genossenschaft mit beschränkter Haftung;RVSAAT2S012;35012;Raiffeisenbank Bruck-Fusch-Kaprun eGen (=üernehmendes KI);Bankenstammdaten-2020.xlsx
+2021-07-16;Verschmelzung;RLBBAT2E034;33034;Raiffeisenbezirksbank Jennersdorf eGen;RLBBAT2E027;33027;Raiffeisenbezirksbank Güssing eGen;Bankenstammdaten-2021.xlsx
+2021-07-27;Verschmelzung;RLBBAT2E055;33055;Raiffeisenbank Rust-Moerbisch eGen;RLBBAT2E012;33012;Neusiedlersee-Hügelland eGen;Bankenstammdaten-2021.xlsx
+2021-08-28;Verschmelzung;HYSTAT2GXXX;56000;Landes-Hypothekenbank Steiermark Aktiengesellschaft;RZSTAT2GXXX;38000;Raiffeisen-Landesbank Steiermark AG;Bankenstammdaten-2021.xlsx
+2021-09-10;Verschmelzung;SLHYAT2SXXX;55000;SALZBURGER LANDES-HYPOTHEKENBANK AKTIENGESELLSCHAFT;RZOOAT2LXXX;34000;Raiffeisenlandesbank Oberösterreich Aktiengesellschaft;Bankenstammdaten-2021.xlsx
+2021-09-24;Verschmelzung;RSBUAT2KXXX;19600;CAPITAL BANK - GRAWE GRUPPE AG;BSSWATWWXXX;19190;Bankhaus Schelhammer & Schattera Aktiengesellschaft;Bankenstammdaten-2021.xlsx
+2021-10-09;Verschmelzung;RZTIAT22230;36230;Raiffeisenbank Fulpmes-Telfes im Stubai eGen;RZTIAT22329;36329;Raiffeisenbank Wipptal eGen;Bankenstammdaten-2021.xlsx
+2021-10-09;Verschmelzung;RZTIAT22272;36272;Raiffeisenbank Buch, Gallzein und Strass registrierte Genossenschaft mit beschränkter Haftung;RZTIAT22322;36322;Raiffeisen Regionalbank Schwaz eGen;Bankenstammdaten-2021.xlsx
+2021-10-09;Verschmelzung;RZTIAT22279;36279;Raiffeisenbank Münster eGen;RZTIAT22267;36267;Raiffeisenbank Kundl eGen;Bankenstammdaten-2021.xlsx
+2021-10-09;Verschmelzung;RZTIAT22337;36337;Raiffeisenbank Thaur eGen;RZTIAT22200;36200;Raiffeisenbank Absam eGen;Bankenstammdaten-2021.xlsx
+2021-10-09;Verschmelzung;RZTIAT22359;36359;Raiffeisenbank Oberland eGen;RBRTAT22XXX;36990;Raiffeisenbank Reutte registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2021.xlsx
+2021-10-12;Verschmelzung;RZSTAT2G285;38285;Raiffeisenbank Pischelsdorf-Stubenberg eGen;RZSTAT2G103;38103;Raiffeisenbank Region Gleisdorf eGen;Bankenstammdaten-2021.xlsx
+2021-10-16;Verschmelzung;RVSAAT2S010;35010;Raiffeisenbank Bischofshofen eGen;RVSAAT2S055;35055;Raiffeisenbank St. Veit-Schwarzach-Goldegg registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2021.xlsx
+2021-10-16;Verschmelzung;RVSAAT2S025;35025;Raiffeisenbank Hof-Koppl-Ebenau eGen;RVSAAT2S065;35065;Raiffeisenbank Thalgau eGen;Bankenstammdaten-2021.xlsx
+2021-10-16;Verschmelzung;RVSAAT2S038;35038;Raiffeisenbank Michaelbeuern eGen;RVSAAT2S030;35030;Raiffeisenbank Lamprechtshausen-Buermoos eGen;Bankenstammdaten-2021.xlsx
+2021-10-16;Verschmelzung;RVSAAT2S044;35044;Raiffeisenbank Nussdorf eGen;RVSAAT2S030;35030;Raiffeisenbank Lamprechtshausen-Buermoos eGen;Bankenstammdaten-2021.xlsx
+2021-10-16;Verschmelzung;RVSAAT2S046;35046;Raiffeisenbank St.Georgen eGen;RVSAAT2S030;35030;Raiffeisenbank Lamprechtshausen-Buermoos eGen;Bankenstammdaten-2021.xlsx
+2021-10-19;Verschmelzung;RLNWATW1647;32647;Raiffeisenbank Pittental/Bucklige Welt eGen;RLNWATWWASP;32195;Raiffeisenbank NÖ-Süd Alpin eGen;Bankenstammdaten-2021.xlsx
+2021-10-19;Verschmelzung;RLNWATW1940;32940;Raiffeisenkasse Wiesmath-Hochwolkersdorf eGen;RLNWATWWWRN;32937;Raiffeisenregionalbank Wiener Neustadt eGen;Bankenstammdaten-2021.xlsx
+2021-10-19;Verschmelzung;RLNWATWWPOY;32663;Raiffeisenkasse Poysdorf eGen;RLNWATWWMIB;32501;Raiffeisenbank im Weinviertel eGen;Bankenstammdaten-2021.xlsx
+2022-08-18;Verschmelzung;RZOOAT2L438;34438;Raiffeisenbank Pramet eGen;RZOOAT2L081;34081;Raiffeisenbank Eberschwang eGen;Bankenstammdaten-2022.xlsx
+2022-09-06;Verschmelzung;RLNWATWWAUE;32039;Raiffeisenbank Auersthal-Bockfließ-Groß Schweinbarth eGen;RLNWATWWWDF;32951;Raiffeisenbank Wolkersdorf eGen;Bankenstammdaten-2022.xlsx
+2022-09-06;Verschmelzung;RLNWATWWNSM;32865;Raiffeisenbank Schneebergland eGen;RLNWATWWWRN;32937;Raiffeisenbank Wiener Neustadt eGen;Bankenstammdaten-2022.xlsx
+2022-09-07;Verschmelzung;RLBBAT2E048;33048;Raiffeisenbank Lutzmannsburg - Frankenau eGen;RLBBAT2E010;33010;Raiffeisenbank Region Deutschkreutz-Horitschon eGen;Bankenstammdaten-2022.xlsx
+2022-09-07;Verschmelzung;RZOOAT2L284;34284;Raiffeisenbank Lohnsburg eGen;RZOOAT2L450;34450;Raiffeisenbank Region Ried i.I. eGen;Bankenstammdaten-2022.xlsx
+2022-09-07;Verschmelzung;RZOOAT2L735;34735;Raiffeisenbank Waldzell eGen;RZOOAT2L450;34450;Raiffeisenbank Region Ried i.I. eGen;Bankenstammdaten-2022.xlsx
+2022-09-10;Verschmelzung;RZOOAT2L170;34170;Raiffeisenbank Hörsching-Thening eGen;RZOOAT2L276;34276;Raiffeisenbank Leonding eGen;Bankenstammdaten-2022.xlsx
+2022-09-10;Verschmelzung;RZOOAT2L613;34613;Raiffeisenbank Schwertberg eGen;RZOOAT2L460;34460;Raiffeisenbank Region Pregarten eGen;Bankenstammdaten-2022.xlsx
+2022-09-13;Verschmelzung;RZSTAT2G238;38238;Raiffeisenbank Murau eGen;RZSTAT2G402;38402;Raiffeisenbank Neumarkt-Oberwölz eGen;Bankenstammdaten-2022.xlsx
+2022-09-16;Verschmelzung;RZSTAT2G374;38374;Raiffeisenbank St. Stefan-Jagerberg-Wolfsberg eGen;RZSTAT2G075;38075;Raiffeisenbank Mittleres Raabtal eGen;Bankenstammdaten-2022.xlsx
+2022-09-24;Verschmelzung;RZTIAT22209;36209;Raiffeisenbank Westliches Mittelgebirge eGen;RZTIAT22336;36336;Raiffeisenbank Tirol Mitte West eGen;Bankenstammdaten-2022.xlsx
+2022-09-24;Verschmelzung;RZTIAT22220;36220;Raiffeisenbank Oberlechtal eGen;RBRTAT22XXX;36990;Raiffeisenbank Oberland-Reutte eGen;Bankenstammdaten-2022.xlsx
+2022-09-24;Verschmelzung;RZTIAT22252;36252;Raiffeisenbank St. Anton am Arlberg eGen;RZTIAT22248;36248;Raiffeisenbank Paznaun eGen;Bankenstammdaten-2022.xlsx
+2022-09-24;Verschmelzung;RZTIAT22260;36260;Raiffeisenbank Kematen eGen;RZTIAT22336;36336;Raiffeisenbank Tirol Mitte West eGen;Bankenstammdaten-2022.xlsx
+2022-09-24;Verschmelzung;RZTIAT22269;36269;Raiffeisenbank Langkampfen eGen;RZTIAT22339;36339;Raiffeisenbank Thiersee eGen;Bankenstammdaten-2022.xlsx
+2022-09-24;Verschmelzung;RZTIAT22318;36318;Raiffeisenbank Söll - Scheffau registrierte Genossenschaft mit beschränkter Haftung;RZTIAT22245;36245;Raiffeisenbank Hopfgarten im Brixental eGen;Bankenstammdaten-2022.xlsx
+2022-09-24;Verschmelzung;RZTIAT22354;36354;Raiffeisenbank Westendorf eGen;RZTIAT22245;36245;Raiffeisenbank Hopfgarten im Brixental eGen;Bankenstammdaten-2022.xlsx
+2022-10-12;Verschmelzung;RZKTAT2K255;39255;Raiffeisenbank Althofen - Guttaring, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K511;39511;Raiffeisenbank Gurktal eGen;Bankenstammdaten-2022.xlsx
+2022-10-12;Verschmelzung;RZKTAT2K340;39340;Raiffeisenbank Hüttenberg - Wieting, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K511;39511;Raiffeisenbank Gurktal eGen;Bankenstammdaten-2022.xlsx
+2022-10-12;Verschmelzung;RZKTAT2K384;39384;Raiffeisen Regionalbank Längsee-Hochosterwitz eGen;RZKTAT2K511;39511;Raiffeisenbank Gurktal eGen;Bankenstammdaten-2022.xlsx
+2022-10-15;Verschmelzung;RVSAAT2S005;35005;Raiffeisenbank Anif-Niederalm eGen;RVSAAT2S018;35018;Raiffeisenbank Grödig eGen;Bankenstammdaten-2022.xlsx
+2022-10-15;Verschmelzung;RVSAAT2S006;35006;Raiffeisenbank Annaberg-Lungötz registrierte Genossenschaft mit beschränkter Haftung;RVSAAT2S001;35001;Raiffeisenbank Abtenau-Rußbach registrierte Genossenschaft mit beschränkter Haftung;Bankenstammdaten-2022.xlsx
+2022-10-15;Verschmelzung;RVSAAT2S072;35072;Raiffeisenkasse Werfen registrierte Genossenschaft mit beschränkter Haftung;RVSAAT2S055;35055;Raiffeisenbank Pongau Mitte eGen;Bankenstammdaten-2022.xlsx
+2023-07-26;Verschmelzung;RVVGAT2B405;37405;Raiffeisenbank Au eGen;RVVGAT2B423;37423;Raiffeisenbank Mittelbregenzerwald eGen;bankenstammdaten-2023.xlsx
+2023-09-09;Verschmelzung;RZOOAT2L383;34383;Raiffeisenbank Mittleres Rodltal eGen;RZOOAT2L135;34135;Raiffeisenbank Gramastetten eGen;bankenstammdaten-2023.xlsx
+2023-09-09;Verschmelzung;RZOOAT2L521;34521;Raiffeisenbank St. Agatha eGen;RZOOAT2L442;34442;Raiffeisenbank Peuerbach eGen;bankenstammdaten-2023.xlsx
+2023-09-09;Verschmelzung;RZTIAT22207;36207;Raiffeisenbank Arzl im Pitztal und Imsterberg registrierte Genossenschaft mit beschränkter Haftung;RZTIAT22353;36353;Raiffeisenbank Pitztal eGen;bankenstammdaten-2023.xlsx
+2023-09-09;Verschmelzung;RZTIAT22223;36223;Raiffeisenbank Erl eGen;RZTIAT22358;36358;Raiffeisen Bezirksbank Kufstein eGen;bankenstammdaten-2023.xlsx
+2023-09-09;Verschmelzung;RZTIAT22240;36240;Raiffeisenkasse Hart eGen;RZTIAT22241;36241;Raiffeisenbank Hippach und Umgebung eGen;bankenstammdaten-2023.xlsx
+2023-09-09;Verschmelzung;RZTIAT22262;36262;Raiffeisenbank Kirchdorf Tirol registrierte Genossenschaft mit beschränkter Haftung;RZTIAT22264;36264;Raiffeisenbank Kössen-Schwendt eGen;bankenstammdaten-2023.xlsx
+2023-09-09;Verschmelzung;RZTIAT22351;36351;Raiffeisenbank Wattens und Umgebung, registrierte Genossenschaft mit beschränkter Haftung;RZTIAT22322;36322;Raiffeisen Regionalbank Schwaz eGen;bankenstammdaten-2023.xlsx
+2023-09-09;Verschmelzung;RZTIAT22352;36352;Raiffeisenkasse Weerberg registrierte Genossenschaft mit beschränkter Haftung;RZTIAT22218;36218;Raiffeisen Regionalbank Achensee eGen;bankenstammdaten-2023.xlsx
+2023-09-09;Verschmelzung;RZTIAT22373;36373;Raiffeisenkasse Lienzer Talboden eGen;RZTIAT22368;36368;Raiffeisenbank Sillian eGen;bankenstammdaten-2023.xlsx
+2023-09-12;Verschmelzung;RZTIAT22347;36347;Raiffeisenkasse Volders und Umgebung registrierte Genossenschaft mit beschränkter Haftung;RZTIAT22200;36200;Raiffeisenbank Absam-Thaur-Volders eGen;bankenstammdaten-2023.xlsx
+2023-09-19;Verschmelzung;RLNWATW1127;32127;Raiffeisenbank Thayatal-Mitte eGen;RLNWATWWWTH;32904;Raiffeisenbank Waidhofen a. d. Thaya eGen;bankenstammdaten-2023.xlsx
+2023-09-19;Verschmelzung;RLNWATW1660;32660;Raiffeisenkasse Pottschach registrierte Genossenschaft mit beschränkter Haftung;RLNWATWWASP;32195;Raiffeisenbank Region Wiener Alpen eGen;bankenstammdaten-2023.xlsx
+2023-09-23;Verschmelzung;RLBBAT2E002;33002;Raiffeisenbank Seewinkel-Hansag eGen;RLBBAT2E038;33038;Raiffeisenbank Dreiländereck Bgld-Nord eGen;bankenstammdaten-2023.xlsx
+2023-09-23;Verschmelzung;RLBBAT2E033;33033;Raiffeisenbank Neusiedlersee-Seewinkel eGen;RLBBAT2E038;33038;Raiffeisenbank Dreiländereck Bgld-Nord eGen;bankenstammdaten-2023.xlsx
+2023-09-23;Verschmelzung;RLBBAT2E090;33090;Raiffeisenbank Heideboden eGen;RLBBAT2E038;33038;Raiffeisenbank Dreiländereck Bgld-Nord eGen;bankenstammdaten-2023.xlsx
+2023-10-12;Verschmelzung;RZKTAT2K272;39272;Raiffeisenbank Bleiburg registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K546;39546;Raiffeisenbank Völkermarkt, registrierte Genossenschaft mit beschränkter Haftung;bankenstammdaten-2023.xlsx
+2023-10-12;Verschmelzung;RZKTAT2K322;39322;Raiffeisenbank Oberdrautal-Weissensee, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K561;39561;Raiffeisenbank Oberes Mölltal-Oberdrauburg eGen;bankenstammdaten-2023.xlsx
+2023-10-12;Verschmelzung;RZKTAT2K511;39511;Raiffeisenbank Mittelkärnten eG;RZKTAT2K475;39475;Raiffeisen-Bezirksbank St. Veit a.d. Glan-Feldkirchen, registrierte Genossenschaft mit beschränkter Haftung;bankenstammdaten-2023.xlsx
+2024-07-16;Verschmelzung;RZSTAT2G001;38001;Raiffeisenbank Admont eGen;RZSTAT2G215;38215;Raiffeisenbank Liezen-Rottenmann-Trieben eGen;bankenstammdaten-2024.xlsx
+2024-07-17;Verschmelzung;RZSTAT2G128;38128;Raiffeisenbank Halbenrain-Tieschen eGen;RZSTAT2G312;38312;Raiffeisenbank Bad Radkersburg-Klöch eGen;bankenstammdaten-2024.xlsx
+2024-07-17;Verschmelzung;RZSTAT2G436;38436;Raiffeisenbank Straden eGen;RZSTAT2G312;38312;Raiffeisenbank Bad Radkersburg-Klöch eGen;bankenstammdaten-2024.xlsx
+2024-07-17;Verschmelzung;RZSTAT2G477;38477;Raiffeisenbank Region Graz-Thalerhof eGen;RZSTAT2G210;38210;Raiffeisenbank Lieboch-Stainz eGen;bankenstammdaten-2024.xlsx
+2024-07-17;Verschmelzung;RZSTAT2G499;38499;Raiffeisenbank Wildon-Preding eGen;RZSTAT2G102;38102;Raiffeisenbank Gleinstätten-Leutschach-Groß St. Florian eGen;bankenstammdaten-2024.xlsx
+2024-10-17;Verschmelzung;RZKTAT2K257;39257;Raiffeisenbank Arnoldstein-Fürnitz eG;RZKTAT2K496;39496;Raiffeisen Bank Villach registrierte Genossenschaft mit beschränkter Haftung;bankenstammdaten-2024.xlsx
+2024-10-17;Verschmelzung;RZKTAT2K500;39500;Raiffeisenbank St. Paul im Lavanttal eGen;RZKTAT2K491;39491;Raiffeisenbank Oberes Lavanttal registrierte Genossenschaft mit beschränkter Haftung;bankenstammdaten-2024.xlsx
+2024-10-17;Verschmelzung;RZKTAT2K543;39543;Raiffeisenbank Hermagor eG;RZKTAT2K364;39364;Raiffeisenbank Kötschach - Mauthen, registrierte Genossenschaft mit beschränkter Haftung;bankenstammdaten-2024.xlsx
+2024-10-18;Verschmelzung;RZKTAT2K381;39381;Raiffeisenbank Landskron - Gegendtal, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K390;39390;Raiffeisenbank Region Wörthersee eG;bankenstammdaten-2024.xlsx
+2024-10-19;Verschmelzung;RZOOAT2L165;34165;Raiffeisenbank Hinterstoder und Vorderstoder eGen;RZOOAT2L491;34491;Raiffeisenbank Windischgarsten eGen;bankenstammdaten-2024.xlsx
+2024-10-19;Verschmelzung;RZOOAT2L750;34750;Raiffeisenbank Bad Wimsbach-Neydharting eGen;RZOOAT2L083;34083;Raiffeisenbank Edt-Lambach eGen;bankenstammdaten-2024.xlsx
+2024-10-19;Verschmelzung;RZTIAT22283;36283;Raiffeisenbank Nauders eGen;RZTIAT22315;36315;Raiffeisenbank Serfaus-Fiss-Ried eGen;bankenstammdaten-2024.xlsx
+2025-08-01;Verschmelzung;SBGSAT2SXXX;20404;Salzburger Sparkasse Bank Aktiengesellschaft;GIBAATWWXXX;20111;Erste Bank der oesterreichischen Sparkassen AG;bankenstammdaten-2025.xlsx
+2025-08-02;Verschmelzung;PIAGAT2SXXX;19510;LLB Bank AG;COPRATWWXXX;76520;Liechtensteinische Landesbank (Österreich) AG;bankenstammdaten-2025.xlsx
+2025-09-09;Verschmelzung;RZSTAT2G043;38043;Raiffeisenbank Schilcherland eGen;RZSTAT2G487;38487;Raiffeisenbank Lipizzanerheimat eGen;bankenstammdaten-2025.xlsx
+2025-09-13;Verschmelzung;RZTIAT22291;36291;Raiffeisenbank Vorderes Ötztal eGen;RZTIAT22268;36268;Raiffeisenbank Längenfeld eGen;bankenstammdaten-2025.xlsx
+2025-09-13;Verschmelzung;RZTIAT22316;36316;Raiffeisenbank Silz-Haiming und Umgebung eGen;RZTIAT22268;36268;Raiffeisenbank Längenfeld eGen;bankenstammdaten-2025.xlsx
+2025-09-16;Verschmelzung;RLNWATWW367;32367;Raiffeisenbank Klosterneuburg eGen;RLNWATW1880;32880;Raiffeisenbank Tulln eGen;bankenstammdaten-2025.xlsx
+2025-09-19;Verschmelzung;RLBBAT2E106;33106;Raiffeisenbank Weiden am See eGen;RLBBAT2E072;33072;Raiffeisenbank Region Parndorf eGen;bankenstammdaten-2025.xlsx
+2025-10-17;Verschmelzung;RZKTAT2K271;39271;Raiffeisenbank Brückl-Eberstein-Klein St. Paul-Waisenberg, registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K546;39546;Raiffeisenbank Völkermarkt-Bleiburg eGen;bankenstammdaten-2025.xlsx
+2025-10-18;Verschmelzung;RZOOAT2L313;34313;Raiffeisenbank Meggenhofen-Kematen eGen;RZOOAT2L736;34736;Raiffeisenbank Region Grieskirchen eGen;bankenstammdaten-2025.xlsx
+2025-10-21;Verschmelzung;RZOOAT2L356;34356;Raiffeisenbank Neukirchen an der Vöckla eGen;RZOOAT2L523;34523;Raiffeisenbank Attergau eGen;bankenstammdaten-2025.xlsx
+2026-09-12;Verschmelzung;RZOOAT2L129;34129;Raiffeisenbank Gunskirchen eGen;RZOOAT2L680;34680;Raiffeisenbank Wels eGen;bankenstammdaten-11-2026.xlsx
+2026-09-12;Verschmelzung;RZTIAT22219;36219;Raiffeisenbank Ehrwald-Lermoos-Biberwier eGen;RZTIAT22336;36336;Raiffeisenbank Tirol Mitte West eGen;bankenstammdaten-11-2026.xlsx
+2026-09-12;Verschmelzung;SPSBAT21XXX;20257;Sparkasse Scheibbs AG;SPAMAT21XXX;20202;Sparkasse der Stadt Amstetten AG;bankenstammdaten-11-2026.xlsx
+2026-09-15;Verschmelzung;RLNWATW1099;32099;Raiffeisenkasse Dobersberg-Waldkirchen eGen;RLNWATWWWTH;32904;Raiffeisenbank im Thayatal eGen;bankenstammdaten-11-2026.xlsx
+2026-09-15;Verschmelzung;RLNWATW1145;32145;Raiffeisenkasse Ernstbrunn eGen;RLNWATWWLAA;32413;Raiffeisenbank Laa/Thaya eGen;bankenstammdaten-11-2026.xlsx
+2026-09-15;Verschmelzung;RLNWATW1322;32322;Raiffeisenbank Hollabrunn eGen;RLNWATWWSTO;32842;Raiffeisenbank Stockerau eGen;bankenstammdaten-11-2026.xlsx
+2026-09-15;Verschmelzung;RLNWATW1438;32438;Raiffeisenbank Kreuzenstein eGen;RLNWATWWKOR;32395;Raiffeisenbank Korneuburg eGen;bankenstammdaten-11-2026.xlsx
+2026-09-17;Verschmelzung;RLBBAT2E010;33010;Raiffeisenbank Region Deutschkreutz-Horitschon eGen;RLBBAT2E065;33065;Raiffeisenbank Burgenland Mitte eGen;bankenstammdaten-11-2026.xlsx
+2026-09-26;Verschmelzung;SPPOAT21XXX;20245;Sparkasse Pottenstein N.Ö. Aktiengesellschaft;SPBDAT21XXX;20205;Sparkasse Baden;bankenstammdaten-11-2026.xlsx
+2026-10-15;Einbringung;RLNWATW1300;32300;RAIFFEISEN-HOLDING NIEDERÖSTERREICH-WIEN registrierte Genossenschaft mit beschränkter Haftung;RLNWATWWXXX;32000;RAIFFEISENLANDESBANK NIEDERÖSTERREICH-WIEN AG;bankenstammdaten-11-2026.xlsx
+2026-10-16;Verschmelzung;RZKTAT2K288;39288;Raiffeisenbank Eberndorf registrierte Genossenschaft mit beschränkter Haftung;RZKTAT2K481;39481;Raiffeisenbank Mittleres Lavanttal eGen;bankenstammdaten-11-2026.xlsx
+2026-10-16;Verschmelzung;RZKTAT2K292;39292;Raiffeisenbank Unteres Lavanttal eGen;RZKTAT2K481;39481;Raiffeisenbank Mittleres Lavanttal eGen;bankenstammdaten-11-2026.xlsx
+2026-10-21;Verschmelzung;RVVGAT2B474;37474;Raiffeisenbank Weissachtal eGen;RVVGAT2B435;37435;Raiffeisenbank Vorderbregenzerwald eGen;bankenstammdaten-11-2026.xlsx

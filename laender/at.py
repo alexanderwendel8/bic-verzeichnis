@@ -9,9 +9,13 @@ Filial-BICs und BICs übernommener Banken) kommen über den LEI aus der BIC/LEI-
 und GLEIF. Sie stehen getrennt in data/at/weitere-bics.csv, damit die OeNB-Datei unverändert bleibt,
 und hängen an der Hauptanstalt (bei Zweigniederlassungen ausländischer Banken an der Filiale).
 
-Frühere BICs, die es nicht mehr gibt (Fusion, Umbenennung, aufgegebene Filial-BICs), stehen mit Nachfolger,
-Ereignis und Beleg in der von Hand gepflegten Liste laender/at_fruehere_bics.csv. Sie hängen am Eintrag des
-Nachfolgers (fruehere_bics) und werden bei jedem Lauf gegen das OeNB-Verzeichnis geprüft.
+Frühere BICs, die es nicht mehr gibt, kommen aus zwei Quellen und hängen am Eintrag des heutigen Nachfolgers
+(fruehere_bics):
+  - Fusionen und Einbringungen ab 2016 aus den Bankenstammdaten der OeNB (laender/_oenb_fusionen.py), abgelegt in
+    data/at/fusionen.csv; Fusionsketten werden bis zum heute gültigen BIC verfolgt
+  - die von Hand gepflegte Liste laender/at_fruehere_bics.csv (mit Beleg) für Fälle, die die OeNB-Historie nicht
+    enthält (z. B. vor 2016, Umbenennungen, aufgegebene Filial-BICs); sie hat Vorrang
+Beide werden bei jedem Lauf gegen das OeNB-Verzeichnis geprüft.
 
 Damit neue Fälle auffallen, speichert jeder Lauf alle österreichischen BICs der Zuordnung (data/at/gleif-bics.csv).
 Verschwindet einer, der nicht schon als früherer BIC erfasst ist, landet er als Kandidat in
@@ -28,7 +32,7 @@ import re
 from pathlib import Path
 
 from kern import BASIS, KODIERUNG, SCHLUESSEL, Stand, csv_lesen, herunterladen, leer
-from laender import _gleif
+from laender import _gleif, _oenb_fusionen
 
 CODE = "AT"
 NAME = "Österreich"
@@ -41,7 +45,9 @@ QUELLE = {
     "bedingungen": "https://www.oenb.at/Service/Impressum-und-Haftung.html",
     # Nutzungsbedingungen Abschnitt 2.2: Daten der OeNB unter CC BY 4.0, auch kommerziell, ohne Zustimmung
     "hinweis": "Quelle: Oesterreichische Nationalbank (OeNB), SEPA-Zahlungsverkehrs-Verzeichnis, Lizenz CC BY 4.0. "
-               "Geändert: Hinweiszeilen am Dateianfang entfernt, in UTF-8 umgewandelt; Inhalte unverändert.",
+               "Geändert: Hinweiszeilen am Dateianfang entfernt, in UTF-8 umgewandelt; Inhalte unverändert. "
+               "Frühere BICs zusätzlich aus den OeNB-Bankenstammdaten (Historie zu Kreditinstituten, Lizenz CC BY 4.0); "
+               "geändert: Fusionen und Einbringungen als Paare übertragende/übernehmende Bank ausgewertet.",
     "lizenz": "https://creativecommons.org/licenses/by/4.0/deed.de",
 }
 # frühere Adresse der Gesamtliste, wird beim Veröffentlichen weiter bedient
@@ -75,14 +81,24 @@ def laden(args, alte_meta: dict) -> Stand:
             banken.append(z)
     datum = (stichtag or args.today).isoformat()
     print(f"[{CODE}] OeNB-Verzeichnis vom {datum}: {len(banken)} Einträge")
-    fruehere_bics_pruefen(banken)
-    meta, dateien = {}, {}
+    # Zusatzquellen: bei Fehlern bleibt der letzte Stand (Dateien und Angaben in meta.json) erhalten
+    meta, dateien = dict(alte_meta), {}
+    try:
+        paare = _oenb_fusionen.paare(_oenb_fusionen.dateien_laden()[0])
+        dateien[FUSIONEN] = _csv_bytes(_oenb_fusionen.SPALTEN, paare)
+        meta["OeNB-Fusionen"] = f"{min(p['Datum'] for p in paare)} bis {max(p['Datum'] for p in paare)}, {len(paare)} Paare"
+        print(f"[{CODE}] OeNB-Bankenstammdaten: {len(paare)} Fusionen/Einbringungen mit BIC ({meta['OeNB-Fusionen']})")
+    except Exception as e:
+        paare = fusionen_lesen()
+        print(f"[{CODE}] Warnung: Fusionen aus den OeNB-Bankenstammdaten nicht geladen ({e}) – letzter Stand bleibt.")
+    oenb_fruehere = fruehere_aus_fusionen(paare, banken, warnen=True)
+    fruehere_bics_pruefen(banken, paare)
     try:
         zeilen_gleif, tabelle, datei = weitere_bics_ermitteln(banken)
-        meta = {"GLEIF-Tabelle": tabelle, "GLEIF-Datei": datei}
+        meta.update({"GLEIF-Tabelle": tabelle, "GLEIF-Datei": datei})
         alle = alle_bics(_gleif.zuordnung()[0])
-        kandidaten = kandidaten_ermitteln(alle, banken, tabelle)
-        dateien = {WEITERE_BICS: weitere_bics_csv(zeilen_gleif), GLEIF_BICS: _csv_bytes(GLEIF_SPALTEN, alle),
+        kandidaten = kandidaten_ermitteln(alle, banken, tabelle, {_bic11(k["bic"]) for k in oenb_fruehere})
+        dateien |= {WEITERE_BICS: weitere_bics_csv(zeilen_gleif), GLEIF_BICS: _csv_bytes(GLEIF_SPALTEN, alle),
                    KANDIDATEN: _csv_bytes(KANDIDATEN_SPALTEN, kandidaten), "HINWEIS-BIC.txt": _hinweis_datei(tabelle)}
         print(f"[{CODE}] GLEIF {tabelle}: {len(zeilen_gleif)} weitere BICs, {len(alle)} österreichische BICs, "
               f"{len(kandidaten)} Kandidaten für frühere BICs")
@@ -161,17 +177,17 @@ def alle_bics(paare: list[tuple[str, str]]) -> list[dict]:
     return [{"BIC": b, "LEI": alle[b]} for b in sorted(alle)]
 
 
-def kandidaten_ermitteln(alle: list[dict], banken: list[dict], tabelle: str) -> list[dict]:
+def kandidaten_ermitteln(alle: list[dict], banken: list[dict], tabelle: str, aus_fusionen: set[str] = frozenset()) -> list[dict]:
     """Bisherige Kandidaten plus BICs, die seit dem letzten Lauf aus der Zuordnung verschwunden sind.
 
-    Ausgenommen sind BICs, die schon als frühere BICs erfasst sind oder (wieder) in der Zuordnung bzw. im
-    OeNB-Verzeichnis stehen. Neue Kandidaten erscheinen als Warnung (in GitHub Actions als Hinweis)."""
+    Ausgenommen sind BICs, die schon als frühere BICs erfasst sind (von Hand oder aus den Fusionen der OeNB,
+    aus_fusionen) oder (wieder) in der Zuordnung bzw. im OeNB-Verzeichnis stehen. Neue Kandidaten erscheinen als Warnung (in GitHub Actions als Hinweis)."""
     ordner = BASIS / "data" / CODE.lower()
     vorher = {r["BIC"]: r for r in csv_lesen(ordner / GLEIF_BICS)[1]}
     alt_stand = json.loads((ordner / "meta.json").read_text(encoding="utf-8")).get("GLEIF-Tabelle", "") \
         if (ordner / "meta.json").exists() else ""
     jetzt = {r["BIC"] for r in alle}
-    erfasst = {_bic11(k["BIC"]) for k in fruehere_bics_lesen()}
+    erfasst = {_bic11(k["BIC"]) for k in fruehere_bics_lesen()} | set(aus_fusionen)
     oenb = {_bic11(z.get("SWIFT-Code", "")) for z in banken}
     nach_lei = {}
     for z in banken:
@@ -233,12 +249,16 @@ def fruehere_bics_lesen() -> list[dict]:
     return zeilen
 
 
-def fruehere_bics_pruefen(banken: list[dict]) -> None:
-    """Warnt, wenn ein Nachfolger nicht (mehr) im OeNB-Verzeichnis steht, einen anderen BIC hat oder ein früherer
-    BIC wieder als BIC der OeNB auftaucht."""
+def fruehere_bics_pruefen(banken: list[dict], paare: list[dict] = ()) -> None:
+    """Warnt, wenn ein Nachfolger nicht (mehr) im OeNB-Verzeichnis steht, einen anderen BIC hat, ein früherer
+    BIC wieder als BIC der OeNB auftaucht oder die Fusionen der OeNB einen anderen Nachfolger nennen."""
     nach_blz = {z[SCHLUESSEL]: z for z in banken}
     aktiv = {_bic11(z.get("SWIFT-Code", "")) for z in banken}
+    ende = {_bic11(k["bic"]): k["_nachfolge_bic"] for k in fruehere_aus_fusionen(paare, banken, mit_hand=True)}
     for k in fruehere_bics_lesen():
+        if ende.get(_bic11(k["BIC"]), _bic11(k["Nachfolge-BIC"])) != _bic11(k["Nachfolge-BIC"]):
+            print(f"[{CODE}] Warnung: früherer BIC {k['BIC']} – laut Fusionen der OeNB Nachfolger "
+                  f"{ende[_bic11(k['BIC'])]}, in {FRUEHERE_BICS.name} {k['Nachfolge-BIC']}")
         z = nach_blz.get(k["Nachfolge-Bankleitzahl"])
         if z is None:
             print(f"[{CODE}] Warnung: früherer BIC {k['BIC']} – Nachfolger {k['Nachfolge-Bankleitzahl']} nicht im OeNB-Verzeichnis")
@@ -247,6 +267,60 @@ def fruehere_bics_pruefen(banken: list[dict]) -> None:
                   f"den BIC {z.get('SWIFT-Code')} statt {k['Nachfolge-BIC']}")
         if _bic11(k["BIC"]) in aktiv:
             print(f"[{CODE}] Warnung: früherer BIC {k['BIC']} steht wieder im OeNB-Verzeichnis")
+
+
+# ---------------------------------------------------------------- frühere BICs aus den Fusionen der OeNB
+
+FUSIONEN = "fusionen.csv"
+
+
+def fusionen_lesen() -> list[dict]:
+    """Letzter Stand von data/at/fusionen.csv."""
+    return csv_lesen(BASIS / "data" / CODE.lower() / FUSIONEN)[1]
+
+
+def fruehere_aus_fusionen(paare: list[dict], banken: list[dict], warnen: bool = False,
+                          mit_hand: bool = False) -> list[dict]:
+    """Frühere BICs aus den Fusionspaaren, je mit dem heutigen Nachfolger im OeNB-Verzeichnis.
+
+    Eine Kette (A → B → C) wird verfolgt, bis ein BIC erreicht ist, den die OeNB heute nennt; die Zwischenschritte
+    stehen in „ueber“. Ausgelassen werden BICs, die die OeNB heute noch nennt, BICs der Handliste (sie hat Vorrang,
+    außer mit_hand=True) und Ketten ohne heutigen Nachfolger. Ergebnis: API-Angaben plus _nachfolge_bic/_blz."""
+    aktiv: dict[str, list[dict]] = {}
+    for z in banken:
+        if z.get("SWIFT-Code"):
+            aktiv.setdefault(_bic11(z["SWIFT-Code"]), []).append(z)
+    hand = set() if mit_hand else {_bic11(k["BIC"]) for k in fruehere_bics_lesen()}
+    nach = {}
+    for p in sorted(paare, key=lambda p: p["Datum"]):  # bei mehreren Ereignissen zählt das jüngste
+        nach[_bic11(p["BIC"])] = p
+    ergebnis, offen = [], []
+    for alt, p in sorted(nach.items()):
+        if alt in aktiv or alt in hand:
+            continue
+        b, q, ueber, gesehen = alt, p, [], {alt}
+        while b not in aktiv and b in nach:
+            q = nach[b]
+            b = _bic11(q["Nachfolge-BIC"])
+            if b in gesehen:
+                break
+            gesehen.add(b)
+            if b not in aktiv:
+                ueber.append(q["Nachfolge-BIC"])
+        if b not in aktiv:
+            offen.append(f"{p['BIC']} ({p['Institut']})")
+            continue
+        zs = aktiv[b]
+        ziel = next((z for z in zs if z[SCHLUESSEL] == q["Nachfolge-Bankleitzahl"]), None) \
+            or next((z for z in zs if z.get("Kennzeichen") == "Hauptanstalt"), zs[0])
+        ergebnis.append({"bic": p["BIC"], "bankleitzahl": p["Bankleitzahl"] or None, "institut": p["Institut"],
+                         "ereignis": p["Ereignis"], "datum": p["Datum"] or None, "ueber": ueber,
+                         "quelle": "OeNB", "beleg": _oenb_fusionen.SEITE,
+                         "_nachfolge_bic": b, "_nachfolge_blz": ziel[SCHLUESSEL]})
+    if warnen and offen:
+        print(f"[{CODE}] {len(offen)} BICs aus den Fusionen ohne heutigen Nachfolger im OeNB-Verzeichnis "
+              f"(nicht aufgenommen): {', '.join(offen)}")
+    return ergebnis
 
 
 _fruehere: dict[str, list[dict]] | None = None
@@ -258,8 +332,15 @@ def _fruehere_bics(blz: str | None) -> list[dict]:
         _fruehere = {}
         for k in fruehere_bics_lesen():
             _fruehere.setdefault(k["Nachfolge-Bankleitzahl"], []).append(
-                {"bic": k["BIC"], "institut": k["Institut"], "ereignis": k["Ereignis"], "datum": k["Datum"] or None,
-                 "beleg": k["Beleg"]})
+                {"bic": k["BIC"], "bankleitzahl": None, "institut": k["Institut"], "ereignis": k["Ereignis"],
+                 "datum": k["Datum"] or None, "ueber": [], "quelle": "Handliste", "beleg": k["Beleg"]})
+        banken = csv_lesen(BASIS / "data" / CODE.lower() / "bankleitzahlen.csv")[1]
+        for k in fruehere_aus_fusionen(fusionen_lesen(), banken):
+            blz_ziel = k.pop("_nachfolge_blz")
+            k.pop("_nachfolge_bic")
+            _fruehere.setdefault(blz_ziel, []).append(k)
+        for liste in _fruehere.values():
+            liste.sort(key=lambda k: (k["datum"] or "", k["bic"]), reverse=True)
     return _fruehere.get(blz or "", [])
 
 
@@ -300,7 +381,7 @@ def api_eintrag(z: dict, filialen: list, meta: dict, entfernt: bool) -> dict:
         "bic": _leer(g("SWIFT-Code")),
         # weitere österreichische BICs derselben Bank aus der BIC/LEI-Zuordnung (GLEIF); nur aktive Einträge
         "weitere_bics": [] if entfernt else _weitere_bics(_leer(g("Bankleitzahl"))),
-        # frühere BICs, deren Nachfolger diese Bankleitzahl ist (von Hand gepflegt, mit Beleg)
+        # frühere BICs, deren heutiger Nachfolger diese Bankleitzahl ist (Fusionen der OeNB und Handliste, mit Beleg)
         "fruehere_bics": [] if entfernt else _fruehere_bics(_leer(g("Bankleitzahl"))),
         "name": _leer(g("Bankenname")),
         "status": None,
