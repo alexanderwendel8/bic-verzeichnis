@@ -160,8 +160,10 @@ function fieldHtml(value, kind = "") {
   if (kind.startsWith("ja:")) return value === true ? esc(kind.slice(3)) : null;
   if (kind === "liste") return Array.isArray(value) && value.length ? esc(value.join(", ")) : null;
   if (kind === "fruehere") return Array.isArray(value) && value.length ? value.map((f) =>
-    `<span class="mono">${esc(f.bic)}</span> – ${esc(f.institut)} (${esc([f.ereignis, fmtTeildatum(f.datum)].filter(Boolean).join(", "))})` +
-    (f.beleg ? ` · <a href="${esc(f.beleg)}" target="_blank" rel="noopener">Beleg</a>` : "")).join("<br>") : null;
+    `<span class="mono">${esc(f.bic)}</span>${f.bankleitzahl ? ` (BLZ ${esc(f.bankleitzahl)})` : ""} – ${esc(f.institut)} ` +
+    `(${esc([f.ereignis, fmtTeildatum(f.datum), (f.ueber || []).length ? `danach über ${f.ueber.join(", ")}` : ""].filter(Boolean).join(", "))})` +
+    (f.beleg ? ` · <a href="${esc(f.beleg)}" target="_blank" rel="noopener">${f.quelle === "OeNB" ? "OeNB" : "Beleg"}</a>` : "")).join("<br>") +
+    `<br><small>Nach einer Fusion gilt der BIC des Nachfolgers (der alte höchstens sechs Monate weiter). Ändert sich auch die Bankleitzahl, ändert sich die IBAN.</small>` : null;
   if (typeof value === "object") return null;
   const html = esc(value);
   const copy = ` <button class="copy" data-copy="${html}">Kopieren</button>`;

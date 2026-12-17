@@ -6,6 +6,16 @@ New countries, sources, website and API, by date (most recent first), with a ref
 to the **data** (new, changed, removed bank codes) are not listed here; they are in `changes/<land>/` per country
 and on the website in the „Änderungen“ (changes) tab.
 
+## 2026-12-17
+
+### Added
+
+- Austria: former BICs from the mergers and transfers in the OeNB bank master data since 2016 (`data/at/fusionen.csv`), merger chains followed to today's successor; `fruehere_bics` grows from 20 to 256 BICs, new fields `bankleitzahl`, `ueber` and `quelle`; the lookup by BIC finds these BICs (e.g. `RZOOAT2L129` → Raiffeisenbank Wels); note on the validity of old BICs and on the IBAN in the detail view
+
+### Changed
+
+- Austria: the hand-maintained list `laender/at_fruehere_bics.csv` is checked against the OeNB mergers on every run; BICs from these mergers no longer count as candidates in `data/at/bic-kandidaten.csv`
+
 ## 2026-12-16
 
 ### Added

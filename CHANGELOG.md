@@ -6,6 +6,16 @@ Neue Länder, Quellen, Website und API, nach Datum (jüngste zuerst), mit Verwei
 den **Daten** (neue, geänderte, entfernte Bankleitzahlen) stehen nicht hier, sondern je Land unter `changes/<land>/`
 und auf der Website im Reiter „Änderungen“.
 
+## 2026-12-17
+
+### Neu
+
+- Österreich: frühere BICs aus den Fusionen und Einbringungen der Bankenstammdaten der OeNB ab 2016 (`data/at/fusionen.csv`), Fusionsketten bis zum heutigen Nachfolger verfolgt; `fruehere_bics` wächst von 20 auf 256 BICs, neue Felder `bankleitzahl`, `ueber` und `quelle`; die Abfrage über den BIC findet diese BICs (z. B. `RZOOAT2L129` → Raiffeisenbank Wels); Hinweis zur Gültigkeit alter BICs und zur IBAN in der Detailansicht
+
+### Geändert
+
+- Österreich: Die von Hand gepflegte Liste `laender/at_fruehere_bics.csv` wird bei jedem Lauf gegen die Fusionen der OeNB geprüft; BICs aus diesen Fusionen gelten nicht mehr als Kandidaten in `data/at/bic-kandidaten.csv`
+
 ## 2026-12-16
 
 ### Neu

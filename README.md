@@ -51,7 +51,7 @@ Deutschland, Schweiz, Liechtenstein, Italien, Tschechien, Slowakei, Ungarn und S
 ## Was es macht
 
 - **Jeden Morgen** lädt es die offiziellen Listen herunter:
-  - Österreich: das Verzeichnis der [Oesterreichischen Nationalbank](https://www.oenb.at/Statistik/Klassifikationen/SEPA-Zahlungsverkehrs-Verzeichnis.html) (OeNB), täglich aktualisiert; weitere BICs derselben Banken (z. B. Filial-BICs und BICs übernommener Banken) kommen über den LEI aus der BIC/LEI-Zuordnung von GLEIF
+  - Österreich: das Verzeichnis der [Oesterreichischen Nationalbank](https://www.oenb.at/Statistik/Klassifikationen/SEPA-Zahlungsverkehrs-Verzeichnis.html) (OeNB), täglich aktualisiert; weitere BICs derselben Banken (z. B. Filial-BICs und BICs übernommener Banken) kommen über den LEI aus der BIC/LEI-Zuordnung von GLEIF; frühere BICs nach Fusionen aus den [Bankenstammdaten der OeNB](https://www.oenb.at/daten-und-forschung/verzeichnisse/verzeichnisse-finanzinstitute.html)
   - Deutschland: die [Bankleitzahlendatei der Deutschen Bundesbank](https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/serviceangebot/bankleitzahlen/download-bankleitzahlen-602592),
     die viermal im Jahr erscheint (März, Juni, September, Dezember). Die neue Datei wird automatisch
     genau an dem Tag übernommen, ab dem sie gilt.
@@ -234,10 +234,17 @@ Beispiel Deutschland: [`/api/v1/DE/12070000.json`](https://bic-verzeichnis.wende
   Banken bei der Filiale), Test-BICs fehlen. Für Zahlungen gilt `bic`. Die Abfrage über den BIC findet auch diese BICs.
 - **Österreich – frühere BICs:** `fruehere_bics` nennt BICs, die nach einer Fusion, Umbenennung oder Aufgabe einer
   Filiale nicht mehr gelten oder von SWIFT nur noch für den Nachfolger geführt werden, jeweils mit `bic`, `institut`,
-  `ereignis`, `datum` (`JJJJ`, `JJJJ-MM` oder `JJJJ-MM-TT`) und `beleg`. Sie stehen beim Nachfolger und stammen aus
-  einer von Hand gepflegten, belegten Liste (`laender/at_fruehere_bics.csv`), nicht aus der OeNB-Datei. Neue Fälle
-  fallen von selbst auf: Verschwindet ein österreichischer BIC aus der BIC/LEI-Zuordnung von GLEIF und ist er noch
-  nicht erfasst, steht er in `data/at/bic-kandidaten.csv` und als Warnung im Protokoll des Laufs.
+  `ereignis`, `datum` (`JJJJ`, `JJJJ-MM` oder `JJJJ-MM-TT`), `bankleitzahl` (frühere Bankleitzahl, falls bekannt),
+  `ueber` (Zwischenschritte bei mehreren Fusionen nacheinander), `quelle` (`OeNB` oder `Handliste`) und `beleg`. Sie
+  stehen beim heutigen Nachfolger. Quellen: die Fusionen und Einbringungen ab 2016 aus den Bankenstammdaten der OeNB
+  („Historie zu Kreditinstituten“, täglich geladen, in `data/at/fusionen.csv`; Ketten wie A → B → C werden bis zum heute
+  gültigen BIC verfolgt) und eine von Hand gepflegte, belegte Liste (`laender/at_fruehere_bics.csv`) für ältere Fälle,
+  Umbenennungen und aufgegebene Filial-BICs; sie hat Vorrang, Widersprüche stehen als Warnung im Protokoll. Nach einer
+  Fusion bleibt der alte BIC laut [Leitfaden der OeNB](https://www.oenb.at/dam/jcr:0e290db5-3acc-48f2-b30c-dc9950ce9087/leitfaden-fuer-zahlungsverkehrsspezifische-themen-und-aenderungen-v2-8.pdf)
+  höchstens sechs Monate aktiv. Bekommt die Bank auch eine neue Bankleitzahl, ändert sich die IBAN – nie nur den BIC
+  tauschen. Neue Fälle ohne OeNB-Eintrag fallen von selbst auf: Verschwindet ein österreichischer BIC aus der
+  BIC/LEI-Zuordnung von GLEIF und ist er noch nicht erfasst, steht er in `data/at/bic-kandidaten.csv` und als Warnung
+  im Protokoll des Laufs.
 - **Schweiz/Liechtenstein:** `art` (Hauptsitz, Filiale, QR-IID), `hauptsitz_bankleitzahl`, `qr_iid_gehoert_zu`,
   `sic_iid`, `teilnahme` (z. B. SIC, euroSIC, Instant Payments CHF) und bei überführten IIDs `nachfolge_bankleitzahl`.
   Die Schweiz enthält auch ausländische Teilnehmer am Schweizer Zahlungsverkehr; ihr Sitzland steht in `adresse.land`.
@@ -360,7 +367,8 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 |---|---|
 | `laender/__init__.py` | Liste der Länder und Beschreibung, was ein Land-Modul bereitstellen muss |
 | `laender/at.py`, `de.py`, `ch.py`, `li.py`, `it.py`, `cz.py`, `sk.py`, `hu.py`, `si.py`, `be.py`, `es.py`, `fr.py`, `pl.py`, `lv.py`, `lt.py`, `ee.py`, `nl.py`, `hr.py`, `ro.py`, `cy.py`, `bg.py`, `mt.py`, `gr.py`, `pt.py`, `ie.py`, `mc.py`, `sm.py`, `ad.py`, `va.py`, `no.py`, `lu.py`, `me.py`, `md.py`, `ua.py` | je Land: Download, Umwandlung, API-Felder, Einstellungen der Webseite |
-| `laender/at_fruehere_bics.csv` | frühere österreichische BICs mit Nachfolger, Ereignis, Datum und Beleg (von Hand gepflegt, bei jedem Lauf gegen das OeNB-Verzeichnis geprüft) |
+| `laender/at_fruehere_bics.csv` | frühere österreichische BICs mit Nachfolger, Ereignis, Datum und Beleg (von Hand gepflegt, bei jedem Lauf gegen das OeNB-Verzeichnis und die Fusionen der OeNB geprüft) |
+| `laender/_oenb_fusionen.py` | liest die Fusionen und Einbringungen aus den Bankenstammdaten der OeNB (Jahresdateien ab 2016, zwei Formate) |
 | `laender/_handliste.py` | gemeinsame Hilfen für von Hand gepflegte Listen (Andorra, Vatikanstadt): Prüfung der Zeilen, Abgleich der BICs mit GLEIF |
 | `laender/_six.py` | gemeinsame SIX-Quelle für die Schweiz und Liechtenstein |
 | `laender/_xlsx.py` | liest Excel-Dateien (`.xlsx`) ohne Zusatzbibliothek (Ungarn, Belgien, Spanien, Kroatien, Zypern, Bulgarien) |
@@ -379,8 +387,9 @@ Jedes Land ist ein eigenes kleines Modul in `laender/`. Alles andere – Verglei
 | `data/<land>/filialen.csv` | weitere Orte je Bankleitzahl (Deutschland: Zusatzeinträge, Italien: Filialen mit CAB) |
 | `data/at/gleif-bics.csv` | alle österreichischen BICs der BIC/LEI-Zuordnung (BIC, LEI), Vergleichsstand für verschwundene BICs |
 | `data/at/bic-kandidaten.csv` | aus der Zuordnung verschwundene BICs, die noch nicht in `laender/at_fruehere_bics.csv` stehen (Nachfolger und Beleg von Hand nachtragen) |
+| `data/at/fusionen.csv` | Fusionen und Einbringungen laut Bankenstammdaten der OeNB: übertragende und übernehmende Bank mit Datum, Bankleitzahl, BIC und Name |
 | `data/at/weitere-bics.csv` | weitere BICs österreichischer Banken aus GLEIF (Bankleitzahl, BIC, LEI); getrennt von der unveränderten OeNB-Datei |
-| `data/<land>/meta.json` | Angaben zur verwendeten Quelldatei (z. B. Gültigkeit in DE, CZ und HU, Version in BE, frühere Codes in ES, Stand in FR, Veröffentlichung in PL, verwendete Datei in LT und LV, Stand der Listen in EE, PSRI-Liste in NL, Überführungen in CH/LI, Fusionen in IT, Stand der GLEIF-Zuordnung in AT) |
+| `data/<land>/meta.json` | Angaben zur verwendeten Quelldatei (z. B. Gültigkeit in DE, CZ und HU, Version in BE, frühere Codes in ES, Stand in FR, Veröffentlichung in PL, verwendete Datei in LT und LV, Stand der Listen in EE, PSRI-Liste in NL, Überführungen in CH/LI, Fusionen in IT, Stand der GLEIF-Zuordnung und der Fusionen in AT) |
 | `changes/<land>/JJJJ-MM-TT.csv` | Änderungen eines Tages (nur an Tagen mit Änderungen) |
 | `changes/<land>/index.json` | Liste der Tage mit Änderungen |
 
@@ -702,7 +711,7 @@ Verzeichnis.
 
 | Land | Quelle | Pflichtangabe (Wortlaut) | Bedingungen |
 |---|---|---|---|
-| AT | Oesterreichische Nationalbank (CC BY 4.0) | Quelle: Oesterreichische Nationalbank (OeNB), SEPA-Zahlungsverkehrs-Verzeichnis, Lizenz CC BY 4.0. Geändert: Hinweiszeilen entfernt, in UTF-8 umgewandelt. | [Impressum & Haftung, Abschnitt 2.2](https://www.oenb.at/Service/Impressum-und-Haftung.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) |
+| AT | Oesterreichische Nationalbank (CC BY 4.0) | Quelle: Oesterreichische Nationalbank (OeNB), SEPA-Zahlungsverkehrs-Verzeichnis, Lizenz CC BY 4.0. Geändert: Hinweiszeilen entfernt, in UTF-8 umgewandelt. Frühere BICs zusätzlich aus den OeNB-Bankenstammdaten (Historie zu Kreditinstituten, Lizenz CC BY 4.0); geändert: Fusionen und Einbringungen als Paare übertragende/übernehmende Bank ausgewertet. | [Impressum & Haftung, Abschnitt 2.2](https://www.oenb.at/Service/Impressum-und-Haftung.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) |
 | DE | Deutsche Bundesbank | Quelle: Deutsche Bundesbank | [Nutzungsbedingungen, Abschnitt 4](https://www.bundesbank.de/de/startseite/benutzerhinweise/nutzungsbedingungen-fuer-den-allgemeinen-gebrauch-der-website-763554): speichern, weitergeben und vervielfältigen frei, „Die Informationen dürfen nicht verändert oder verfälscht werden.“ |
 | CH, LI | SIX Interbank Clearing | Quelle: SIX Interbank Clearing, Bank Master. BICs sind Eigentum von S.W.I.F.T. SCRL. | [Record Description](https://www.six-group.com/dam/download/banking-services/interbank-clearing/bc-bank-master/bankmaster-v3.0-record-description-en.pdf): „Information in the Download Bank Master may be used freely.“ |
 | IT | Banca d'Italia (Open Data, CC BY 4.0) | Fonte: Banca d'Italia – Albi ed elenchi di vigilanza, Lizenz CC BY 4.0. Geändert: gefiltert, umformatiert, BICs von GLEIF ergänzt. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), Datensätze auf [dati.gov.it](https://www.dati.gov.it) |
