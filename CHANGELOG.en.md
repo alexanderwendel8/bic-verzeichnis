@@ -10,11 +10,11 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Added
 
-- Austria: former BICs from the mergers and transfers in the OeNB bank master data since 2016 (`data/at/fusionen.csv`), merger chains followed to today's successor; `fruehere_bics` grows from 20 to 256 BICs, new fields `bankleitzahl`, `ueber` and `quelle`; the lookup by BIC finds these BICs (e.g. `RZOOAT2L129` → Raiffeisenbank Wels); note on the validity of old BICs and on the IBAN in the detail view
+- Austria: former BICs from the mergers and transfers in the OeNB bank master data since 2016 (`data/at/fusionen.csv`), merger chains followed to today's successor; `fruehere_bics` grows from 20 to 256 BICs, new fields `bankleitzahl`, `ueber` and `quelle`; the lookup by BIC finds these BICs (e.g. `RZOOAT2L129` → Raiffeisenbank Wels); note on the validity of old BICs and on the IBAN in the detail view (#45)
 
 ### Changed
 
-- Austria: the hand-maintained list `laender/at_fruehere_bics.csv` is checked against the OeNB mergers on every run; BICs from these mergers no longer count as candidates in `data/at/bic-kandidaten.csv`
+- Austria: the hand-maintained list `laender/at_fruehere_bics.csv` is checked against the OeNB mergers on every run; BICs from these mergers no longer count as candidates in `data/at/bic-kandidaten.csv` (#45)
 
 ## 2026-12-16
 

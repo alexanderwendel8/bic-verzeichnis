@@ -10,11 +10,11 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Neu
 
-- Österreich: frühere BICs aus den Fusionen und Einbringungen der Bankenstammdaten der OeNB ab 2016 (`data/at/fusionen.csv`), Fusionsketten bis zum heutigen Nachfolger verfolgt; `fruehere_bics` wächst von 20 auf 256 BICs, neue Felder `bankleitzahl`, `ueber` und `quelle`; die Abfrage über den BIC findet diese BICs (z. B. `RZOOAT2L129` → Raiffeisenbank Wels); Hinweis zur Gültigkeit alter BICs und zur IBAN in der Detailansicht
+- Österreich: frühere BICs aus den Fusionen und Einbringungen der Bankenstammdaten der OeNB ab 2016 (`data/at/fusionen.csv`), Fusionsketten bis zum heutigen Nachfolger verfolgt; `fruehere_bics` wächst von 20 auf 256 BICs, neue Felder `bankleitzahl`, `ueber` und `quelle`; die Abfrage über den BIC findet diese BICs (z. B. `RZOOAT2L129` → Raiffeisenbank Wels); Hinweis zur Gültigkeit alter BICs und zur IBAN in der Detailansicht (#45)
 
 ### Geändert
 
-- Österreich: Die von Hand gepflegte Liste `laender/at_fruehere_bics.csv` wird bei jedem Lauf gegen die Fusionen der OeNB geprüft; BICs aus diesen Fusionen gelten nicht mehr als Kandidaten in `data/at/bic-kandidaten.csv`
+- Österreich: Die von Hand gepflegte Liste `laender/at_fruehere_bics.csv` wird bei jedem Lauf gegen die Fusionen der OeNB geprüft; BICs aus diesen Fusionen gelten nicht mehr als Kandidaten in `data/at/bic-kandidaten.csv` (#45)
 
 ## 2026-12-16
 
