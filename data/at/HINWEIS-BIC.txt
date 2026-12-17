@@ -5,4 +5,4 @@ SWIFT © and database rights November 2026. All rights reserved. This Mapping Ta
 
 Lizenz: https://www.gleif.org/lei-data/lei-mapping/download-bic-to-lei-relationship-files/2017-12-21_annex-2_bic-to-lei-mapping-table-license-agreement_final.pdf
 
-bankleitzahlen.csv (einschließlich Spalte SWIFT-Code): Quelle: Oesterreichische Nationalbank (OeNB), SEPA-Zahlungsverkehrs-Verzeichnis, Lizenz CC BY 4.0. Geändert: Hinweiszeilen am Dateianfang entfernt, in UTF-8 umgewandelt; Inhalte unverändert.
+bankleitzahlen.csv (einschließlich Spalte SWIFT-Code): Quelle: Oesterreichische Nationalbank (OeNB), SEPA-Zahlungsverkehrs-Verzeichnis, Lizenz CC BY 4.0. Geändert: Hinweiszeilen am Dateianfang entfernt, in UTF-8 umgewandelt; Inhalte unverändert. Frühere BICs zusätzlich aus den OeNB-Bankenstammdaten (Historie zu Kreditinstituten, Lizenz CC BY 4.0); geändert: Fusionen und Einbringungen als Paare übertragende/übernehmende Bank ausgewertet.
