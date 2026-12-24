@@ -10,8 +10,8 @@ and on the website in the „Änderungen“ (changes) tab.
 
 ### Fixed
 
-- Moldova: the new version of the BNM list (`Lista iban SAPI - ro_0.pdf`, since 22 December 2026) stores its objects in an object stream; `laender/_pdf.py` now reads object streams, mirrored text matrices and slightly offset baselines within a table row. The daily run had been failing since 22 December 2026. Spacing around „B.C.“ and „S.A.“ in bank names is normalised
-- Montenegro: if the CBCG returns another short page unrelated to the CBCG instead of the RTGS page (between 18 and 23 December 2026), this counts as a block like “Request Rejected”: the last state is kept and the run only reports a warning; the error message gives size and title of the response
+- Moldova: the new version of the BNM list (`Lista iban SAPI - ro_0.pdf`, since 22 December 2026) stores its objects in an object stream; `laender/_pdf.py` now reads object streams, mirrored text matrices and slightly offset baselines within a table row. The daily run had been failing since 22 December 2026. Spacing around „B.C.“ and „S.A.“ in bank names is normalised (#46)
+- Montenegro: if the CBCG returns another short page unrelated to the CBCG instead of the RTGS page (between 18 and 23 December 2026), this counts as a block like “Request Rejected”: the last state is kept and the run only reports a warning; the error message gives size and title of the response (#46)
 
 ## 2026-12-17
 

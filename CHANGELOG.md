@@ -10,8 +10,8 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Behoben
 
-- Moldau: Die neue Fassung der BNM-Liste (`Lista iban SAPI - ro_0.pdf`, seit 22.12.2026) speichert ihre Objekte in einem Objekt-Stream; `laender/_pdf.py` liest jetzt Objekt-Streams, gespiegelte Textmatrizen und leicht versetzte Grundlinien einer Tabellenzeile. Der tägliche Lauf brach seit dem 22.12.2026 ab. Abstände um „B.C.“ und „S.A.“ in den Banknamen werden vereinheitlicht
-- Montenegro: Liefert die CBCG statt der RTGS-Seite eine andere kurze Seite ohne Bezug zur CBCG (zwischen 18. und 23.12.2026), gilt das wie „Request Rejected“ als Sperre: Der letzte Stand bleibt, der Lauf meldet nur eine Warnung; die Fehlermeldung nennt Größe und Titel der Antwort
+- Moldau: Die neue Fassung der BNM-Liste (`Lista iban SAPI - ro_0.pdf`, seit 22.12.2026) speichert ihre Objekte in einem Objekt-Stream; `laender/_pdf.py` liest jetzt Objekt-Streams, gespiegelte Textmatrizen und leicht versetzte Grundlinien einer Tabellenzeile. Der tägliche Lauf brach seit dem 22.12.2026 ab. Abstände um „B.C.“ und „S.A.“ in den Banknamen werden vereinheitlicht (#46)
+- Montenegro: Liefert die CBCG statt der RTGS-Seite eine andere kurze Seite ohne Bezug zur CBCG (zwischen 18. und 23.12.2026), gilt das wie „Request Rejected“ als Sperre: Der letzte Stand bleibt, der Lauf meldet nur eine Warnung; die Fehlermeldung nennt Größe und Titel der Antwort (#46)
 
 ## 2026-12-17
 
