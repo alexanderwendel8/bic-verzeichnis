@@ -2,7 +2,7 @@
 
 Reicht für Tabellen, die mit Office-Programmen erzeugt wurden (z. B. Microsoft Word): Inhalts-Streams
 mit FlateDecode (zlib), Schriften vom Typ TrueType/Type1 (Literal-Strings) oder Type0 (zwei Byte je
-Zeichen) mit ToUnicode-Tabelle. Nicht unterstützt: Objekt-Streams (/ObjStm), verschlüsselte PDFs,
+Zeichen) mit ToUnicode-Tabelle, auch in Objekt-Streams (/ObjStm). Nicht unterstützt: verschlüsselte PDFs,
 andere Filter. Das Ergebnis sind Textzeilen je Seite, von oben nach unten, links nach rechts.
 """
 
@@ -24,7 +24,19 @@ _OPS = re.compile(
 
 
 def _objekte(d: bytes) -> dict[int, bytes]:
-    return {int(m.group(1)): m.group(2) for m in re.finditer(rb"(\d+)\s+\d+\s+obj\b(.*?)endobj", d, re.S)}
+    """Alle Objekte, auch die in Objekt-Streams (/ObjStm, z. B. PDFs aus Cairo ab PDF 1.5)."""
+    o = {int(m.group(1)): m.group(2) for m in re.finditer(rb"(\d+)\s+\d+\s+obj\b(.*?)endobj", d, re.S)}
+    for body in [b for b in o.values() if re.search(rb"/Type\s*/ObjStm\b", b)]:
+        n, erst = re.search(rb"/N\s+(\d+)", body), re.search(rb"/First\s+(\d+)", body)
+        if not n or not erst:
+            continue
+        daten, erst = _strom(body), int(erst.group(1))
+        kopf = [int(x) for x in daten[:erst].split()][: 2 * int(n.group(1))]
+        paare = list(zip(kopf[0::2], kopf[1::2]))
+        for i, (nr, ab) in enumerate(paare):
+            bis = paare[i + 1][1] if i + 1 < len(paare) else len(daten) - erst
+            o.setdefault(nr, daten[erst + ab:erst + bis])
+    return o
 
 
 def _strom(body: bytes) -> bytes:
@@ -119,6 +131,15 @@ def zeilen(d: bytes) -> list[str]:
                     roh = _literal(lit)
                     text += "".join(tab.get(c, bytes([c]).decode("cp1252", "replace")) for c in roh) if tab \
                         else roh.decode("cp1252", "replace")
-            stuecke[(seite, -round(y))].append((x, text))
-    return [re.sub(r"\s+", " ", "".join(t for _, t in sorted(stuecke[k], key=lambda s: s[0]))).strip()
-            for k in sorted(stuecke)]
+            # y wächst nach oben; bei gespiegelter Textmatrix (sy < 0, z. B. Cairo mit „1 0 0 -1 0 H cm“) nach unten
+            stuecke[(seite, -y if sy > 0 else y)].append((x, text))
+    # Fragmente, deren Grundlinie weniger als 1,5 pt auseinanderliegt, bilden eine Zeile (z. B. Tabellenzellen
+    # mit leicht versetzter Grundlinie)
+    gruppen: list[list[tuple[float, str]]] = []
+    letzte = None
+    for k in sorted(stuecke):
+        if letzte is None or k[0] != letzte[0] or k[1] - letzte[1] >= 1.5:
+            gruppen.append([])
+            letzte = k
+        gruppen[-1] += stuecke[k]
+    return [re.sub(r"\s+", " ", "".join(t for _, t in sorted(g, key=lambda s: s[0]))).strip() for g in gruppen]
