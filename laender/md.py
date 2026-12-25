@@ -76,7 +76,7 @@ def laden(args, alte_meta: dict) -> Stand:
         raise RuntimeError("Liste der IBAN-Kennungen der BNM nicht lesbar – Format geändert?")
     gefunden: dict[str, str] = {}
     for z in zeilen:
-        m = re.fullmatch(r"(?:\d+\s+)?(|.*?[\s.\"”])([A-Z]{2})", z)  # Kennung am Zeilenende, nicht Teil eines Worts
+        m = re.fullmatch(r"(?:\d+\s*)?(|.*?[\s.\"”])([A-Z]{2})", z)  # Kennung am Zeilenende, nicht Teil eines Worts
         if m:
             gefunden[m.group(2)] = m.group(1).strip()
     neu = sorted(set(gefunden) - set(ZUORDNUNG) - _OHNE_BIC)
@@ -98,7 +98,9 @@ def laden(args, alte_meta: dict) -> Stand:
             continue
         if bics_seite and kennung != "NB" and bic not in bics_seite:
             print(f"[{CODE}] Warnung: BIC {bic} ({kennung}) steht nicht in der Bankenliste der BNM – prüfen")
-        name = gefunden[kennung] or kennung
+        # Abstände vereinheitlichen: Die PDF-Fassungen setzen Leerzeichen um „B.C.“ und „S.A.“ unterschiedlich
+        name = re.sub(r"^(B\.?C\.?)\s*(?=\S)", r"\1 ", gefunden[kennung] or kennung)
+        name = re.sub(r"(?<=\S)\s*(S\.A\.?)$", r" \1", name)
         banken[kennung] = {"Bankleitzahl": kennung, "BIC": bic, "Bankenname": name}
     if bics_seite:
         fremd = sorted(b for b in bics_seite - set(ZUORDNUNG.values()) if b.endswith(("MD2X", "MD22")) or "MD" in b[4:6])

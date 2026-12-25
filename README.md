@@ -536,7 +536,7 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
   rechtzeitig (bis zu fünf Versuche mit Wartezeit).
 - **BNR:** Die Teilnehmerliste gibt es nur als PDF, deren Name sich ändern kann. Die Seite lädt ihren Inhalt
   nachträglich; der Link kommt aus der Antwort auf `POST https://www.bnr.ro//blocks`. Gelesen wird die PDF mit
-  `laender/_pdf.py` (zlib, ToUnicode-Tabellen der Schriften). Übernommen werden Kreditinstitute, Staatskasse und BNR;
+  `laender/_pdf.py` (zlib, ToUnicode-Tabellen der Schriften, Objekt-Streams). Übernommen werden Kreditinstitute, Staatskasse und BNR;
   Bankcode = erste vier Zeichen des BIC, wie es die BNR für die IBAN beschreibt. bnr.ro liefert oft eine kurze
   Fehlerseite; das Skript erkennt sie und versucht es bis zu zehnmal.
 
@@ -611,7 +611,7 @@ Danach folgt der Eintrag (bei `entfernt` der letzte bekannte Stand). Schlüssel 
   bankarskih kodova za identifikaciju banaka u RTGS sistemu“ (Bank, BIC, fiksni broj) als HTML, ohne Datum. Die
   Website nennt keine Lizenz; der Zakon o slobodnom pristupu informacijama (2025) gibt jedem ein Recht auf
   Weiterverwendung, auch kommerziell (Bedingungen: Inhalt unverändert, Quelle und Stand angeben). Seit dem 16.12.2026
-  sperrt eine Web-Firewall der CBCG zeitweise automatische Abrufe („Request Rejected“). Dann bleibt der letzte Stand,
+  sperrt eine Web-Firewall der CBCG zeitweise automatische Abrufe („Request Rejected“ oder eine andere kurze Seite ohne Bezug zur CBCG). Dann bleibt der letzte Stand,
   der Beginn der Sperre steht in `data/me/meta.json` („Sperre seit“) und auf der Webseite, und der Lauf meldet nur eine
   Warnung; dauert die Sperre länger als 14 Tage, gilt Montenegro als fehlgeschlagen.
 - **Moldau:** Die Kennung ist zweistellig und nicht immer der Anfang des BIC (Moldindconbank: `ML`, `MOLDMD2X`). Die

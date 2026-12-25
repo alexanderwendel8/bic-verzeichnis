@@ -537,7 +537,7 @@ This is followed by the entry (for `entfernt` the last known state). The key for
   in time (up to five attempts with a waiting period).
 - **BNR:** the participant list is only available as a PDF, whose name can change. The page loads its content
   afterwards; the link comes from the response to `POST https://www.bnr.ro//blocks`. The PDF is read with
-  `laender/_pdf.py` (zlib, ToUnicode tables of the fonts). Credit institutions, the state treasury and the BNR are adopted;
+  `laender/_pdf.py` (zlib, ToUnicode tables of the fonts, object streams). Credit institutions, the state treasury and the BNR are adopted;
   bank code = first four characters of the BIC, as the BNR describes it for the IBAN. bnr.ro often returns a short
   error page; the script detects it and retries up to ten times.
 
@@ -612,7 +612,7 @@ This is followed by the entry (for `entfernt` the last known state). The key for
   banaka u RTGS sistemu“ (bank, BIC, fiksni broj) as HTML on its RTGS page, without a date. The website states no
   licence; the Zakon o slobodnom pristupu informacijama (2025) gives everyone a right to reuse, including commercially
   (conditions: content unchanged, source and date stated). Since 2026-12-16 a CBCG web firewall at times blocks
-  automated requests (“Request Rejected”). The last state is then kept, the start of the block is recorded in
+  automated requests (“Request Rejected” or another short page unrelated to the CBCG). The last state is then kept, the start of the block is recorded in
   `data/me/meta.json` („Sperre seit“) and on the website, and the run only reports a warning; if the block lasts
   longer than 14 days, Montenegro counts as failed.
 - **Moldova:** the identifier has two characters and is not always the start of the BIC (Moldindconbank: `ML`,

@@ -9,7 +9,8 @@
   (2025, Art. 5 und 26) hat jeder das Recht, Informationen öffentlicher Stellen weiterzuverwenden, auch kommerziell;
   zulässige Bedingungen sind unveränderter Inhalt sowie Angabe von Quelle und Stand. Die Werte werden deshalb
   unverändert übernommen, Quelle und Abrufdatum werden genannt.
-- Sperrt die Web-Firewall der CBCG den Abruf (Sperrseite „Request Rejected“), bleibt der letzte Stand; der Beginn
+- Sperrt die Web-Firewall der CBCG den Abruf (Sperrseite „Request Rejected“ oder eine andere kurze Seite ohne Bezug
+  zur CBCG statt der RTGS-Seite), bleibt der letzte Stand; der Beginn
   der Sperre steht in meta.json („Sperre seit“) und auf der Webseite. Der Lauf meldet das nur als Warnung, nach
   MAX_SPERRE_TAGE Tagen aber als Fehler, damit eine dauerhafte Sperre nicht unbemerkt bleibt.
 """
@@ -140,7 +141,16 @@ def laden(args, alte_meta: dict) -> Stand:
     p.feed(roh.decode("utf-8", "replace"))
     tabelle = next((t for t in p.tabellen if t and "BIC kod" in t[0] and "Fiksni broj" in t[0]), None)
     if tabelle is None:
-        raise RuntimeError("Tabelle „BIC kod / Fiksni broj“ auf der RTGS-Seite der CBCG nicht gefunden – Seite geändert?")
+        text = roh.decode("utf-8", "replace")
+        titel = re.search(r"<title[^>]*>(.*?)</title>", text, re.S | re.I)
+        info = f"{len(roh)} Bytes, Titel „{' '.join(titel.group(1).split())[:80] if titel else '–'}“"
+        # Eine kurze Seite ohne Bezug zur CBCG ist eine andere Sperr- oder Prüfseite der Web-Firewall (zwischen dem
+        # 18. und 23.12.2026 so aufgetreten), keine geänderte RTGS-Seite: wie eine Sperre behandeln.
+        if not args.input and len(roh) < 20000 and "cbcg" not in text.lower():
+            return _letzter_stand(args, alte_meta, _Gesperrt(
+                f"Antwort der CBCG ist nicht die RTGS-Seite ({info}) – vermutlich Sperre durch die Web-Firewall"))
+        raise RuntimeError(f"Tabelle „BIC kod / Fiksni broj“ auf der RTGS-Seite der CBCG nicht gefunden ({info}) – "
+                           "Seite geändert?")
     kopf = tabelle[0]
     p_name, p_bic, p_blz = kopf.index("Naziv banke"), kopf.index("BIC kod"), kopf.index("Fiksni broj")
     banken: dict[str, dict] = {}
