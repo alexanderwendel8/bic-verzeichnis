@@ -647,7 +647,7 @@
 19250;CGLEFR21XXX;;GLEIF;"Compagnie générale de location d'équipements ""C.G.L.""";;;Etablissement de Crédit;Société anonyme;Agrément;303236186;969500U7ESUWL7OBF125;1985-09-16;;69 avenue de Flandre;59700;MARCQ EN BAROEUL;FRANCE;;;17279
 19259;SOGFFRP1XXX;;GLEIF;Sogefimur;;;Etablissement de Crédit;Société anonyme;Agrément;339993214;969500SX48YEYEHYII63;1987-06-30;;29 Bd Haussmann;75009;PARIS;FRANCE;;;17299
 19269;GENNFR22XXX;;GLEIF;Génébanque;;;Etablissement de Crédit;Société par actions simplifiée;Agrément;327479069;9695007Q5MTZ4Q454M45;1987-03-25;;17 cours Valmy;92800;PUTEAUX;FRANCE;;;17311
-19283;;;;FINARY;;;Entreprise d'Investissement | Etablissement de paiement;Société par actions simplifiée;Agrément|Agrément;892357724;969500RQH18PU24DM081;2026-03-27;;Cs 48756 58 rue de Monceau;75008;PARIS;FRANCE;;;753814
+19283;FNRYFRP2XXX;;GLEIF;FINARY;;;Entreprise d'Investissement | Etablissement de paiement;Société par actions simplifiée;Agrément|Agrément;892357724;969500RQH18PU24DM081;2026-03-27;;Cs 48756 58 rue de Monceau;75008;PARIS;FRANCE;;;753814
 19383;;;;Piper Sandler Europe;;;Entreprise d'Investissement;Société par actions simplifiée;Agrément;932083769;969500GC4C39BUX95I98;2026-07-16;;10 place Vendôme;75001;PARIS;FRANCE;;;757332
 19400;COGFFRP1XXX;;GLEIF;Conseil de gestion financière - Cogefi;;;Entreprise d'Investissement;Société anonyme;Agrément;622020030;969500RV98XF2FH4QA19;1976-04-21;;15 avenue Carnot;75017;PARIS;FRANCE;;;17480
 19406;AGRIFRPP894;;GLEIF;Caisse régionale de crédit agricole mutuel de la Touraine et du Poitou;;;Etablissement de Crédit;Société coopérative à capital variable - Art. L512-20 à L512-54;Agrément;399780097;969500BQ4JYX8980ZJ22;1995-06-09;;18 rue Salvador Allende;86000;POITIERS;FRANCE;;;17486
@@ -810,7 +810,7 @@
 31933;AIRWFRP2XXX;;GLEIF;Airwallex (Netherlands) B.V.;;;Etablissement de Monnaie Électronique;;;944706969;254900PWW70S04YO8I76;2026-01-16;;34 Rue Lafitte;75009;PARIS;FRANCE;Airwallex (Netherlands) B.V.;;751658
 32033;;;;Mount Street Portfolio Advisers GmbH;;;Entreprise d'Investissement;;;992749150;5299008U02SVASEZNU25;2026-02-27;;Tour Égée 9–11 Allée de l'Arche;92400;COURBEVOIE;FRANCE;Mount Street Portfolio Advisers GmbH;;752873
 32233;UPSMFR22XXX;;GLEIF;Upvest Securities GmbH;;;Entreprise d'Investissement;;;107063331;984500B8853EFDD38627;2026-06-22;;29 Rue du Pont c/o Connel Speirs et Associates;92200;NEUILLY SUR SEINE;FRANCE;Upvest Securities GmbH;;756114
-32333;;;;Wells Fargo Bank International Unlimited Company;;;Etablissement de Crédit;;;;;2026-10-19;;1-5 Rue Paul Cezanne;75008;PARIS;FRANCE;Wells Fargo bank international unlimited company;;759605
+32333;;;;Wells Fargo Bank International Unlimited Company;;;Etablissement de Crédit;;;132717356;6994006T06XEOFTBIQ36;2026-10-19;;1-5 Rue Paul Cezanne;75008;PARIS;FRANCE;Wells Fargo bank international unlimited company;;759605
 32433;;;;Paynetics AD;;;Etablissement de Monnaie Électronique;;;;;2026-11-20;;2 rue Jean Lantier PARIS LANTIER BUSINESS CENTRE;75001;PARIS;FRANCE;Paynetics AD;;760359
 40031;CDCGFRPPXXX;CDCGFRPPCAC CDCGFRPPFRR CDCGFRPPOAC CDCGFRPPPAC;GLEIF;Caisse des dépôts et consignations - section générale;;;Autres prestataires de services de paiement (Art L521-1 II);Sui generis;;180020026;969500Q2PFTTP0Y5QL44;1978-01-01;;56 rue de Lille;75007;PARIS;FRANCE;;;50617
 40398;BICFFRPPXXX;;GLEIF;Banque internationale de commerce - BRED;;;Etablissement de Crédit;Société anonyme;Agrément;552065609;969500Q0AKBOIX5OK547;1942-01-08;;18 quai de la Rapée;75012;PARIS;FRANCE;;;21320
