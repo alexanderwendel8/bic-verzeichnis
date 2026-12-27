@@ -10,7 +10,7 @@ und auf der Website im Reiter „Änderungen“.
 
 ### Behoben
 
-- Montenegro: Jede Antwort der CBCG ohne die Tabelle und ohne Bezug zur CBCG gilt als Sperre, unabhängig von der Größe (am 26.12.2026 lieferte die Web-Firewall eine 45 KB große Seite ohne Titel, der Lauf brach ab); solche Antworten legt der Lauf 14 Tage lang als Artefakt `diagnose` ab
+- Montenegro: Jede Antwort der CBCG ohne die Tabelle und ohne Bezug zur CBCG gilt als Sperre, unabhängig von der Größe (am 26.12.2026 lieferte die Web-Firewall eine 45 KB große Seite ohne Titel, der Lauf brach ab); solche Antworten legt der Lauf 14 Tage lang als Artefakt `diagnose` ab (#47)
 
 ## 2026-12-24
 
