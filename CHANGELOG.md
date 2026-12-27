@@ -6,6 +6,12 @@ Neue Länder, Quellen, Website und API, nach Datum (jüngste zuerst), mit Verwei
 den **Daten** (neue, geänderte, entfernte Bankleitzahlen) stehen nicht hier, sondern je Land unter `changes/<land>/`
 und auf der Website im Reiter „Änderungen“.
 
+## 2026-12-27
+
+### Behoben
+
+- Montenegro: Jede Antwort der CBCG ohne die Tabelle und ohne Bezug zur CBCG gilt als Sperre, unabhängig von der Größe (am 26.12.2026 lieferte die Web-Firewall eine 45 KB große Seite ohne Titel, der Lauf brach ab); solche Antworten legt der Lauf 14 Tage lang als Artefakt `diagnose` ab (#47)
+
 ## 2026-12-24
 
 ### Behoben

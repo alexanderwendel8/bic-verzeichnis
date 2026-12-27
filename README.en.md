@@ -612,7 +612,7 @@ This is followed by the entry (for `entfernt` the last known state). The key for
   banaka u RTGS sistemu“ (bank, BIC, fiksni broj) as HTML on its RTGS page, without a date. The website states no
   licence; the Zakon o slobodnom pristupu informacijama (2025) gives everyone a right to reuse, including commercially
   (conditions: content unchanged, source and date stated). Since 2026-12-16 a CBCG web firewall at times blocks
-  automated requests (“Request Rejected” or another short page unrelated to the CBCG). The last state is then kept, the start of the block is recorded in
+  automated requests (“Request Rejected” or another page unrelated to the CBCG; the run keeps such a response for 14 days as the artifact `diagnose`). The last state is then kept, the start of the block is recorded in
   `data/me/meta.json` („Sperre seit“) and on the website, and the run only reports a warning; if the block lasts
   longer than 14 days, Montenegro counts as failed.
 - **Moldova:** the identifier has two characters and is not always the start of the BIC (Moldindconbank: `ML`,

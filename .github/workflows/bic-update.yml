@@ -41,6 +41,15 @@ jobs:
             git push
           fi
 
+      # Unerwartete Antworten einer Quelle (z. B. Prüfseiten der Web-Firewall der CBCG) zur Diagnose, 14 Tage
+      - name: Unerwartete Antworten als Artefakt ablegen
+        if: always() && hashFiles('diagnose/**') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnose
+          path: diagnose/
+          retention-days: 14
+
       - name: Fehlgeschlagene Quelle melden
         if: steps.update.outcome == 'failure'
         run: |

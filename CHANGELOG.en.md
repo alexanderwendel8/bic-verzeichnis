@@ -6,6 +6,12 @@ New countries, sources, website and API, by date (most recent first), with a ref
 to the **data** (new, changed, removed bank codes) are not listed here; they are in `changes/<land>/` per country
 and on the website in the „Änderungen“ (changes) tab.
 
+## 2026-12-27
+
+### Fixed
+
+- Montenegro: any CBCG response without the table and unrelated to the CBCG counts as a block, whatever its size (on 26 December 2026 the web firewall returned a 45 KB page without a title and the run failed); the run keeps such responses for 14 days as the artifact `diagnose` (#47)
+
 ## 2026-12-24
 
 ### Fixed

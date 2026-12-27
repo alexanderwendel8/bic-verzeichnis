@@ -9,8 +9,8 @@
   (2025, Art. 5 und 26) hat jeder das Recht, Informationen öffentlicher Stellen weiterzuverwenden, auch kommerziell;
   zulässige Bedingungen sind unveränderter Inhalt sowie Angabe von Quelle und Stand. Die Werte werden deshalb
   unverändert übernommen, Quelle und Abrufdatum werden genannt.
-- Sperrt die Web-Firewall der CBCG den Abruf (Sperrseite „Request Rejected“ oder eine andere kurze Seite ohne Bezug
-  zur CBCG statt der RTGS-Seite), bleibt der letzte Stand; der Beginn
+- Sperrt die Web-Firewall der CBCG den Abruf (Sperrseite „Request Rejected“ oder eine andere Seite ohne Bezug zur
+  CBCG statt der RTGS-Seite), bleibt der letzte Stand; der Beginn
   der Sperre steht in meta.json („Sperre seit“) und auf der Webseite. Der Lauf meldet das nur als Warnung, nach
   MAX_SPERRE_TAGE Tagen aber als Fehler, damit eine dauerhafte Sperre nicht unbemerkt bleibt.
 """
@@ -23,7 +23,7 @@ from html.parser import HTMLParser
 
 import datetime as dt
 
-from kern import SCHLUESSEL, Stand, csv_lesen, daten_ordner, herunterladen, leer, mit_versuchen
+from kern import BASIS, SCHLUESSEL, Stand, csv_lesen, daten_ordner, herunterladen, leer, mit_versuchen
 
 CODE = "ME"
 NAME = "Montenegro"
@@ -110,6 +110,17 @@ def _holen(url: str) -> bytes:
         raise _Gesperrt(f"{e} – keine Änderung der Seite, sondern eine Sperre des Abrufs") from None
 
 
+# Unerwartete Antworten der CBCG landen hier; der Workflow lädt den Ordner als Artefakt hoch (nicht im Repository)
+DIAGNOSE = "diagnose/me-antwort.html"
+
+
+def _antwort_ablegen(roh: bytes) -> None:
+    """Unerwartete Antwort der CBCG zur Diagnose speichern (BASIS/diagnose, von Git ignoriert)."""
+    pfad = BASIS / DIAGNOSE
+    pfad.parent.mkdir(parents=True, exist_ok=True)
+    pfad.write_bytes(roh)
+
+
 def _letzter_stand(args, alte_meta: dict, grund: Exception) -> Stand:
     """Bei gesperrtem Abruf: letzten Stand unverändert behalten und den Beginn der Sperre vermerken."""
     import sys
@@ -144,11 +155,14 @@ def laden(args, alte_meta: dict) -> Stand:
         text = roh.decode("utf-8", "replace")
         titel = re.search(r"<title[^>]*>(.*?)</title>", text, re.S | re.I)
         info = f"{len(roh)} Bytes, Titel „{' '.join(titel.group(1).split())[:80] if titel else '–'}“"
-        # Eine kurze Seite ohne Bezug zur CBCG ist eine andere Sperr- oder Prüfseite der Web-Firewall (zwischen dem
-        # 18. und 23.12.2026 so aufgetreten), keine geänderte RTGS-Seite: wie eine Sperre behandeln.
-        if not args.input and len(roh) < 20000 and "cbcg" not in text.lower():
+        if not args.input:
+            _antwort_ablegen(roh)
+        # Eine Seite ohne Bezug zur CBCG ist eine andere Sperr- oder Prüfseite der Web-Firewall (zwischen dem 18. und
+        # 23.12.2026 kurz, am 26.12.2026 mit 45 KB ohne Titel), keine geänderte RTGS-Seite: wie eine Sperre behandeln.
+        if not args.input and "cbcg" not in text.lower():
             return _letzter_stand(args, alte_meta, _Gesperrt(
-                f"Antwort der CBCG ist nicht die RTGS-Seite ({info}) – vermutlich Sperre durch die Web-Firewall"))
+                f"Antwort der CBCG ist nicht die RTGS-Seite ({info}) – vermutlich Sperre durch die Web-Firewall; "
+                f"Antwort als Artefakt des Laufs abgelegt ({DIAGNOSE})"))
         raise RuntimeError(f"Tabelle „BIC kod / Fiksni broj“ auf der RTGS-Seite der CBCG nicht gefunden ({info}) – "
                            "Seite geändert?")
     kopf = tabelle[0]
