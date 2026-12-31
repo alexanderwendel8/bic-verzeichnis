@@ -1,0 +1,24 @@
+﻿Änderung;Geänderte Felder;Bankleitzahl;BIC;Bankenname;Filiale;Registernummer;Straße;PLZ;Ort;Lage;Land
+neu;;37600;BLDRLT21;NEXTEDGE, UAB;;304230261;Laisvės St. 10A;04215;Vilnius;;Lithuania
+neu;;51901;VRKULT22;RATO bankas, UAB;;112043124;Vilniaus St. 9;01102;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25-702 -> Lvivo St 25-702;22600;PYYRLT22;PayRay, UAB;;304862948;Lvivo St 25-702;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 105A -> Lvivo St 105A;31400;PCTULT21;PCS Transfer UAB;;304836743;Lvivo St 105A;08104;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25-104 -> Lvivo St 25-104;32000;WAUALT21;Wallter UAB;;305433923;Lvivo St 25-104;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25-701 -> Lvivo St 25-701;32600;URFSLT21;Rebellion Fintech Services UAB;;304935086;Lvivo St 25-701;09320;Vilnius;;Lithuania
+geändert;Straße: Mesiniu St 5 -> Lvivo St 25 | PLZ: 01133 -> 09320;32700;DSFELT21;"UAB ""DSBC Financial Europe""";;304713395;Lvivo St 25;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St. 25-104 -> Lvivo St. 25-104;32800;EPSULT22;Earthport Payment Services UAB;;305022384;Lvivo St. 25-104;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25-104 -> Lvivo St 25-104;33000;WIUALT22;Wittix, UAB;;304900982;Lvivo St 25-104;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25-104 -> Lvivo St 25-104;33100;VAAALT21;ValorPay UAB;;304881005;Lvivo St 25-104;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25-104 -> Lvivo St 25-104;33101;VAAALT23;ValorPay UAB;;304881005;Lvivo St 25-104;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25-104 -> Lvivo St 25-104;34200;BAXXLT22;Banxe, UAB;;304934066;Lvivo St 25-104;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25 -> Lvivo St 25;35600;UFUNLT22;UAB Finolita Unio;;303090931;Lvivo St 25;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25-104 -> Lvivo St 25-104;36000;UAMMLT21;"UAB ""Mobilieji mokejimai""";;304431143.;Lvivo St 25-104;09320;Vilnius;;Lithuania
+geändert;Straße: Mesiniu St 5 -> Algirdo St 38 | PLZ: 01133 -> 03218;37400;CNUALT21;"UAB ""ConnectPay""";;304696889;Algirdo St 38;03218;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 25–104 -> Lvivo St 25–104;38800;GLUALT22;Payswix, UAB;;304604766;Lvivo St 25–104;09320;Vilnius;;Lithuania
+geändert;Straße: Lvovo St 105A -> Lvivo St 105A;39808;UANOLT22;AlphaPay, UAB;;305249880;Lvivo St 105A;08104;Vilnius;;Lithuania
+geändert;Straße: UpesSt 23 -> Upes St 23;39818;DIUALT22;UAB DiPocket;;305599375;Upes St 23;08128;Vilnius;;Lithuania
+geändert;BIC: JCKULT22 -> JCKULT21;50120;JCKULT21;Elektrenu credit union;;110065773;Draugystes St 19-44;26117;Elektrenai;Traku District;Lithuania
+geändert;Bankenname: Vakarų Lietuvos credit union -> Vakaru Lietuvos credit union;50136;LCKULT22;Vakaru Lietuvos credit union;;110085313;Ganyklu St 6;00127;Palanga;;Lithuania
+geändert;Straße: Vilniaus St 10 -> Vilniaus St 9;50160;VRKULT21;Rato bank, UAB;;112043124;Vilniaus St 9;01102;Vilnius;;Lithuania
+geändert;Bankenname: AB SEB bankas -> SEB Bank AS Lietuvos filialas | Registernummer: 112021238 -> 307985639 | Straße: Gedimino Ave. 12 -> Konstitucijos Ave. 24 | PLZ: 01103 -> 08131;70440;CBVILT2X;SEB Bank AS Lietuvos filialas;;307985639;Konstitucijos Ave. 24;08131;Vilnius;;Lithuania
+entfernt;;33400;UAUPLT22;Paylar, UAB;;305182887;Zygimanto Liauksmino St 3A-4;01101;Vilnius;;Lithuania

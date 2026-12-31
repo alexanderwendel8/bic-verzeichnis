@@ -10,7 +10,7 @@
 21700;MULTLT2X;"AS ""Industra Bank"" Lietuvos Branch";;302570678;Kestucio St 51;08124;Vilnius;;Lithuania
 22500;FJORLT21;"AB ""Fjord Bank""";;304493038;Konstitucijos Ave 9-101;09308;Vilnius;;Lithuania
 22501;FJORLT23;"AB ""Fjord Bank""";;304493038;Konstitucijos Ave 9-101;09308;Vilnius;;Lithuania
-22600;PYYRLT22;PayRay, UAB;;304862948;Lvovo St 25-702;09320;Vilnius;;Lithuania
+22600;PYYRLT22;PayRay, UAB;;304862948;Lvivo St 25-702;09320;Vilnius;;Lithuania
 30200;PEPGLT21;Perlas Finance, UAB;;301169732;Olimpieciu St. 15-1;09237;Vilnius;;Lithuania
 30300;ABLPLT21;AB Lietuvos pastas;;121215587;J.Jasinskio St 16;03500;Vilnius;;Lithuania
 30600;STUALT21;SatchelPay, UAB;;304628112;Upės St. 21-1;08128;Vilnius;;Lithuania
@@ -23,35 +23,34 @@
 31100;MNNELT21;Maneuver LT, UAB;;304785124;Zalgirio St. 88;09303;Vilnius;;Lithuania
 31200;UAPULT22;UAB Paytend Europe;;304730875;Mesiniu St 5;01133;Vilnius;;Lithuania
 31300;BZENLT22;UAB ZEN.COM;;304749651;Mesiniu St. 5;01133;Vilnius;;Lithuania
-31400;PCTULT21;PCS Transfer UAB;;304836743;Lvovo St 105A;08104;Vilnius;;Lithuania
+31400;PCTULT21;PCS Transfer UAB;;304836743;Lvivo St 105A;08104;Vilnius;;Lithuania
 31500;UADRLT21;"UAB ""Drauskaita""";;304254248;Seimyniskiu St. 21;09236;Vilnius;;Lithuania
 31600;VPLALT21;UAB Etapay;;304932396;Vilniaus St 31/1;01402;Vilnius;;Lithuania
 31700;SHFRLT21;"UAB ""Shift Financial Services LT""";;304726229;Jogailos St 9;01116;Vilnius;;Lithuania
 31800;TBFULT21;TBF Finance, UAB;;304483528;Konstitucijos Ave 21A;08131;Vilnius;;Lithuania
 31801;TBFULT31;TBF Finance, UAB;;304483528;Konstitucijos Ave 21A;08130;Vilnius;;Lithuania
 31900;TEUALT22;TeslaPay, UAB;;304715528;Dariaus ir Gireno St. 42A;02189;Vilnius;;Lithuania
-32000;WAUALT21;Wallter UAB;;305433923;Lvovo St 25-104;09320;Vilnius;;Lithuania
+32000;WAUALT21;Wallter UAB;;305433923;Lvivo St 25-104;09320;Vilnius;;Lithuania
 32200;UAPPLT21;UAB Phoenix Payments;;304920426;Mesiniu St 5;01133;Vilnius;;Lithuania
 32300;UIPULT21;International Payment Union, UAB;;304917978;Mesiniu St. 5;01133;Vilnius;;Lithuania
 32400;TRLULT21;TransferGo Lithuania UAB;;304871705;Palangos St 4, 4-th floor;01402;Vilnius;;Lithuania
 32500;REVOLT21;Revolut Bank, UAB;;304580906;Konstitucijos ave 21B;08130;Vilnius;;Lithuania
-32600;URFSLT21;Rebellion Fintech Services UAB;;304935086;Lvovo St 25-701;09320;Vilnius;;Lithuania
-32700;DSFELT21;"UAB ""DSBC Financial Europe""";;304713395;Mesiniu St 5;01133;Vilnius;;Lithuania
-32800;EPSULT22;Earthport Payment Services UAB;;305022384;Lvovo St. 25-104;09320;Vilnius;;Lithuania
+32600;URFSLT21;Rebellion Fintech Services UAB;;304935086;Lvivo St 25-701;09320;Vilnius;;Lithuania
+32700;DSFELT21;"UAB ""DSBC Financial Europe""";;304713395;Lvivo St 25;09320;Vilnius;;Lithuania
+32800;EPSULT22;Earthport Payment Services UAB;;305022384;Lvivo St. 25-104;09320;Vilnius;;Lithuania
 32900;KUFULT22;Kuan Financial, UAB;;305134383;Gedimino Ave 44A;01110;Vilnius;;Lithuania
-33000;WIUALT22;Wittix, UAB;;304900982;Lvovo St 25-104;09320;Vilnius;;Lithuania
-33100;VAAALT21;ValorPay UAB;;304881005;Lvovo St 25-104;09320;Vilnius;;Lithuania
-33101;VAAALT23;ValorPay UAB;;304881005;Lvovo St 25-104;09320;Vilnius;;Lithuania
+33000;WIUALT22;Wittix, UAB;;304900982;Lvivo St 25-104;09320;Vilnius;;Lithuania
+33100;VAAALT21;ValorPay UAB;;304881005;Lvivo St 25-104;09320;Vilnius;;Lithuania
+33101;VAAALT23;ValorPay UAB;;304881005;Lvivo St 25-104;09320;Vilnius;;Lithuania
 33200;SONCLT21;"UAB ""SONECT Europe""";;305152431;Vokieciu St 28-16;01130;Vilnius;;Lithuania
 33300;UASILT22;"UAB ""Silvergate LT""";;305181493;J. Basanaviciaus St 15;03108;Vilnius;;Lithuania
-33400;UAUPLT22;Paylar, UAB;;305182887;Zygimanto Liauksmino St 3A-4;01101;Vilnius;;Lithuania
 33500;EPUALT22;"UAB ""epayblock""";;304882406;Upes St. 23;08128;Vilnius;;Lithuania
 33700;SUPULT22;SumUp EU Payments, UAB;;305074395;Upes St 23;08128;Vilnius;;Lithuania
 33800;OPTULT22;Opal Transfer EU, UAB;;305026817;Konstitucijos Ave 8;08130;Vilnius;;Lithuania
 33900;USPELT2V;"UAB ""Nuvei""";;304445876;Antakalnio St 17;10312;Vilnius;;Lithuania
 34000;GUPULT22;UAB Guru Pay;;304891889;Kalvariju St 125;08221;Vilnius;;Lithuania
 34100;CBNULT2V;CBI Money UAB;;305224044;Konstitucijos Ave. 21A;08130;Vilnius;;Lithuania
-34200;BAXXLT22;Banxe, UAB;;304934066;Lvovo St 25-104;09320;Vilnius;;Lithuania
+34200;BAXXLT22;Banxe, UAB;;304934066;Lvivo St 25-104;09320;Vilnius;;Lithuania
 34300;PAUALT22;UAB Paystra;;304888494;Vilniaus St. 31;01402;Vilnius;;Lithuania
 34500;UANILT22;UAB Nandi Finance;;305138937.;A.Tumeno St 4;01109;Vilnius;;Lithuania
 34600;NIKULT22;Nikulipe UAB;;305189166;Konstitucijos Ave 21B;08130;Vilnius;;Lithuania
@@ -64,11 +63,11 @@
 35400;UAAMLT21;UAB „Argentum mobile“;;304285884;Tuskulėnų g. 39;09219;Vilnius;;Lithuania
 35500;UAPELT21;"UAB ""Pervesk""";;304186270;Ausros St 68;76233;Siauliai;;Lithuania
 35501;UAPELT21BKO;"UAB ""Pervesk""";;304186270;Traku St 12;01132;Vilnius;;Lithuania
-35600;UFUNLT22;UAB Finolita Unio;;303090931;Lvovo St 25;09320;Vilnius;;Lithuania
+35600;UFUNLT22;UAB Finolita Unio;;303090931;Lvivo St 25;09320;Vilnius;;Lithuania
 35700;VIPULT21;Via Payments, UAB;;304531663;Vilkpedes St 22;03151;Vilnius;;Lithuania
 35800;MOIULT21;Bruc Bond, UAB;;304291086;Jogailos St 4;01116;Vilnius;;Lithuania
 35900;UAINLT21;UAB NIUM EU;;304548794;Mesiniu St 5;01133;Vilnius;;Lithuania
-36000;UAMMLT21;"UAB ""Mobilieji mokejimai""";;304431143.;Lvovo St 25-104;09320;Vilnius;;Lithuania
+36000;UAMMLT21;"UAB ""Mobilieji mokejimai""";;304431143.;Lvivo St 25-104;09320;Vilnius;;Lithuania
 36400;INHULT21;UAB International Fintech;;304409766;Jogailos St 4;01116;Vilnius;;Lithuania
 36600;UADELT21;UAB “deVere E-Money”;;304469514;J. Balcikonio St 9;08314;Vilnius;;Lithuania
 36700;UAPLLT21;UAB Pyrros Lithuania;;304600426;Mesiniu St 5;01133;Vilnius;;Lithuania
@@ -78,12 +77,13 @@
 37101;SEEOLT21;"UAB ""Seven Seas Europe""";;304632897;Mesiniu St 5;01133;Vilnius;;Lithuania
 37200;GLPELT21;UAB „Glocash Payment“;;304596376;Mesiniu St 5;01133;Vilnius;;Lithuania
 37300;MAABLT21;Majestic Financial, UAB;;304712140;Mesiniu St 5;01133;Vilnius;;Lithuania
-37400;CNUALT21;"UAB ""ConnectPay""";;304696889;Mesiniu St 5;01133;Vilnius;;Lithuania
+37400;CNUALT21;"UAB ""ConnectPay""";;304696889;Algirdo St 38;03218;Vilnius;;Lithuania
 37500;VEPALT2X;Verified Payments, UAB;;304576936;Gedimino ave 20;01103;Vilnius;;Lithuania
+37600;BLDRLT21;NEXTEDGE, UAB;;304230261;Laisvės St. 10A;04215;Vilnius;;Lithuania
 37800;TRYULT21;Transactive Systems UAB;;304705758;Jogailos St 9;01103;Vilnius;;Lithuania
 38500;GAUALT21;Galperin, UAB;;304750810;Jogailos St 9;01116;Vilnius;;Lithuania
 38700;PAEOLT21;"UAB ""PanPay Europe""";;304516316;Nidos St 1-80;06293;Vilnius;;Lithuania
-38800;GLUALT22;Payswix, UAB;;304604766;Lvovo St 25–104;09320;Vilnius;;Lithuania
+38800;GLUALT22;Payswix, UAB;;304604766;Lvivo St 25–104;09320;Vilnius;;Lithuania
 38900;UNECLT2V;"UAB ""NEOCARD""";;302948868;Topoliu St. 24A-2, Nemezio k., Vilniaus r.;13262;Vilnius;;Lithuania
 39100;IBIULT21;"UAB ""IBS Lithuania """;;304310405;Konstitucijos Ave. 15-69A;09319;Vilnius;;Lithuania
 39600;UFPOLT21;Contis Financial Services Ltd;;304406236;MenulioSt 11-101;04326;Vilnius;;Lithuania
@@ -93,7 +93,7 @@
 39805;OKEOLT22;Okeo Payments UAB;;305219549;Gedimino Ave 20;01103;Vilnius;;Lithuania
 39806;DMVOLT22;Demivolt, UAB;;305562462;Jogailos St. 4;01116;Vilnius;;Lithuania
 39807;CRUBLT22;Crius LT, UAB;;304883013;Upes St. 23;08128;Vilnius;;Lithuania
-39808;UANOLT22;AlphaPay, UAB;;305249880;Lvovo St 105A;08104;Vilnius;;Lithuania
+39808;UANOLT22;AlphaPay, UAB;;305249880;Lvivo St 105A;08104;Vilnius;;Lithuania
 39809;UAPALT22;"UAB ""PayrNet""";;305264430;Giruliu St. 20;12123;Vilnius;;Lithuania
 39810;UAAALT22;UAB Hokodo;;305007941;Gyneju str. 4-333;01109;Vilnius;;Lithuania
 39811;USTILT2V;UAB Stanhope Financial;;305574870;Upes St. 23;08128;Vilnius;;Lithuania
@@ -101,7 +101,7 @@
 39814;RILALT22;RIA Lithuania UAB;;305592651;Upės St. 23;08128;Vilnius;;Lithuania
 39815;PMNTLT2V;PAYMONT, UAB;;305673740;Gynėjų g. 14-65;01109;Vilnius;;Lithuania
 39817;PAYHLT22;UAB Paywho;;305540551;A. Gostauto St. 8-108;01108;Vilnius;;Lithuania
-39818;DIUALT22;UAB DiPocket;;305599375;UpesSt 23;08128;Vilnius;;Lithuania
+39818;DIUALT22;UAB DiPocket;;305599375;Upes St 23;08128;Vilnius;;Lithuania
 39819;UDRULT22;UAB EXCHANGELT;;302765361;J. Basanavičiaus St. 24;03224;Vilnius;;Lithuania
 39821;AWXLLT22;AWX Lithuania, UAB;;305697289;Konstitucijos Ave. 21B;08130;Vilnius;;Lithuania
 39822;EXUALT22;TT Express UAB;;302699228;E.Ožeškienės St.15;44254;Kaunas;;Lithuania
@@ -130,7 +130,7 @@
 50117;JCKULT21;Credit union Zanavyku bankelis;;112044379;Baznycios St 11;71122;Sakiai;;Lithuania
 50118;LCKULT22;Vytauto Dodziojo credit union;;112046049;Birutes St 4-2;56124;Kaisiadorys;;Lithuania
 50119;LCKULT22;Pakruojo credit union;;110067443;Vytauto Didziojo St 47-3;83157;Pakruojis;;Lithuania
-50120;JCKULT22;Elektrenu credit union;;110065773;Draugystes St 19-44;26117;Elektrenai;Traku District;Lithuania
+50120;JCKULT21;Elektrenu credit union;;110065773;Draugystes St 19-44;26117;Elektrenai;Traku District;Lithuania
 50121;JCKULT21;Aukstaitijos credit union;;112040733;Nemuno St 73;37356;Panevezys;;Lithuania
 50122;LCKULT22;Kelmes credit union;;112046191;S. Dariaus ir S. Gireno St 21A;86126;Kelme;;Lithuania
 50123;LCKULT22;"Credit union ""Prienu taupa""";;112046234;Vytauto St 1A;59114;Prienai;;Lithuania
@@ -146,7 +146,7 @@
 50133;LCKULT22;Jurbarko credit union;;110083262;S.Dariaus ir S.Gireno St 55-18;74183;Jurbarkas;;Lithuania
 50134;LCKULT22;Ukmerges Ukininku credit union;;110083981;Kauno St 16A;20114;Ukmerge;;Lithuania
 50135;LCKULT22;Kauno District credit union;;110085466;Cekiskes St 98;54221;Vilkija;Kauno District;Lithuania
-50136;LCKULT22;Vakarų Lietuvos credit union;;110085313;Ganyklu St 6;00127;Palanga;;Lithuania
+50136;LCKULT22;Vakaru Lietuvos credit union;;110085313;Ganyklu St 6;00127;Palanga;;Lithuania
 50138;LCKULT22;Kretingos credit union;;110086415;J.K.Chodkeviciaus St 10;97130;Kretinga;;Lithuania
 50139;JCKULT21;Raseiniu credit union;;110086568;Maironio St 10;60151;Raseiniai;;Lithuania
 50140;LCKULT22;Pagegiu credit union;;110086753;Vilniaus St 36;99293;Pagegiai;Silutes District;Lithuania
@@ -162,7 +162,7 @@
 50154;LCKULT22;"Credit union ""Memelio taupomoji kasa""";;300087289;Minijos St 127-2;93213;Klaipeda;;Lithuania
 50156;LCKULT22;SAGA credit union;;300123739;Kovo 11-osios St 34-33;27112;Vilnius;;Lithuania
 50159;LCKULT22;Kedainiu krasto credit union;;300583851;Josvainiu St 36;57275;Kedainiai;;Lithuania
-50160;VRKULT21;Rato bank, UAB;;112043124;Vilniaus St 10;01102;Vilnius;;Lithuania
+50160;VRKULT21;Rato bank, UAB;;112043124;Vilniaus St 9;01102;Vilnius;;Lithuania
 50162;JCKULT21;Pareigunu credit union;;301788649;Birzelio 23-osios St 15;03206;Vilnius;;Lithuania
 50163;LCKULT22;Klaipedos credit union;;302574840;Rutu St 4;91208;Klaipeda;;Lithuania
 50164;JCKULT21;"Credit union ""Litas""";;302448934;Taikos Ave. 21B;50210;Kaunas;;Lithuania
@@ -179,8 +179,9 @@
 51500;LTKULT21;LTL credit union;;302791356;Sporto St.18;09238;Vilnius;;Lithuania
 51700;CRUGLT21;Credit union „Saulegraza“;;302894776;A. Jaksto St 12;01105;Vilnius;;Lithuania
 51900;VRKULT21;Rato bank, UAB;;112043124;Vilniaus St 9;01102;Vilnius;;Lithuania
+51901;VRKULT22;RATO bankas, UAB;;112043124;Vilniaus St. 9;01102;Vilnius;;Lithuania
 60024;GRFNLT21;GF bankas, UAB;;300515252;Ukmerges St 322;12106;Vilnius;;Lithuania
-70440;CBVILT2X;AB SEB bankas;;112021238;Gedimino Ave. 12;01103;Vilnius;;Lithuania
+70440;CBVILT2X;SEB Bank AS Lietuvos filialas;;307985639;Konstitucijos Ave. 24;08131;Vilnius;;Lithuania
 70500;CBSBLT26;AB Artea bankas;AB Artea bankas (former AB Siauliu bankas);112025254;Tilzes St 149;76348;Siauliai;;Lithuania
 70700;RETBLT21;Revolut Bank, UAB;;304580906;Konstitucijos ave 21B;08130;Vilnius;;Lithuania
 70701;RVUALT2V;Revolut Bank, UAB;;304580906;Konstitucijos ave 21B;08130;Vilnius;;Lithuania
