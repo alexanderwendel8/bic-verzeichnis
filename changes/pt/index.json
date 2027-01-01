@@ -1,5 +1,11 @@
 [
  {
+  "datum": "2027-01-01",
+  "neu": 0,
+  "geaendert": 0,
+  "entfernt": 1
+ },
+ {
   "datum": "2026-12-11",
   "neu": 0,
   "geaendert": 1,

@@ -1,0 +1,4 @@
+﻿Änderung;Geänderte Felder;Bankleitzahl;BIC;Bankenname;Art;Hauptsitz-IID;QR-IID gehört zu;Straße;Hausnummer;PLZ;Ort;Sitzland;SIC-IID;SIC;euroSIC;SIC-Kundenzahlungen CHF;Instant Payments CHF;LSV+/BDD CHF;LSV+/BDD EUR
+geändert;Instant Payments CHF: nein -> ja;8812;VOAGLI22XXX;SIGMA Bank AG;Hauptsitz;8812;;Feldkircher Strasse;2;9494;Schaan;LI;088126;ja;ja;ja;ja;ja;ja
+geändert;Instant Payments CHF: nein -> ja;30291;VOAGLI22XXX;SIGMA Bank AG;QR-IID;30291;8812;Feldkircher Strasse;2;9494;Schaan;LI;302915;ja;ja;ja;ja;nein;nein
+geändert;Instant Payments CHF: nein -> ja;83061;CLNCLI22XXX;Celsion Bank AG;Hauptsitz;83061;;Austrasse;77;9490;Vaduz;LI;830616;ja;nein;ja;ja;nein;nein

@@ -1,0 +1,5 @@
+﻿Änderung;Geänderte Felder;Bankleitzahl;BIC;Bankenname;Art;Hauptsitz-IID;QR-IID gehört zu;Straße;Hausnummer;PLZ;Ort;Sitzland;SIC-IID;SIC;euroSIC;SIC-Kundenzahlungen CHF;Instant Payments CHF;LSV+/BDD CHF;LSV+/BDD EUR
+neu;;30011;AUDUCHZ2XXX;Audax Solutions AG;QR-IID;30011;83064;Bleicherweg;7;8002;Zürich;CH;300118;ja;nein;ja;ja;nein;nein
+geändert;Instant Payments CHF: nein -> ja;8564;GRAFCH22XXX;Privatbank Von Graffenried AG;Hauptsitz;8564;;Spitalgasse;3;3011;Bern;CH;085645;ja;nein;ja;ja;nein;nein
+geändert;Instant Payments CHF: nein -> ja;30228;GRAFCH22XXX;Privatbank Von Graffenried AG;QR-IID;30228;8564;Postfach;;3001;Bern;CH;302285;ja;nein;ja;ja;nein;nein
+entfernt;;89169;FMBKDEMMXXX;CACEIS Bank S.A., Germany Branch;Hauptsitz;89169;;Lilienthalallee;36;80939;München;DE;891696;ja;nein;ja;nein;nein;nein

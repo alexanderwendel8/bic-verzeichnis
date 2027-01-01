@@ -304,7 +304,7 @@
 8543;SCOPCHBBXXX;Scobag Privatbank AG;Hauptsitz;8543;;Postfach;;4010;Basel;CH;085432;ja;ja;ja;ja;ja;nein
 8548;CCIECHGGXXX;Hyposwiss Private Bank Genève SA;Hauptsitz;8548;;Rue du Général-Dufour;3;1211;Genève 1;CH;085485;ja;ja;ja;ja;ja;ja
 8553;BZBKCH2WXXX;BZ Bank Aktiengesellschaft;Hauptsitz;8553;;Egglirain;15;8832;Wilen b. Wollerau;CH;085533;ja;nein;ja;ja;ja;nein
-8564;GRAFCH22XXX;Privatbank Von Graffenried AG;Hauptsitz;8564;;Spitalgasse;3;3011;Bern;CH;085645;ja;nein;ja;nein;nein;nein
+8564;GRAFCH22XXX;Privatbank Von Graffenried AG;Hauptsitz;8564;;Spitalgasse;3;3011;Bern;CH;085645;ja;nein;ja;ja;nein;nein
 8565;DREYCHBBXXX;Dreyfus Söhne & Cie AG, Banquiers;Hauptsitz;8565;;Aeschenvorstadt;16;4002;Basel;CH;085650;ja;ja;ja;ja;ja;ja
 8570;BONHCH22XXX;Banque Bonhôte & Cie SA;Hauptsitz;8570;;Quai Ostervald;2;2001;Neuchâtel;CH;085700;ja;ja;ja;ja;ja;ja
 8571;PRIBCHGGXXX;Edmond de Rothschild (Suisse) S.A;Hauptsitz;8571;;Avenue de I'Etang;62b;1219;Châtelaine;CH;085711;ja;ja;ja;ja;ja;ja
@@ -417,6 +417,7 @@
 30005;UBSWCHZH80A;UBS Switzerland AG;QR-IID;30005;230;Bahnhofstrasse;45;8098;Zürich;CH;300052;ja;ja;ja;ja;nein;nein
 30006;ZURICHZFZNT;Zürich Versicherungs.-Ges. AG gebundenes Vermögen;QR-IID;30006;83032;Mythenquai;2;8002;Zürich;CH;300068;ja;nein;ja;nein;nein;nein
 30010;AGRICHGGXXX;CA Indosuez (Switzerland) SA;QR-IID;30010;8740;Quai Général Guisan;4;1211;Genève 11;CH;300102;ja;ja;ja;ja;nein;nein
+30011;AUDUCHZ2XXX;Audax Solutions AG;QR-IID;30011;83064;Bleicherweg;7;8002;Zürich;CH;300118;ja;nein;ja;ja;nein;nein
 30020;RBABCH22180;Crédit Mutuel de la Vallée SA;QR-IID;30020;6180;Grande Rue;22;1347;Sentier, Le;CH;300203;ja;ja;ja;ja;nein;nein
 30021;RBABCH22182;Caisse d'Epargne de Cossonay société coopérative;QR-IID;30021;6182;Rue du Temple;2;1304;Cossonay-Ville;CH;300219;ja;ja;ja;ja;nein;nein
 30022;RBABCH22186;Sparkasse Sense;QR-IID;30022;6186;Mariahilfstrasse;4;1712;Tafers/Tavel;CH;300227;ja;ja;ja;ja;nein;nein
@@ -535,7 +536,7 @@
 30224;BLOMCHGGXXX;BANQUE BANORIENT (SUISSE) SA;QR-IID;30224;8540;Rue Rodolphe Toepffer;1;1206;Genève;CH;302248;ja;ja;ja;ja;nein;nein
 30225;SCOPCHBBXXX;Scobag Privatbank AG;QR-IID;30225;8543;Postfach;;4010;Basel;CH;302253;ja;ja;ja;ja;nein;nein
 30226;CCIECHGGXXX;Hyposwiss Private Bank Genève SA;QR-IID;30226;8548;Rue du Général-Dufour;3;1211;Genève 1;CH;302269;ja;nein;ja;ja;nein;nein
-30228;GRAFCH22XXX;Privatbank Von Graffenried AG;QR-IID;30228;8564;Postfach;;3001;Bern;CH;302285;ja;nein;ja;nein;nein;nein
+30228;GRAFCH22XXX;Privatbank Von Graffenried AG;QR-IID;30228;8564;Postfach;;3001;Bern;CH;302285;ja;nein;ja;ja;nein;nein
 30229;DREYCHBBXXX;Dreyfus Söhne & Cie AG, Banquiers;QR-IID;30229;8565;Aeschenvorstadt;16;4002;Basel;CH;302290;ja;ja;ja;ja;nein;nein
 30230;BONHCH22XXX;Banque Bonhôte & Cie SA;QR-IID;30230;8570;Quai Ostervald;2;2001;Neuchâtel;CH;302304;ja;ja;ja;ja;nein;nein
 30231;PRIBCHGGXXX;Edmond de Rothschild (Suisse) S.A;QR-IID;30231;8571;Avenue de I'Etang;62b;1219;Châtelaine;CH;302312;ja;ja;ja;ja;nein;nein
@@ -1106,7 +1107,6 @@
 89158;ROYCGB22XXX;RBC Europe Limited;Hauptsitz;89158;;Bishopsgate;100;EC2N 4AA;London;GB;891585;ja;nein;nein;nein;nein;nein
 89162;DABADKKKXXX;Danske Bank A/S;Hauptsitz;89162;;Bernstorffsgade;40;1577;Kobenhavn V;DK;891628;ja;nein;nein;nein;nein;nein
 89165;RVVGAT2BXXX;Raiffeisen Landesbank Vorarlberg mit Revisionsverband eGen;Hauptsitz;89165;;Postfach 120;;6900;Bregenz;AT;891657;ja;nein;nein;nein;nein;nein
-89169;FMBKDEMMXXX;CACEIS Bank S.A., Germany Branch;Hauptsitz;89169;;Lilienthalallee;36;80939;München;DE;891696;ja;nein;ja;nein;nein;nein
 89191;GSILGB2XXXX;Goldman Sachs International;Hauptsitz;89191;;Plumtree Court 25 Shoe Lane;;EC4A 4AU;London;GB;891910;ja;nein;nein;nein;nein;nein
 89197;NDEAFIHHXXX;Nordea Bank Abp;Hauptsitz;89197;;Satamaradankatu;5;00020;Nordea-Helsinki;FI;891973;ja;nein;nein;nein;nein;nein
 89199;GENODE61WT1;Volksbank Hochrhein eG;Hauptsitz;89199;;Bismarckstrasse;29;79761;Waldshut-Tiengen;DE;891997;ja;nein;ja;ja;nein;nein
